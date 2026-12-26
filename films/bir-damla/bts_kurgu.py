@@ -22,11 +22,11 @@ CR, GO = (250, 240, 232, 255), (236, 190, 130, 255)
 text("t.png", [("KAMERA ARKASI", font("jost", 32, 500), 176, 9, GO), ("Ürün sahnesi, Blender'da 3D", font("serif", 66, 600), 222, 0, CR)])
 ST = [("1", "Modelleme", 0, 80), ("2", "Form", 80, 145), ("3", "Malzeme, etiket ve ışık", 145, 226)]
 for i, (n, s, a, b) in enumerate(ST): text(f"s{i}.png", [(f"{n}  ·  {s}", font("serif", 60, 600), 1578, 0, CR)])
-text("f.png", [("Final render", font("jost", 38, 500), 1610, 5, (92, 28, 44, 255))])
+text("f.png", [("Final render", font("jost", 38, 500), 1712, 5, (92, 28, 44, 255))])
 D, X = 226/30, .4; T = 10.0; cmd = ["ffmpeg", "-v", "error", "-y", "-loop", "1", "-r", "30", "-t", str(D), "-i", K/"bg.png", "-r", "30", "-i", K/"shots/u_%04d.png", "-loop", "1", "-r", "30", "-t", str(D), "-i", K/"mask.png"]
 for q in ("t", "s0", "s1", "s2", "f"): cmd += ["-loop", "1", "-r", "30", "-t", "10", "-i", K/f"{q}.png"]
 cmd += ["-ss", "22.6", "-t", str(T-D+X), "-i", B/"bir-damla-iki-toprak-1080p60.mp4", "-ss", "4.85", "-t", str(T), "-i", B/"ses/muzik-2.mp3"]
 f = f"[1]scale={ww}:{wh}:flags=lanczos,format=rgba[u];[2]format=gray[m];[u][m]alphamerge[w];[0][w]overlay=40:{WY}[a0];[a0][3]overlay[a1];"
-for i, (_, _, a, b) in enumerate(ST): f += f"[{4+i}]format=rgba,fade=in:st={a/30}:d=.2:alpha=1[l{i}];[a{i+1}][l{i}]overlay=enable='between(t,{a/30},{b/30-.02})'[a{i+2}];"
-f += f"[8]fps=30,settb=AVTB,setsar=1,format=yuv420p[v];[7]format=rgba,fade=in:st=.4:d=.3:alpha=1[ft];[v][ft]overlay=shortest=1,settb=AVTB,format=yuv420p[fin];[a4]fps=30,settb=AVTB,setsar=1,format=yuv420p[ui];[ui][fin]xfade=transition=fade:duration={X}:offset={D-X}[o];[9]afade=t=in:d=.15,afade=t=out:st={T-1.3}:d=1.3,volume=4.5dB,alimiter=limit=.84:level=false[au]"
+for i, (_, _, a, b) in enumerate(ST): f += f"[{4+i}]format=rgba,fade=in:st={a/30}:d=0.2:alpha=1[l{i}];[a{i+1}][l{i}]overlay=enable='between(t,{a/30},{b/30-.02})'[a{i+2}];"
+f += f"[8]fps=30,settb=AVTB,setsar=1,format=yuv420p[v];[7]format=rgba,fade=in:st=0.4:d=0.3:alpha=1[ft];[v][ft]overlay=shortest=1,settb=AVTB,format=yuv420p[fin];[a4]fps=30,settb=AVTB,setsar=1,format=yuv420p[ui];[ui][fin]xfade=transition=fade:duration={X}:offset={D-X}[o];[9]afade=t=in:d=0.15,afade=t=out:st={T-1.3}:d=1.3,volume=4.5dB,alimiter=limit=0.84:level=false[au]"
 subprocess.run([*map(str, cmd), "-filter_complex", f, "-map", "[o]", "-map", "[au]", "-t", str(T), "-c:v", "libx264", "-crf", "16", "-preset", "medium", "-pix_fmt", "yuv420p", "-c:a", "aac", "-b:a", "256k", "-ar", "48000", "-movflags", "+faststart", str(B/"bevira-blender-story.mp4")], check=True)
