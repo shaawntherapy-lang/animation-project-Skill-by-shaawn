@@ -1,5 +1,5 @@
 """Bir Damla v2: Google görselleri + derinlikli kamera, akışla hareket eden insanlar, kuşlar, çocuklar, yazılar.
-film2.py <çıktı.mp4> <ses.wav> | film2.py --kare 10,200,... <önek>      (görseller: outputs/bevira/v2/img)"""
+film2.py <çıktı.mp4> <ses.wav> [fps] | film2.py --kare 10,200,... <önek>      (görseller: outputs/bevira/v2/img)"""
 import sys, pathlib, subprocess, numpy as np, cv2
 from functools import lru_cache
 sys.path.insert(0, str(pathlib.Path(__file__).parent)); cv2.setNumThreads(1)
@@ -151,15 +151,16 @@ def frame(n):
     X, Y = np.meshgrid(np.linspace(-1, 1, W), np.linspace(-1, 1, H)); im *= (1-(.20 if n < 495 else .06)*np.clip(X*X*.6+Y*Y*.7-.3, 0, 1))[..., None]; im = np.clip(im, 0, 1)[..., ::-1]
     for a, t0, t1 in layers():
         if t0 <= n < t1: k = ez(t0, t0+12, n)*(1-ez(t1-10, t1, n)); b = np.roll(a, int((1-ez(t0, t0+18, n))*24), 0); al = b[..., 3:]*k; im = im*(1-al)+b[..., :3]*al
-    im = im+np.random.default_rng(n).normal(0, .0075, (H, W, 1)); return (np.clip(im, 0, 1)*255+.5).astype("u1").tobytes()
+    im = im+np.random.default_rng(int(round(n*100))).normal(0, .0075, (H, W, 1)); return (np.clip(im, 0, 1)*255+.5).astype("u1").tobytes()
 if __name__ == "__main__":
     from concurrent.futures import ProcessPoolExecutor
     if sys.argv[1] == "--kare":
-        ns = list(map(int, sys.argv[2].split(",")))
+        ns = list(map(float, sys.argv[2].split(",")))
         with ProcessPoolExecutor(3) as ex:
-            for n, b in zip(ns, ex.map(frame, ns)): cv2.imwrite(f"{sys.argv[3]}_{n:03d}.png", np.frombuffer(b, "u1").reshape(H, W, 3)[..., ::-1])
+            for n, b in zip(ns, ex.map(frame, ns)): cv2.imwrite(f"{sys.argv[3]}_{n:05.1f}.png", np.frombuffer(b, "u1").reshape(H, W, 3)[..., ::-1])
         sys.exit()
-    p = subprocess.Popen(["ffmpeg", "-v", "error", "-y", "-f", "rawvideo", "-pix_fmt", "rgb24", "-s", f"{W}x{H}", "-r", str(FPS), "-i", "-", "-i", sys.argv[2], "-c:v", "libx264", "-crf", "19", "-preset", "medium", "-pix_fmt", "yuv420p", "-c:a", "aac", "-b:a", "256k", "-t", str(TOT/FPS), "-movflags", "+faststart", sys.argv[1]], stdin=subprocess.PIPE)
+    OUT = int(sys.argv[3]) if len(sys.argv) > 3 else FPS      # çıktı kare hızı; ara kareler gerçekten çizilir
+    p = subprocess.Popen(["ffmpeg", "-v", "error", "-y", "-f", "rawvideo", "-pix_fmt", "rgb24", "-s", f"{W}x{H}", "-r", str(OUT), "-i", "-", "-i", sys.argv[2], "-c:v", "libx264", "-crf", "17", "-preset", "medium", "-pix_fmt", "yuv420p", "-c:a", "aac", "-b:a", "256k", "-t", str(TOT/FPS), "-movflags", "+faststart", sys.argv[1]], stdin=subprocess.PIPE)
     with ProcessPoolExecutor(4) as ex:
-        for b in ex.map(frame, range(TOT), chunksize=6): p.stdin.write(b)
+        for b in ex.map(frame, [i*FPS/OUT for i in range(round(TOT*OUT/FPS))], chunksize=6): p.stdin.write(b)
     p.stdin.close(); sys.exit(p.wait())
