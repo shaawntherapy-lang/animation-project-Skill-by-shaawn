@@ -1,12 +1,12 @@
 """Kamera arkası: gerçek Blender penceresini sürer, ekran görüntüsü alır.
-1) blender -b -P bts_ui.py -- kaydet <dosya.blend>      2) xvfb-run blender <dosya.blend> -P bts_ui.py -- cek <klasör> <kare,kare|baş-son>"""
+1) blender -b -P bts_ui.py -- kaydet <dosya.blend> [D|B]      2) xvfb-run blender <dosya.blend> -P bts_ui.py -- cek <klasör> <kare,kare|baş-son>"""
 import bpy, sys, os, subprocess, pathlib, math
 from mathutils import Vector, Quaternion
 A = sys.argv[sys.argv.index("--")+1:]; HERE = pathlib.Path(__file__).resolve().parent
 if A[0] == "kaydet":
     src = (HERE/"scene.py").read_text().split("if SEL and \"-\" not in SEL:")[0]; blend = str(pathlib.Path(A[1]).resolve())
-    sys.argv = sys.argv[:sys.argv.index("--")+1]+["D", "/tmp/bts", "100", "32"]; exec(compile(src, str(HERE/"scene.py"), "exec"), {"__file__": str(HERE/"scene.py"), "__name__": "__main__"})
-    bpy.context.scene.frame_set(122); names = {"bottle": "Bottle_Glass", "label": "Bottle_Label", "cap": "Gold_Cap", "straw": "Straw", "tube": "JejuTube", "pool": "Water", "nz": "Nozzle", "r": "Rose", "rl": "Rose_Leaf", "tl": "Tea_Leaf", "p": "Petal"}
+    sys.argv = sys.argv[:sys.argv.index("--")+1]+[A[2] if len(A) > 2 else "D", "/tmp/bts", "100", "32"]; exec(compile(src, str(HERE/"scene.py"), "exec"), {"__file__": str(HERE/"scene.py"), "__name__": "__main__"})
+    bpy.context.scene.frame_set(40 if A[2:] == ["B"] else 122); names = {"bottle": "Bottle_Glass", "label": "Bottle_Label", "cap": "Gold_Cap", "straw": "Straw", "tube": "JejuTube", "pool": "Water", "nz": "Nozzle", "r": "Rose", "rl": "Rose_Leaf", "tl": "Tea_Leaf", "p": "Petal"}
     for o in bpy.data.objects:
         if o.type == "MESH":
             k = o.data.name.split(".")[0]; o.name = names.get(k, {"Cylinder": "Stone_Base", "Icosphere": "Pebble", "Plane": "Backdrop", "Sphere": "Drop"}.get(k, k))
