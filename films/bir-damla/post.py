@@ -40,8 +40,8 @@ def layers():
     LAY["a1"] = (text(0, [("Bir damla.", s, 1460, 0, WH)], .9), 6, 34); LAY["a2"] = (text(0, [("İki toprak.", s, 1460, 0, WH)], .9), 36, 68)
     LAY["b1"] = (text(0, [("ISPARTA", font("serif", 138, 600), 250, 20, WH), ("Rosa damascena", i, 412, 0, WH)], .7), 84, 134)
     LAY["b2"] = (text(0, [("JEJU", font("serif", 138, 600), 250, 34, GR), ("Yeşil çay", font("italic", 66, 600), 412, 0, GR)], 0), 178, 232)
-    lg = Image.open(B/"assets/logo.png").convert("RGBA"); lg = lg.crop(lg.getchannel("A").getbbox()); lg = lg.resize((430, int(lg.height*430/lg.width)), Image.LANCZOS); im = Image.new("RGBA", (W, H), (0, 0, 0, 0)); im.paste(lg, ((W-430)//2, 130)); LAY["logo"] = (np.asarray(im, "f")/255, 300, 999)
-    LAY["tag"] = (text(0, [("Az karmaşa. Daha çok özen.", font("italic", 66, 600), 130+lg.height+34, 0, DK)], 0), 316, 999); return LAY
+    lg = Image.open(B/"assets/logo_organics.png").convert("RGBA"); lg = lg.crop(lg.getchannel("A").getbbox()); lg = lg.resize((370, int(lg.height*370/lg.width)), Image.LANCZOS); im = Image.new("RGBA", (W, H), (0, 0, 0, 0)); im.paste(lg, ((W-370)//2, 100)); LAY["logo"] = (np.asarray(im, "f")/255, 300, 999)
+    LAY["tag"] = (text(0, [("Az karmaşa. Daha çok özen.", font("italic", 66, 600), 100+lg.height+22, 0, DK)], 0), 350, 999); return LAY
 def frame(n):
     img = None
     for s, st, ln in CUTS:
