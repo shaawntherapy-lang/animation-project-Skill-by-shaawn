@@ -134,8 +134,8 @@ def prod(n):
 CUT = {"isp": 72, "jej": 268, "cay": 440, "D": 490}
 @lru_cache(None)
 def layers():
-    import post as p; L = []; WH, GR, DK, i = p.WH, p.GR, p.DK, p.font("italic", 62, 500); s = p.font("serif", 138, 600)
-    for it, sh, a, b in [([("Bir damla.", s, 1440, 0, WH)], 1., 8, 48), ([("ISPARTA", s, 190, 20, WH), ("Rosa damascena", i, 350, 0, WH)], 1.1, 108, 176), ([("JEJU", s, 250, 34, GR), ("Yeşil çay", p.font("italic", 66, 600), 412, 0, GR)], 0, 288, 352), ([("İki toprak.", s, 1440, 0, WH)], 1., 452, 492)]: L.append((p.text(0, it, sh), a, b))
+    import post as p; L = []; WH, GR, DK, i = p.WH, p.GR, p.DK, p.font("italic", 62, 500); s = p.font("serif", 138, 600); c = p.font("jost", 46, 500)
+    for it, sh, a, b in [([("Bir damla.", s, 1440, 0, WH)], 1., 8, 48), ([("ISPARTA", s, 150, 20, WH), ("TÜRKİYE", c, 312, 16, WH), ("Rosa damascena", i, 368, 0, WH)], 1.1, 108, 176), ([("JEJU", s, 210, 34, GR), ("KORE", c, 372, 18, GR), ("Yeşil çay", p.font("italic", 66, 600), 432, 0, GR)], 0, 288, 352), ([("İki toprak.", s, 1440, 0, WH)], 1., 452, 492)]: L.append((p.text(0, it, sh), a, b))
     d = p.layers(); L.append((d["logo"][0], 508, 999)); L.append((d["tag"][0], 536, 999)); return L
 def frame(n):
     if n < 72: im = gul(n)[0]
