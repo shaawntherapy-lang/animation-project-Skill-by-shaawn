@@ -1,10 +1,10 @@
 """Kareleri birleştirir: tarla (Blender) -> ürün (Blender) -> asıl film.  sunum.py -> outputs/bevira/bevira-sunum.mp4 (1080x1920, 60 fps)"""
 import json, math, pathlib, subprocess
-from concurrent.futures import ThreadPoolExecutor
+from concurrent.futures import ProcessPoolExecutor
 from PIL import Image, ImageDraw, ImageFont
 B = pathlib.Path(__file__).resolve().parents[2]/"outputs/bevira"; K = B/"kamera-arkasi"; W, H, WY, ww, wh = 1080, 1920, 345, 1000, 1204
 def font(n, s, w): f = ImageFont.truetype(str(B/f"fonts/{n}.ttf"), s); f.set_variation_by_axes([w]); return f
-CR, GO = (250, 240, 232, 255), (236, 190, 130, 255); BG = Image.open(K/"bg.png").convert("RGBA"); MASK = Image.open(K/"mask.png"); SE, SM, JO = font("serif", 66, 600), font("serif", 60, 600), font("jost", 32, 500)
+CR, GO = (250, 240, 232, 255), (236, 190, 130, 255); BG = Image.open(K/"bg.png").convert("RGBA"); MASK = Image.open(K/"mask.png").convert("L"); SE, SM, JO = font("serif", 66, 600), font("serif", 60, 600), font("jost", 32, 500)
 def put(im, s, f, y, sp, c, a=1.):
     l = Image.new("RGBA", im.size); d = ImageDraw.Draw(l); x = (W-sum(d.textlength(q, font=f)+sp for q in s)+sp)/2 if sp else (W-d.textlength(s, font=f))/2; c = (*c[:3], int(255*a))
     if sp:
@@ -27,9 +27,9 @@ def ui(a):
     im.convert("RGB").save(O/f"{i:04d}.jpg", quality=96, subsampling=0)
 J = []
 for d_, N, ti, st in PART: J += [(len(J)+k, d_, k, ti, st) for k in range(N)]
-with ThreadPoolExecutor(4) as ex: list(ex.map(ui, J))
+with ProcessPoolExecutor(4) as ex: list(ex.map(ui, J, chunksize=8))
 NU = len(J); NC = 36                                                      # ara kart
-for k in range(NC): im = BG.copy(); a = min(1, k/8); put(im, "VE SONUÇ", JO, 850, 9, GO, a); put(im, "Bir damla, iki toprak", font("serif", 92, 600), 905, 0, CR, a); im.convert("RGB").save(O/f"{NU+k:04d}.jpg", quality=96, subsampling=0)
+for k in range(NC): im = BG.crop((0, 0, 1, H)).resize((W, H)); a = min(1, k/8); put(im, "VE SONUÇ", JO, 850, 9, GO, a); put(im, "Bir damla, iki toprak", font("serif", 92, 600), 905, 0, CR, a); im.convert("RGB").save(O/f"{NU+k:04d}.jpg", quality=96, subsampling=0)
 T1 = (NU+NC)/30; X = .3; FD = 25.58; TT = T1-X+FD
 f = (f"[0]fps=60,settb=AVTB,setsar=1,format=yuv420p[a];[1:v]fps=60,settb=AVTB,setsar=1,format=yuv420p[b];[a][b]xfade=transition=fade:duration={X}:offset={T1-X}[v];"
      f"[2]atrim=0:{T1},afade=t=in:d=0.15,afade=t=out:st={T1-1.6}:d=1.5,volume=4.5dB,alimiter=limit=0.84:level=false,aresample=48000[m];[1:a]aresample=48000,adelay={int((T1-X)*1000)}:all=1[n];[m][n]amix=inputs=2:normalize=0:duration=longest,alimiter=limit=0.86:level=false[au]")
