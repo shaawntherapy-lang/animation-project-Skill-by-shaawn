@@ -1,0 +1,4 @@
+vendor/
+outputs/
+.venv*/
+__pycache__/
