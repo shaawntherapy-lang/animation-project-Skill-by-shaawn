@@ -17,10 +17,30 @@ Her adımın skill'i `.claude/skills/` içinde; gereken adımları kullan, hepsi
 - `vendor/` ve `outputs/` depoya girmez. Yeni oturumda önce `scripts/fetch-tools.sh`.
 - Ücretli bir servis kullanmadan önce fiyatı söyle ve onay al.
 
-## Görüntü kalitesi kuralı (her 3D videoda)
+## Görüntü kalitesi kuralı: 11 efekt, her videoda
 
-Her videoda şunları uygula; bir sahneye uymayanı atla ve hangisini neden atladığını söyle:
-displacement mapping · fractal trees · alpha masking · procedural textures · soft shadows · ambient occlusion · planar reflection · flow map · particle system · volumetric lighting · emissive + bloom.
-Cycles yumuşak gölgeyi, AO'yu ve yansımayı ışın izlemeyle zaten hesaplar (PCSS/GTAO gerekmez). Işık huzmesi ve bloom, render süresi için son işlemde eklenebilir.
+Hangi skill veya araçla yapılırsa yapılsın (C++, Blender, three.js, HyperFrames, Remotion, GSAP, ffmpeg vb.) bu projedeki **her videoda 11 efektin hepsi** kullanılır ve **gözle görülür**:
+
+1. **Displacement mapping:** yüzeyde gerçek kabartı (zemin, su, kumaş).
+2. **Fractal trees:** özyinelemeyle büyüyen ağaç, dal veya bitki; hikâyenin parçası olsun, arkada bulanık da olabilir.
+3. **Alpha masking:** yaprak, dal, duman ve katman kenarları.
+4. **Procedural textures:** formülle üretilen doku.
+5. **Soft shadows (PCSS):** cisimden uzaklaştıkça yumuşayan gölge.
+6. **Ambient occlusion (GTAO):** köşe, çatlak ve temas yerlerinde koyulaşma.
+7. **Planar reflection:** su, cam veya parlak zeminde yansıma.
+8. **Flow map:** akan, dönen su, sis veya ışık.
+9. **Particle system:** toz, damla, kıvılcım.
+10. **Volumetric lighting:** ışık huzmeleri.
+11. **Emissive + bloom:** kendi ışığıyla parlayan öğe.
+
+- Işın izleme (Cycles, C++) yumuşak gölgeyi, AO'yu ve yansımayı zaten hesaplar; PCSS/GTAO yerine geçer.
+- 2D araçlarda aynı görüntüyü shader, SVG filtresi, maske veya katmanla kur; olmuyorsa o sahneyi 3D çizip videoya ekle.
+- Efektler hikâyeye hizmet eder; ürünü, etiketi ve yazıyı kapatmaz, ürünün rengini değiştirmez.
+- Her efekt her sahnede olmak zorunda değil; video bitmeden 11'i de en az bir sahnede olmalı.
+- Render başlamadan 11 maddelik planı yap; teslimde hangi efektin nerede göründüğünü yaz. Biri gerçekten yapılamıyorsa rendera başlamadan söyle.
+- Örnek uygulama: `films/sekiz-katman/film.cpp`.
+- Kullanıcı bir video için "efektsiz" veya "sade" derse o videoda uygulanmaz.
+
+## Ürün kuralı
 
 - Ürünler fotoğrafın aynısı olmalı: etiketi ve deseni gerçek fotoğraftan al, yazıyı yeniden yazma, renderi fotoğrafla yan yana karşılaştır.
