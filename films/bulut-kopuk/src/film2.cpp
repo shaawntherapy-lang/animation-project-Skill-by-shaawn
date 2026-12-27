@@ -214,16 +214,16 @@ void cerceve(Fr&F,f t){static Fr G;static Kat K;f z,a;
    {Fr G=F;for(int i=0;i<16;i++){f yan=i&1?1:-1,x=540+yan*(235+270*hs(i,1,99))+20*sinf(t*.8f+i),h=1250,y=1500-fmodf(hs(i,2,99)*h+(q)*62*(.6f+.8f*hs(i,5,99)),h),r=8+40*powf(hs(i,3,99),2.2f),a=ss(1500,1400,y)*ss(250,400,y)*ss(.2f,1,q);f my=1690+(1690-y)*.9f;if(my<H+40)kabarcik(F,G,x+7*sinf(my*.05f+t*3),my,r,i+700,t,a*.4f);kabarcik(F,G,x,y,r,i+700,t,a);}}
    yazi(F,8,292,ss(1.1f,2.0f,q),0);yazi(F,7,560,ss(1.5f,2.4f,q),0);};
  // --- kurgu: bulut->köpük, kabarcık açılışı, halka dalga geçişi ---
-auto erit=[&](function<void(Fr&)>A,function<void(Fr&)>B,f p){A(F);B(G);p=ss(0,1,p);f isik=4*p*(1-p);for(int y=0;y<H;y++)for(int x=0;x<W;x++){f n=fb(x*.0022f,y*.0022f+t*.05f,3,77);f m=ss(0,.55f,p*1.55f-n*.95f+.0f);if(p>=1)m=1;V&o=F.at(x,y);o=mx(o,G.at(x,y),m);o=scr(o,V(1,.97,.86)*(isik*.20f*(1-fabsf(2*m-1)*.5f)));}for(auto&v:G.c)v=V();};
+auto erit=[&](function<void(Fr&)>A,function<void(Fr&)>B,f p){A(F);B(G);p=cl(p);f isik=ss(0,1,4*p*(1-p));for(int y=0;y<H;y++)for(int x=0;x<W;x++){f n=fb(x*.0022f,y*.0022f+t*.05f,3,77);f m=ss(0,1,p*1.6f-cl(n-.2f,0,.5f)*1.2f);V&o=F.at(x,y);o=mx(o,G.at(x,y),m);o=scr(o,V(1,.97,.86)*(isik*.16f));}for(auto&v:G.c)v=V();};
  if(t<8.0f)s1(F);
  else if(t<12.6f)s2(F);
  else if(t<14.15f){f ts=t;s2(F);s3(G);f p=(ts-12.6f)/1.5f,e=p*p*(1.4f-.4f*p);f r=30+1330*e,cx=mx(700,540,ss(0,1,p)),cy=mx(610,960,ss(0,1,p));Fr B=F;for(int y=max(0,(int)(cy-r-2));y<min(H,(int)(cy+r+2));y++)for(int x=max(0,(int)(cx-r-2));x<min(W,(int)(cx+r+2));x++){f dx=(x+.5f-cx)/r,dy=(y+.5f-cy)/r,d=sqrtf(dx*dx+dy*dy);if(d>1)continue;f k=mx(.50f*(1-p),0,1-d*d)+.0f;f b=1-k*powf(d,3);f mz=mx(1.0f,1,p);f X=mx(540,x,b*mz),Y=mx(960,y,b*mz);F.at(x,y)=mx(F.at(x,y),G.s(X,Y),cl((1-d)*r));}Fr Q=F;kabarcik(F,Q,cx,cy,r,77,t,1-ss(.70f,1,p),.42f);}
- else if(t<16.3f)s3(F);
- else if(t<17.4f)erit(s3,s4,(t-16.3f)/1.1f);
- else if(t<21.7f)s4(F);
- else if(t<22.8f)erit(s4,s5,(t-21.7f)/1.1f);
- else if(t<25.7f)s5(F);
- else if(t<26.8f)erit(s5,s6,(t-25.7f)/1.1f);
+ else if(t<16.0f)s3(F);
+ else if(t<17.6f)erit(s3,s4,(t-16.0f)/1.6f);
+ else if(t<21.5f)s4(F);
+ else if(t<23.1f)erit(s4,s5,(t-21.5f)/1.6f);
+ else if(t<25.4f)s5(F);
+ else if(t<27.0f)erit(s5,s6,(t-25.4f)/1.6f);
  else if(t<29.3f)s6(F);
  else if(t<30.6f){s6(F);s7(G);f p=(t-29.3f)/1.3f,r=2100*p*p*(1.6f-.6f*p);for(int y=0;y<H;y++)for(int x=0;x<W;x++){f dx=x-500,dy=(y-1370)*1.25f,d=sqrtf(dx*dx+dy*dy)+1,e=(d-r)/70;f w=expf(-e*e)*26*sinf(e*2.6f);V n=G.s(x+dx/d*w,y+dy/d*w),o=F.s(x+dx/d*w,y+dy/d*w);V c=mx(n,o,ss(-1,1,e));c=scr(c,V(.8,.93,1)*(expf(-e*e*2)*.45f*(1-p*.6f)));F.at(x,y)=c;}for(auto&v:G.c)v=V();}
  else s7(F);

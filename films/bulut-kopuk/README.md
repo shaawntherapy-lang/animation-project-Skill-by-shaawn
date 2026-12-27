@@ -11,7 +11,7 @@ Fikir: "Ya bulutlar köpük olsaydı?" Kamera buluta girer, bulut avuçta köpü
 
 ## v2 (35 sn, `src/film2.cpp`)
 
-- Daha sakin kurgu: geçişler 1,1-1,5 sn, buluta giriş yaklaşık 3 sn.
+- Daha sakin kurgu: geçişler yaklaşık 1,5 sn, buluta giriş yaklaşık 3 sn.
 - Daha çok hareket: kadın elini şapkasına götürür (4 çizim), yüzünü ovar, gözünü açıp gülümser, suyu avuçlar; martılar, kapanan eller. Kol, kollu ve kolsuz karenin farkından ayrı katmana kesilir (`kol.py`) ve dirsekten döner.
 - Canlı altyazı: her Türkçe kelime sesle birlikte doğar, parlar, salınır, kabarcık olup uçar; altında küçük İngilizce. Kelime zamanları `hazirla2.py` içinde.
 - Anlatım, müzik, efekt: `ses2.sh`. Ses dosyaları depoda yok.
