@@ -15,6 +15,7 @@ Her adımın skill'i `.claude/skills/` içinde; gereken adımları kullan, hepsi
 
 - GPU isteyenler: `map-anything`, `hunyuan3d`, `unirig`. Bulut oturumunda GPU yok; bunu baştan söyle.
 - `vendor/` ve `outputs/` depoya girmez. Yeni oturumda önce `scripts/fetch-tools.sh`.
+- **Video, görsel, animasyon ve fotoğraf üretimi yalnız Google'dan:** Google Flow; Flow bağlı değilse Google'ın Antigravity (`agy`) içindeki görsel aracı. ElevenLabs yalnız ses, efekt, müzik ve seslendirme. Kendi kodumuzla (C++, Blender vb.) çizmek serbest. ChatGPT görsel üretmez, yalnız eleştiri ve fikir verir (kullanıcı ayrıca istemedikçe).
 - Ücretli bir servis kullanmadan önce fiyatı söyle ve onay al.
 
 ## Görüntü kalitesi kuralı: 11 efekt, her videoda
