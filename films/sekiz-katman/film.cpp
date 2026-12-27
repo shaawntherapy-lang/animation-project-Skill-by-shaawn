@@ -130,7 +130,7 @@ F FZ=2.75f; bool gridOn=false;
 void setC(){ WARM=0; F ti=.85f; F u=S-ti; F yb; F wl=1.62f; if(u<0)yb=4.6f-4.6f*powf(sat(S/ti),1.7f); else { F q=1-expf(-3.2f*u)*cosf(4.1f*u); yb=-wl*1.0f*q-.38f*expf(-2.2f*u)*sinf(4.1f*u)*1.2f; yb+=.05f*sinf(1.9f*u)*ss(.8f,2.f,u); }
   B.on=true;B.o=V(0,yb,0);B.tilt=.10f*(u<0?1:expf(-1.6f*u)*cosf(3.3f*u))+.02f*sinf(1.3f*S);B.yaw=mixf(-.42f,.10f,ss(0,3.2f,S))+.03f*sinf(S*1.1f);B.lit=1;
   if(G.n!=1100){G.init(1100,8);} F hh=0; for(int j=0;j<1100;j++)for(int i=0;i<1100;i++){ F x=(i/1099.f*2-1)*8,z=(j/1099.f*2-1)*8,r=sqrtf(x*x+z*z),a=atan2f(z,x); F h=.022f*sinf(1.7f*x+1.9f*S)+.018f*sinf(2.3f*z-1.6f*S+x)+.010f*sinf(5.1f*x-2.4f*z+3*S);
-     if(u>0){ F rc=1.08f+1.05f*(1-expf(-1.5f*u)); F lob=1+.20f*sinf(7*a+1)+.17f*sinf(12*a+2*u)+.05f*sinf(23*a); h+=1.25f*expf(-powf(fabsf(r-rc-.16f*lob)/(.13f+.22f*u),1.7f))*ss(0,.16f,u)*ss(.95f,.22f,u)*lob; h+=.21f*expf(-.85f*u-.14f*r)*sinf(4.6f*r-9.5f*u)*ss(4.4f*u+1.2f,4.4f*u-.6f,r)*ss(0,.2f,u); }
+     if(u>0){ F rc=1.08f+1.05f*(1-expf(-1.5f*u)); F lob=1+.20f*sinf(7*a+1)+.17f*sinf(12*a+2*u)+.09f*sinf(23*a+1)+.05f*sinf(41*a); h+=1.05f*expf(-powf(fabsf(r-rc-.16f*lob)/(.13f+.22f*u),1.7f))*ss(0,.16f,u)*ss(.95f,.22f,u)*lob; h+=.21f*expf(-.85f*u-.14f*r)*sinf(4.6f*r-9.5f*u)*ss(4.4f*u+1.2f,4.4f*u-.6f,r)*ss(0,.2f,u); }
      G.a[j*1100+i]=h; hh=max(hh,h);} HM=hh+.01f;
   SP.clear(); if(u>0&&u<1.7f)for(int i=0;i<70;i++){ F a=TAU*fr(i*.618034f),v=.35f+1.5f*rnd(i+15),w=2.6f+3.6f*rnd(i*67); V p(cosf(a)*(1.12f+v*u),.25f+w*u-4.6f*u*u,sinf(a)*(1.12f+v*u)); F rr=(.022f+.085f*sq(rnd(i+97)))*ss(0,.1f,u); if(p.y>0.f&&p.z<FZ-.15f)SP.push_back({p,rr,1.f+.25f*rnd(i)}); }
   BUB.clear(); if(u>0)for(int i=0;i<90;i++){ F a=TAU*rnd(i+3),r=1.02f+1.3f*rnd(i+31); F y0=-.5f-3.6f*rnd(i+7),v=.7f+1.0f*rnd(i+8); F y=y0*ss(0,.35f,u)+v*u; F rr=(.018f+.060f*sq(rnd(i+44)))*ss(0,.15f,u); V p(cosf(a)*r+.05f*sinf(5*u+i),y,sinf(a)*r); if(y<-.06f)BUB.push_back({p,rr,1}); }
@@ -148,9 +148,13 @@ V colW(V o,V d,int dep){ // su içi
 V colC(V o,V d,int dep){ // hava
   V lo=toL(o),ld=rotz(d,-B.tilt),bp,bn; F tb=1e9,t; if(hitB(lo,ld,t,bp,bn))tb=t; F ts=min(tb,1e8f); V n; int s=dep<2?hitS(o,d,ts,n):-1; V P,N; F tg; bool g=hitG(o,d,min(ts,30.f),tg,P,N,8);
   if(g&&P.z<FZ+.01f){ F f=schl(-dot(d,N),.03f); V r=refl(d,N); if(r.y<.02f)r.y=.02f+fabsf(r.y)*.3f; r=norm(r); V re; if(dep<1){ V l2=toL(P+N*.01f),d2=rotz(r,-B.tilt),p2,n2; F t2; if(hitB(l2,d2,t2,p2,n2))re=shadeB(p2,n2,d2,.01f); else re=env(r)*.85f; } else re=env(r)*.85f;
-    V q; refr(d,N,1/1.333f,q); V be; F thin=ss(.12f,.55f,P.y); if(dep<1&&thin<.5f)be=colW(P+q*.004f,q,1); else be=mix(bgWater(P,q),backdrop(norm(mix(q,d,.6f))),.55f); be=mix(be*V(.86f,.96f,1.f),be*V(.62f,.80f,.90f)+V(.05f,.12f,.16f),thin);
-    V c=mix(be,re,sat(f*1.1f)); F sl=1-N.y; c+=V(.55f,.8f,.95f)*(.16f*ss(.15f,.8f,sl)); V L=norm(V(-.5f,.75f,.42f)); c+=V(1.7f)*powf(sat(dot(r,L)),70); F fog=1-expf(-max(0.f,tg-14)*.10f); return mix(c,backdrop(V(d.x,max(d.y,0.f),d.z)),fog); }
-  if(s>=0)return dropShade(d,n,o+d*ts,colC,1,.3f); if(tb<1e8f)return shadeB(bp,bn,ld,.004f); return backdrop(d); }
+    V q; refr(d,N,1/1.333f,q); V be; F thin=ss(.12f,.55f,P.y); if(dep<1&&thin<.5f)be=colW(P+q*.004f,q,1); else be=mix(bgWater(P,q),backdrop(norm(mix(q,d,.6f))),.55f); be=be*V(.86f,.96f,1.f);
+    if(thin>0){ // ince su perdesi: arkası (şişe dahil) hafif kırılarak görünür, kenarda koyulaşır, ışık çizgileri taşır
+      F an=atan2f(P.z,P.x),w1=.5f+.5f*sinf(38*an+5*P.y+2*sinf(9*an)),w2=.5f+.5f*sinf(67*an-7*P.y+3*sinf(6*P.y+4*an)); V n2=norm(N+V(-sinf(an),0,cosf(an))*(.55f*(w1-.5f)+.35f*(w2-.5f))+V(0,.22f*(w2-.5f),0));
+      V q2=norm(d-n2*.20f),p2,m2; F t2; V th; if(dep<1&&hitB(toL(P+d*.02f),rotz(q2,-B.tilt),t2,p2,m2))th=shadeB(p2,m2,rotz(q2,-B.tilt),.004f); else th=backdrop(norm(q2+V(0,-.05f,0)));
+      F e2=1-sat(-dot(d,n2)); th=th*mix(V(.86f,.95f,.99f),V(.36f,.64f,.84f),ss(.25f,.95f,e2)); th=mix(th,env(refl(d,n2)),.06f+.5f*p5(e2)); F sp=sat(dot(refl(d,n2),norm(V(-.45f,.55f,.60f)))); th+=V(1.5f)*(powf(sp,22)*.55f+powf(sp,120)); be=mix(be,th,thin); re=mix(re,th,.75f*thin); }
+    V c=mix(be,re,sat(f*1.1f)); F sl=1-N.y; c+=V(.55f,.8f,.95f)*(.16f*ss(.15f,.8f,sl)*(1-thin)); V L=norm(V(-.5f,.75f,.42f)); c+=V(1.7f)*powf(sat(dot(r,L)),70); F fog=1-expf(-max(0.f,tg-14)*.10f); return mix(c,backdrop(V(d.x,max(d.y,0.f),d.z)),fog); }
+  if(s>=0)return dropShade(d,n,o+d*ts,colC,dep,.6f); if(tb<1e8f)return shadeB(bp,bn,ld,.004f); return backdrop(d); }
 V primC(V o,V d){ F t=(FZ-o.z)/d.z; V p=o+d*t; F h=hy(p.x,FZ); F lim=min(h,.55f); if(p.y>lim){ V c=colC(p,d,0); F e=p.y-lim; return mix(c,V(.93f,.985f,1.f),.55f*ss(.035f,.0f,e)); }
   V q; refr(d,V(0,0,1),1/1.333f,q); V c=colW(p,q,0); F e=lim-p.y; c=mix(c,V(.05f,.27f,.50f),.62f*ss(.055f,.012f,e)); c=mix(c,V(.92f,.985f,1.f),.8f*ss(.016f,.003f,e)); return c; }
 
