@@ -41,6 +41,13 @@ Hangi skill veya araçla yapılırsa yapılsın (C++, Blender, three.js, HyperFr
 - Örnek uygulama: `films/sekiz-katman/film.cpp`.
 - Kullanıcı bir video için "efektsiz" veya "sade" derse o videoda uygulanmaz.
 
+## Yönetmenlik kuralı
+
+- Her videonun tek cümlelik, o ürüne özel bir fikri olur; önceki filmin sahnesini, geçişini veya kamera hareketini tekrarlama. Fikirler: `films/PLAN.md`.
+- Önce hikâye ve kurgu, sonra efekt. İlk 2 saniyede merak, ortada dönüşüm, sonda ürün.
+- Render bitmeden kareleri yönetmen gözüyle ele; zayıf sahneyi yeniden çek.
+- Instagram ve YouTube'da yayın: yalnız resmî bağlantıyla (şifre isteme), her paylaşımdan önce videoyu ve metni göster, onay al.
+
 ## Ürün kuralı
 
 - Ürünler fotoğrafın aynısı olmalı: etiketi ve deseni gerçek fotoğraftan al, yazıyı yeniden yazma, renderi fotoğrafla yan yana karşılaştır.
