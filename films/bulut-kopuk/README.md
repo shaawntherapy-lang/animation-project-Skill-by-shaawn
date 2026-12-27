@@ -8,3 +8,12 @@ Fikir: "Ya bulutlar köpük olsaydı?" Kamera buluta girer, bulut avuçta köpü
 3. `hazirla.py`: haritalar, gerçek ürün fotoğrafı, yazılar. 4. `src/film.cpp`: hareket ve efektler. 5. `ses.sh`, `render.sh`.
 
 11 efekt: displacement (su, köpük), fraktal çay dalı (7-12 sn), alfa maske (yaprak, ürün, köpük), prosedürel doku (kabarcık filmi, bulut gölgesi), yumuşak gölge (arazi, taş), temas koyuluğu (ürün altı), düzlemsel yansıma (15 sn sonrası), akış haritası (bulut, su), parçacık (kabarcık, yaprak, polen), hacimsel ışık, bloom.
+
+## v2 (35 sn, `src/film2.cpp`)
+
+- Daha sakin kurgu: geçişler 1,1-1,5 sn, buluta giriş yaklaşık 3 sn.
+- Daha çok hareket: kadın elini şapkasına götürür (4 çizim), yüzünü ovar, gözünü açıp gülümser, suyu avuçlar; martılar, kapanan eller. Kol, kollu ve kolsuz karenin farkından ayrı katmana kesilir (`kol.py`) ve dirsekten döner.
+- Canlı altyazı: her Türkçe kelime sesle birlikte doğar, parlar, salınır, kabarcık olup uçar; altında küçük İngilizce. Kelime zamanları `hazirla2.py` içinde.
+- Anlatım, müzik, efekt: `ses2.sh`. Ses dosyaları depoda yok.
+
+Anlatım: "Bazen gökyüzüne bakıp düşünüyorum… Ya bulutlar, köpük olsaydı? / Biraz su… Ve avucunda, yumuşacık bir bulut. / İçinde, yeşil çayın yaprağı… kökü… ve tohumu. / Cildini nazikçe temizler. / Sonra ılık suyla, usulca durula. / Az karmaşa… Daha çok özen."

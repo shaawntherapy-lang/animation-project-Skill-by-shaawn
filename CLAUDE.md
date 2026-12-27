@@ -57,6 +57,8 @@ Kaynak: https://www.instagram.com/reel/DhbyNCWyFxr/ (9 plan, her biri yaklaşık
 - **Görünüş:** koyu mavi gökyüzü, dev kümülüs bulutları, güneş ışığı, canlı yeşil doğa, temiz çizgi ve boyama detayı; Makoto Shinkai ve Studio Ghibli havası. Özgün karakter; hiçbir filmin karakteri veya sahnesi kopyalanmaz.
 - **Hareket:** her planda tek, sakin hareket (rüzgâr, bulut, su, kabarcık) ve yavaş kamera.
 - **Yapım:** 1) Google görsel aracıyla ilk kareyi üret, onu diğer planlara referans ver ki kişi ve renk aynı kalsın. 2) Kişisiz arka plan karesi, derinlik ve maske çıkar. 3) Kendi kodumuzla paralaks, rüzgâr, bulut akışı, su ve 11 efekti ekle. 4) Ürün gerçek fotoğraftan konur, çizdirilmez. 5) Müzik ve efekt ElevenLabs. 1080x1920, 60 fps.
+- **Tempo (kullanıcı isteği):** sakin ve rahat; geçiş en az 1-1,5 sn, film 30-35 sn. Kişi de hareket etsin: aynı kareyi Google'a kolsuz ve farklı pozlarda çizdir, kolu ayrı katman yapıp eklemden döndür (`kol.py`).
+- **Altyazı:** canlı; her kelime sesle birlikte doğar ve parlar, sahnenin rengine uyar; altında küçük İngilizce satır.
 - **Plan geçişleri** hikâyeden doğar (bulut köpüğe dönüşür, kabarcık yeni sahneyi açar); müzik ölçüsüne oturur.
 - Örnek: `films/bulut-kopuk/`.
 

@@ -10,4 +10,4 @@ for y in range(0,H,T):
     h,w=min(T,H-y),min(T,W-x); t=pad[y:y+h+2*P,x:x+w+2*P].transpose(2,0,1).copy()
     e=net.create_extractor(); e.input('data',ncnn.Mat(t)); _,o=e.extract('output'); o=np.array(o).transpose(1,2,0)
     out[y*4:(y+h)*4,x*4:(x+w)*4]=o[P*4:(P+h)*4,P*4:(P+w)*4]
-Image.fromarray((out.clip(0,1)*255+.5).astype(np.uint8)).resize((2160,3840),Image.LANCZOS).save(sys.argv[2])
+Image.fromarray((out.clip(0,1)*255+.5).astype(np.uint8)).resize((round(W*20/7),round(H*20/7)),Image.LANCZOS).save(sys.argv[2])
