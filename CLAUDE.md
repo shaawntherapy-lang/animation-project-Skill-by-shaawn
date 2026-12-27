@@ -49,6 +49,18 @@ Hangi skill veya araçla yapılırsa yapılsın (C++, Blender, three.js, HyperFr
 - Render bitmeden kareleri yönetmen gözüyle ele; zayıf sahneyi yeniden çek.
 - Instagram ve YouTube'da yayın: yalnız resmî bağlantıyla (şifre isteme), her paylaşımdan önce videoyu ve metni göster, onay al.
 
+## Stil: "Rüya Gibi Yaz Animesi"
+
+Kullanıcı "انیمه‌ی تابستانی رؤیایی", "Dreamy Summer Anime" veya "Rüya gibi yaz animesi" derse bu stil kastedilir.
+Kaynak: https://www.instagram.com/reel/DhbyNCWyFxr/ (9 plan, her biri yaklaşık 3 sn).
+
+- **Görünüş:** koyu mavi gökyüzü, dev kümülüs bulutları, güneş ışığı, canlı yeşil doğa, temiz çizgi ve boyama detayı; Makoto Shinkai ve Studio Ghibli havası. Özgün karakter; hiçbir filmin karakteri veya sahnesi kopyalanmaz.
+- **Hareket:** her planda tek, sakin hareket (rüzgâr, bulut, su, kabarcık) ve yavaş kamera.
+- **Yapım:** 1) Google görsel aracıyla ilk kareyi üret, onu diğer planlara referans ver ki kişi ve renk aynı kalsın. 2) Kişisiz arka plan karesi, derinlik ve maske çıkar. 3) Kendi kodumuzla paralaks, rüzgâr, bulut akışı, su ve 11 efekti ekle. 4) Ürün gerçek fotoğraftan konur, çizdirilmez. 5) Müzik ve efekt ElevenLabs. 1080x1920, 60 fps.
+- **Plan geçişleri** hikâyeden doğar (bulut köpüğe dönüşür, kabarcık yeni sahneyi açar); müzik ölçüsüne oturur.
+- Örnek: `films/bulut-kopuk/`.
+
 ## Ürün kuralı
 
+- Ürün bilgisi (köken, içerik, kullanım): `films/URUNLER.md`. Gemini ve ChatGPT'ye iş verirken bu dosyayı da ver.
 - Ürünler fotoğrafın aynısı olmalı: etiketi ve deseni gerçek fotoğraftan al, yazıyı yeniden yazma, renderi fotoğrafla yan yana karşılaştır.
