@@ -1,0 +1,3 @@
+#!/bin/bash
+# gpt.sh <tur>: ChatGPT kareleri yönetmen gözüyle eleştirir (salt okunur)
+cd /home/user/ecobe-antigravity; timeout 280 codex exec -s read-only --skip-git-repo-check --ephemeral -C . -i shots$1/s.jpg -i assets/product.jpg -o log/gpt-elestiri$1.md "You are the art director; your direction is in log/gpt-yon.md and the brief in BRIEF.md. Image 1 is a contact sheet of real frames from the renderer, left to right, top to bottom, at seconds: $2. Image 2 is the real product. Judge strictly against your checklist. Max 450 words: for each shot list the worst visual faults in order of importance, each with a concrete fix a graphics programmer can act on. Then a score 0-10 per shot. Do not write files." </dev/null > log/gpt-e$1.log 2>&1; cat log/gpt-elestiri$1.md

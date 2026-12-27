@@ -6,15 +6,17 @@ Taslak. Her film kendi fikriyle ayrılır; imza ortaktır: tek damla, gerçek ü
 | Ürün | Yönetmen fikri | Durum |
 |---|---|---|
 | Yağlı Gül Suyu | "Bir Damla, İki Toprak": Isparta'dan Jeju'ya | bitti |
-| Hyaluronic Acid Boosting Ampoule | "Sekiz Katman": susuz toprak, 8 su katmanı | v2 bitti, Antigravity sürümü yapılıyor |
-| Saf Gül Yağı | Kapalı bir gülün içi katedral gibi; yapraklar tek tek düşer, hepsi tek altın damlada toplanır | fikir |
-| Atalık Akkunduz Unu | Tek çekim: bir buğday tanesi durur, çevresinde mevsimler ve kuşaklar döner; sonunda ekmek | fikir |
-| Jeju Green Tea Foam Cleanser | Çay teraslarının üstündeki bulutlar aslında köpük; kamera buluttan köpüğe geçer | fikir |
-| Green Calming Clear Toner | Fırtınalı bir göl tek damlayla aynaya döner; müzik de susar | fikir |
-| Vitamin C Serum | Karanlık odada damlanın içinde güneş doğar, ışık odayı gezer | fikir |
-| Ceramide Cream | Kar fırtınasında taş duvar; aralıkları krem doldurur, içeride sıcak ışık yanar | fikir |
-| Peptide Eye Cream | Gece, ay bir göz gibi; ipek iplikler gökyüzünü dokur, sabah olur | fikir |
-| Aloe maske | Çölde tek cam sera, içi serin ve yeşil | fikir |
-| Cica maske | Nefes alan orman: yapraklar aynı ritimde açılıp kapanır | fikir |
-| Collagen maske | Dev ipek kumaşa düşen küreler; kumaş yavaşça toparlanır | fikir |
-| Hyaluronic maske | Yağmur yukarı yağar, damlalar maskenin şeklini oluşturur | fikir |
+| Hyaluronic Acid Boosting Ampoule | "Sekiz Katman": susuz toprak, 8 su katmanı | v2 ve Antigravity sürümü bitti |
+| Saf Gül Yağı | Kapalı bir gülün içi katedral gibi; yapraklar tek tek düşer, hepsi 5 ml şişede tek altın damlada toplanır | fikir |
+| Atalık Akkunduz Unu | Devecipınar'da bir buğday tanesinin çevresinde dönen kamera, Kayseri'de dönen taş değirmene dönüşür; un kepeğiyle kadraja yağar | fikir |
+| Jeju Green Tea Foam Cleanser | "Bulut Köpük": bulutlar aslında köpük; kadın bulutu avuçlar, yüzünü yıkar. Stil: Rüya Gibi Yaz Animesi | yapılıyor |
+| Green Calming Clear Toner | Pamuk, gölün yüzeyinden tek geçişte dökülmüş yaprakları toplar; parmak ucu ritmiyle su aynaya döner, müzik de susar | fikir |
+| Vitamin C Serum | Bir Kakadu eriğinin içinden doğan ışık, odanın yalnız gölgede kalan yerlerini yavaşça aydınlatır | fikir |
+| Ceramide Cream | Kar fırtınasında beş farklı taş, bir elin hafif baskısıyla kenetlenip koruyucu duvarı tamamlar | fikir |
+| Peptide Eye Cream | 13 ipek iplik, göz çevresindeki masaj hareketini izleyerek gece göğünde dev bir göz dokur; sabah olur | fikir |
+| Aloe maske | Çölde dev bir aloe yaprağı açılır; kamera nemli, yarı saydam içinden geçip maskeye ulaşır | fikir |
+| Cica maske | Ormanda yürüyen kaplanın çizgileri, yaklaştıkça tek bir centella (kaplan otu) yaprağının damarlarına dönüşür | fikir |
+| Collagen maske | Toprağın altındaki turuncu havucun kesitinden çıkan lifler havada beyaz bir maske dokur: "Havuçtan bitkisel kolajen" | fikir |
+| Hyaluronic maske | Yedi yağmur sütunu yukarı yükselip tek bir maske olur; 20 dakika, gökyüzünün değişimiyle geçer | fikir |
+
+Fikirler ürün bilgisine göre ChatGPT ve Gemini ile gözden geçirildi (28 Aralık 2026). Kural: logoyu kaldırınca fikir hâlâ o ürünü anlatmalı. "Tek damla" imzası damla biçiminde olmayan ürünlerde (un, köpük, krem, maske) zorunlu değil.
