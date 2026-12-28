@@ -1,4 +1,4 @@
-# Bevira logo kapanışı (9 sn, 1080x1920, 60 fps)
+# Bevira logo kapanışı (10,2 sn, 1080x1920, 60 fps)
 
 Her Bevira videosunun sonuna eklenir. Hazır dosya: `bevira-logo.mp4`
 
@@ -15,7 +15,8 @@ Her Bevira videosunun sonuna eklenir. Hazır dosya: `bevira-logo.mp4`
 | 2,1–3,9 | iki yaprak açılır, kalp kapanır |
 | 4,1 / 5,3 | ses: "Bevira" / "Organics" (İngilizce okunuş) |
 | 3,7–5,5 | BEVIRA; 4,9–6,1 ORGANICS ve çizgiler |
-| 6,0–7,5 | slogan, "Glow" ışıldar; 9,0'a kadar bekleme |
+| 6,4–7,9 | ses ve yazı: "Reveal Your Nature" |
+| 7,9–8,7 | "Glow" yalnız yazı olarak belirir ve ışıldar (söylenmez); 10,2'ye kadar bekleme |
 
 Son logo, verilen logo dosyasının maskesidir (şekil ve renkler: zeytin 105,108,62; bordo 109,13,31).
 

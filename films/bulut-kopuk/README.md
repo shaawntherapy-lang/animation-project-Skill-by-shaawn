@@ -18,6 +18,6 @@ Fikir: "Ya bulutlar köpük olsaydı?" Kamera buluta girer, bulut avuçta köpü
 
 Anlatım: "Bazen gökyüzüne bakıp düşünüyorum… Ya bulutlar, köpük olsaydı? / Biraz su… Ve avucunda, yumuşacık bir bulut. / İçinde, yeşil çayın yaprağı… kökü… ve tohumu. / Cildini nazikçe temizler. / Sonra ılık suyla, usulca durula. / Az karmaşa… Daha çok özen."
 
-## v4 (43 sn)
+## v5 (43 sn)
 
-Son cümle "Az karmaşa… Daha çok özen." yerine markanın sloganı: "Reveal Your Nature, Glow" (yazı ve ses, İngilizce). Film kararmadan logo kapanışına geçer. `altyazi3.py` yalnız altyazıyı yeniler, `render3b.sh` yalnız son bölümü çizer (`film3`: `src/film2.cpp` derlemesi).
+Son cümle ("Az karmaşa… Daha çok özen.") yazı ve ses olarak çıkarıldı; slogan yalnız logo kapanışında. Film kararmadan logo kapanışına geçer. `altyazi3.py` yalnız altyazıyı yeniler, `render3b.sh` yalnız son bölümü çizer (`film3`: `src/film2.cpp` derlemesi).

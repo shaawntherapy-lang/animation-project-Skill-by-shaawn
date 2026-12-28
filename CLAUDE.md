@@ -64,7 +64,8 @@ Kaynak: https://www.instagram.com/reel/DhbyNCWyFxr/ (9 plan, her biri yaklaşık
 
 ## Logo kapanışı kuralı
 
-- Her Bevira videosu `films/bevira-logo/bevira-logo.mp4` ile biter: gül tarlası, açılan filizden logo, "Bevira Organics" sesi (İngilizce okunuş) ve "Reveal Your Nature, Glow" sloganı.
+- Her Bevira videosu `films/bevira-logo/bevira-logo.mp4` ile biter: gül tarlası, açılan filizden logo, "Bevira Organics… Reveal your nature" sesi (İngilizce okunuş) ve "Reveal Your Nature, Glow" yazısı. "Glow" söylenmez, yalnız görünür.
+- Slogan yalnız logo kapanışında geçer; filmin içinde ne yazılır ne söylenir.
 - Ekleme: `bash films/bevira-logo/ekle.sh film.mp4 cikis.mp4 [gecis_sn] [film_bitis_sn]`. Geçiş en az 1,3 sn; filmdeki konuşma geçişten önce bitmeli.
 - Slogan her yerde aynen: **Reveal Your Nature, Glow**. Logo rengi ve şekli değiştirilmez.
 

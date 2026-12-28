@@ -2,11 +2,10 @@
 # anlatım (kullanıcının kendi sesi) + müzik + efekt -> ses/mix3.wav
 cd /home/user/kopuk/ses
 S(){ echo "[v$1]atrim=$2:$3,asetpts=PTS-STARTPTS,afade=t=in:d=0.03,afade=t=out:st=$(python3 -c "print($3-$2-0.12)"):d=0.12,adelay=$(python3 -c "print(int(($2+$4)*1000))"):all=1[s$1];"; }
-ffmpeg -v error -y -i v2/muzik.mp3 -i ruzgar.mp3 -i kopuk.mp3 -i su.mp3 -i esinti.mp3 -i v2/anlatim.mp3 -i v2/sl2.mp3 -filter_complex "
+ffmpeg -v error -y -i v2/muzik.mp3 -i ruzgar.mp3 -i kopuk.mp3 -i su.mp3 -i esinti.mp3 -i v2/anlatim.mp3 -filter_complex "
 [5]aformat=sample_rates=48000:channel_layouts=stereo,highpass=f=75,equalizer=f=250:t=q:w=1:g=-1.5,equalizer=f=4500:t=q:w=1:g=1.5,acompressor=threshold=-36dB:ratio=2.6:attack=8:release=220,volume=16dB,asplit=5[v1][v2][v3][v4][v5];
 $(S 1 0.05 6.0 .84)$(S 2 6.75 11.3 2.02)$(S 3 11.8 16.9 5.38)$(S 4 17.2 19.6 5.54)$(S 5 20.05 23.8 6.06)
-[6]aformat=sample_rates=48000:channel_layouts=stereo,highpass=f=75,equalizer=f=250:t=q:w=1:g=-1.5,equalizer=f=4500:t=q:w=1:g=1.5,acompressor=threshold=-36dB:ratio=2.6:attack=8:release=220,volume=14.5dB,atrim=0.1:3.2,asetpts=PTS-STARTPTS,afade=t=in:d=0.03,afade=t=out:st=3.0:d=0.1,adelay=30800:all=1[s6];
-[s1]volume=1.5dB[s1b];[s6]volume=3dB[s6b];[s5]volume=3.5dB[s5b];[s3]volume=1.5dB[s3b];[s1b][s2][s3b][s4][s5b][s6b]amix=inputs=6:normalize=0,apad,atrim=0:36.2,asplit=2[va][vk0];[va]asplit=2[vkuru][vy];[vy]aecho=0.6:0.5:47|83:0.16|0.10,volume=-9dB[vyan];
+[s1]volume=1.5dB[s1b];[s5]volume=3.5dB[s5b];[s3]volume=1.5dB[s3b];[s1b][s2][s3b][s4][s5b]amix=inputs=5:normalize=0,apad,atrim=0:36.2,asplit=2[va][vk0];[va]asplit=2[vkuru][vy];[vy]aecho=0.6:0.5:47|83:0.16|0.10,volume=-9dB[vyan];
 [0]aformat=sample_rates=48000:channel_layouts=stereo,atrim=0:36.2,dynaudnorm=f=700:g=9:p=0.45:m=16:r=0.055:b=1,acompressor=threshold=-27dB:ratio=3:attack=40:release=500,volume='1.55*(1-0.25*min(1,max(0,(t-16.2)/1.2))*min(1,max(0,(29.6-t)/1.2)))':eval=frame[m0];[m0][vk0]sidechaincompress=threshold=0.02:ratio=4.5:attack=120:release=700:makeup=1[m];
 [1]aformat=sample_rates=48000:channel_layouts=stereo,aloop=loop=-1:size=1100000,atrim=0:36.2,volume=13dB,afade=t=in:d=1[r];
 [2]aformat=sample_rates=48000:channel_layouts=stereo,highpass=f=300,asplit=3[k1][k2][k3];

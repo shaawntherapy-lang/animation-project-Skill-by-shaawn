@@ -37,8 +37,7 @@ L=[ # (kayma, bitiş, taban y, palet, punto, TR satırlar [(kelime,bas,son,vurgu
  (2.02,13.1,205,1,92,[[('Ve',8.08,8.16,0),('avucunda',8.24,9.08,0)],[('yumuşacık',9.28,9.84,1),('bir',9.92,10,0),('bulut.',10.08,10.52,1)]],'and in your palms, the softest cloud.',0),
  (5.38,21.75,200,2,90,[[('İçinde,',11.92,12.68,0),('yeşil',12.88,13.12,1),('çayın',13.2,13.52,1)],[('yaprağı…',13.56,14.4,0),('kökü…',14.64,15.3,0)],[('ve',15.49,15.52,0),('tohumu.',15.68,16.33,0)]],'Inside: green tea leaf, root and seed.',0),
  (5.54,25.75,205,1,104,[[('Cildini',17.36,17.76,0),('nazikçe',17.84,18.32,1)],[('temizler.',18.4,19.06,0)]],'It gently cleanses your skin.',0),
- (6.06,29.5,470,0,96,[[('Sonra',20.24,20.88,0),('ılık',20.96,21.2,1),('suyla,',21.28,22.04,1)],[('usulca',22.08,22.56,1),('durula.',22.64,23.2,0)]],'Then rinse softly with warm water.',0),
- (30.7,99,742,3,60,[[('Reveal',.24,.72,0),('Your',.8,.88,0),('Nature,',.96,1.49,0),('Glow',2.12,3.03,1)]],'',0)]
+ (6.06,29.5,470,0,96,[[('Sonra',20.24,20.88,0),('ılık',20.96,21.2,1),('suyla,',21.28,22.04,1)],[('usulca',22.08,22.56,1),('durula.',22.64,23.2,0)]],'Then rinse softly with warm water.',0)]
 out=[];n=0
 def parca(t,f,p,isl=1):
     ft=ImageFont.truetype(F+f+'.ttf',p); w=int(ft.getlength(t))+120; h=int(p*1.5)+100; im=Image.new('L',(w,h),0); ImageDraw.Draw(im).text((60,50+p),t,font=ft,fill=255,anchor='ls',stroke_width=isl,stroke_fill=255)

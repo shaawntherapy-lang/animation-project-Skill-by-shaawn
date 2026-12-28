@@ -134,10 +134,10 @@ int main(int ac,char**av){int f0=atoi(av[1]),f1=atoi(av[2]),st=ac>3?atoi(av[3]):
         if(y<770){int h=0;F e=1e9;for(int i=0;i<6;i++)if(fabs(x-hx[i])<e){e=fabs(x-hx[i]);h=i;}F p=(t-(3.74f+.13f*h))/1.05f;if(p>0){F ak=(1-ss(.25f,.9f,p))*13;F n[6];smp<6>(lg.data(),2160,2000,(x+fx*ak)*2+.5f,(y+fy*ak)*2+.5f,n);F D=sqrt(pow(x-hx[h],2)+pow((y-hy)*1.1f,2))/72+fx*1.5f+.25f;F r=(1-pow(1-cl(p),1.8f))*2.0f;F a=ss(0,.30f,r-D);F is=1-ss(.1f,.75f,r-D);V3 c=mx(BOR,rgb(206,74,112),is*(1-ss(.7f,1,p)));o=mx(o,c,lp(n[1],m[1],ss(.8f,1,p))*a);}}
         else if(y<840){F p=(t-4.86f)/.85f;if(p>0){F D=fabs(x-540)/205+fx*.7f+.15f;F r=p*1.75f;F a=ss(0,.35f,r-D);F ak=(1-ss(.2f,.9f,r-D))*12;F n[6];smp<6>(lg.data(),2160,2000,(x+fx*ak)*2+.5f,(y+fy*ak)*2+.5f,n);V3 c=mx(BOR,rgb(196,80,104),1-ss(.1f,.7f,r-D));o=mx(o,c,n[2]*a);
             F li=ss(0,30,(250+190*s5(5.1f,6.1f,t))-fabs(x-540));o=mx(o,BOR,m[3]*li*ss(5.1f,5.3f,t));}}
-        else{F p=(t-5.95f)/1.25f;if(p>0){F D=(x-240)/600.f;F a=ss(0,.22f,p*1.25f-D);F ky=(1-a)*9;F n[6];smp<6>(lg.data(),2160,2000,x*2+.5f,(y-ky)*2+.5f,n);o=mx(o,BOR,n[4]*a);F gl=ss(7.0f,7.5f,t);F nb=.86f+.14f*sin((t-7.4f)*2.6f);V3 altin=mx(BOR,rgb(150,60,12),gl);o=mx(o,altin,n[5]*a);F bd=(x-(690+(t-7.05f)*230));em[y*W+x]=em[y*W+x]+V3{.55f,.38f,.16f}*(n[5]*a*gl*(.0f*nb+.65f*exp(-bd*bd/420)));}}}
+        else{F p=(t-6.42f)/1.55f;if(p>0){F D=(x-240)/600.f;F a=ss(0,.22f,p*1.25f-D);F ky=(1-a)*9;F n[6];smp<6>(lg.data(),2160,2000,x*2+.5f,(y-ky)*2+.5f,n);o=mx(o,BOR,n[4]*a);F gl=ss(8.0f,8.7f,t),ga=ss(0,.35f,(t-7.88f)/.85f-(x-700)/220.f*.65f);F nb=.86f+.14f*sin((t-8.4f)*2.6f);V3 altin=mx(BOR,rgb(150,60,12),gl);o=mx(o,altin,n[5]*ga);F bd=(x-(690+(t-8.15f)*210));em[y*W+x]=em[y*W+x]+V3{.55f,.38f,.16f}*(n[5]*ga*gl*(.0f*nb+.65f*exp(-bd*bd/420)));}}}
     }
     // Glow halesi
-    {F gl=ss(6.95f,7.55f,t)*(.85f+.15f*sin((t-7.4f)*2.6f));if(gl>0){
+    {F gl=ss(7.95f,8.65f,t)*(.85f+.15f*sin((t-8.4f)*2.6f));if(gl>0){
       #pragma omp parallel for
       for(int y=780;y<1000;y++)for(int x=560;x<960;x++){F u=(x-GLX)/92.f,v=(y-886)/44.f;F k=exp(-(u*u+v*v))*gl*.42f;im[y*W+x]=mx(im[y*W+x],rgb(255,226,158),k);}}}
     if(gm>.01f)nokta(540,LY(604),95,{1,.80f,.50f},.26f*gm);
