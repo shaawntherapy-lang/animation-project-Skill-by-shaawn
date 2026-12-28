@@ -65,5 +65,5 @@ Kaynak: https://www.instagram.com/reel/DhbyNCWyFxr/ (9 plan, her biri yaklaşık
 ## Ürün kuralı
 
 - Ürün bilgisi (köken, içerik, kullanım): `films/URUNLER.md`. Gemini ve ChatGPT'ye iş verirken bu dosyayı da ver.
-- **Yalnız EcoBe ürünleri** için resmî EcoBe sitesi de kaynaktır (fotoğraf ve ürün ayrıntısı): https://m.en.ecobecosmetics.com/. Diğer Bevira ürünlerinde kullanılmaz; onlar için bevirabeauty.com.
+- **Yalnız EcoBe ürünleri** için resmî EcoBe sitesi de kaynaktır (fotoğraf ve ürün ayrıntısı): https://m.en.ecobecosmetics.com/ (indirme: `scripts/ecobe-foto.sh`). Diğer Bevira ürünlerinde kullanılmaz; onlar için bevirabeauty.com.
 - Ürünler fotoğrafın aynısı olmalı: etiketi ve deseni gerçek fotoğraftan al, yazıyı yeniden yazma, renderi fotoğrafla yan yana karşılaştır.

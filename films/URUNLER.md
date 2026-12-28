@@ -15,7 +15,9 @@ Kaynak: bevirabeauty.com ürün sayfaları, 28 Aralık 2026'da okundu. Filmdeki 
 
 ## EcoBe serisi
 
-Menşe: ürün sayfalarında ülke **yazmıyor**. Kullanıcı Kore ürünü olduğunu söyledi; site genelde "Korean skincare philosophy" diyor, köpüğün adında Jeju geçiyor. "Made in Korea" yazmadan önce kutudan doğrula.
+Kaynak: bevirabeauty.com ve resmî EcoBe sitesi (https://m.en.ecobecosmetics.com/). Fotoğraflar: `scripts/ecobe-foto.sh`.
+
+**Menşe: Kore Cumhuriyeti** (resmî sitedeki ürün bilgi tablosu). Satıcı JK COS Co., Ltd., Seul.
 
 | Ürün | Ne yapar (site) | Öne çıkan içerik | Kullanım |
 |---|---|---|---|
@@ -31,6 +33,20 @@ Menşe: ürün sayfalarında ülke **yazmıyor**. Kullanıcı Kore ürünü oldu
 | Hyaluronic maske | Nemlendirir, kuru ve mat cildi canlandırır | 7 tür hiyalüronik asit | aynı |
 
 Maskeler vegan, tek kullanımlık, 25 ml; kutuda 10 adet.
+
+### Resmî EcoBe sitesinden ek bilgi
+
+- **Bütün seri:** vegan formül, parfümsüz, hayvan deneyi yok, FSC sertifikalı kâğıt ambalaj. Altı bakım ürününde The Vegan Society onayı, maskelerde Kore vegan belgesi var.
+- **Köpük:** düşük pH; yıkadıktan sonra gerginlik bırakmaz. Dokusu kremsi, beyaz ve yoğun.
+- **Toner, 150 ml:** 4 nazik arındırıcı (AHA, BHA, PHA, LHA) ve 5 yatıştırıcı. Pamuğa dökülüp silinir. Sıvı su yeşili.
+- **C vitamini serumu, 50 ml:** limon, saf C vitamini, Kakadu eriği. Sıvı altın sarısı; pompalı şişe.
+- **Hiyalüronik ampul, 30 ml:** farklı boylarda 8 hiyalüronik asit. Sıvı açık mavi; damlalıklı şişe.
+- **Seramid krem, 50 ml:** yenilenmiş formül, silikonsuz. Kavanoz; krem yumuşak tepeli.
+- **Peptit göz kremi, 20 ml:** 13 peptit; pembe tüp, ince uç.
+- **Maskeler:** 4 çeşit (Hyaluronic mavi, Collagen pembe, Cica yeşil, Aloe açık yeşil). Yüzde 10-20 dakika. **Ambalaj yenilendi:** filmde `maske-tekli/` ve `maske-10lu/` içindeki yeni tasarımı kullan; Bevira'nın elindeki stokta hangisi olduğunu sor.
+- **Bakım sırası:** köpük, toner, maske, göz kremi, seramid krem.
+- **Klinik sonuç ve yüzdeler** (13 %, 4 kat, 10 katman, anket 100 % vb.) sitede var ama küçük gruplarla (20-31 kişi) ölçülmüş; marka yazılı onay vermeden filme konmaz.
+- Sitedeki "anti-inflammatory", "detox", "damage care" gibi ifadeler filmde kullanılmaz.
 
 ## Dikkat
 - Saf Gül Yağı sayfasındaki "325 MHz frekans, enerji" ve un sayfasındaki "şifa" ifadeleri filmde kullanılmaz: kanıtlanamaz iddialar.
