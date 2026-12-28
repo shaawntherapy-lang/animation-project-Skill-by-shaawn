@@ -18,6 +18,6 @@ Fikir: "Ya bulutlar köpük olsaydı?" Kamera buluta girer, bulut avuçta köpü
 
 Anlatım: "Bazen gökyüzüne bakıp düşünüyorum… Ya bulutlar, köpük olsaydı? / Biraz su… Ve avucunda, yumuşacık bir bulut. / İçinde, yeşil çayın yaprağı… kökü… ve tohumu. / Cildini nazikçe temizler. / Sonra ılık suyla, usulca durula. / Az karmaşa… Daha çok özen."
 
-## v5 (43 sn)
+## v6 (44 sn)
 
-Son cümle ("Az karmaşa… Daha çok özen.") yazı ve ses olarak çıkarıldı; slogan yalnız logo kapanışında. Film kararmadan logo kapanışına geçer. `altyazi3.py` yalnız altyazıyı yeniler, `render3b.sh` yalnız son bölümü çizer (`film3`: `src/film2.cpp` derlemesi).
+Son cümle ("Az karmaşa… Daha çok özen.") yazı ve ses olarak çıkarıldı; ürün sahnesinde ad söylenir: "Jeju Green Tea Foam Cleanser" (İngilizce); slogan yalnız logo kapanışında. Film kararmadan logo kapanışına geçer. `altyazi3.py` yalnız altyazıyı yeniler, `render3b.sh` yalnız son bölümü çizer (`film3`: `src/film2.cpp` derlemesi).
