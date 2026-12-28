@@ -29,7 +29,7 @@ struct Im{int w=0,h=0,n=0;vector<unsigned char>p;
 struct Sp{int w=0,h=0;vector<f>p;void yukle(const string&s,bool bas=true,int ww=0,int hh=0){FILE*F=fopen(("veri/"+s).c_str(),"rb");if(!F)hata(s);w=ww;h=hh;if(bas){int d[2];if(fread(d,4,2,F)!=2)hata(s);w=d[0];h=d[1];}vector<_Float16>q(size_t(w)*h*4);if(fread(q.data(),2,q.size(),F)!=q.size())hata(s);fclose(F);p.resize(q.size());for(size_t i=0;i<q.size();i++)p[i]=q[i];}
  bool al(f x,f y,f*o)const{x-=.5f;y-=.5f;if(x<0||y<0||x>=w-1||y>=h-1){o[0]=o[1]=o[2]=o[3]=0;return false;}int i=x,j=y;f a=x-i,b=y-j;const f*A=&p[(size_t(j)*w+i)*4],*C=A+w*4;f k0=(1-a)*(1-b),k1=a*(1-b),k2=(1-a)*b,k3=a*b;for(int c=0;c<4;c++)o[c]=A[c]*k0+A[c+4]*k1+C[c]*k2+C[c+4]*k3;return true;}};
 struct Fr{vector<V>c;Fr():c(W*H){}V&at(int x,int y){return c[y*W+x];}V s(f x,f y)const{x=cl(x,0,W-1.001f);y=cl(y,0,H-1.001f);int i=x,j=y;f p=x-i,q=y-j;const V*A=&c[j*W+i];return mx(mx(A[0],A[1],p),mx(A[W],A[W+1],p),q);}};
-Im P1,M1,T1,S1,S1b,UN; Sp WS[5][5],GS[6][2],HS[2],TD; f SAP[5]; f TM[9],TI[9];
+Im P1,M1,T1,S1,S1M,S1b,UN; Sp WS[5][5],GS[6][2],HS[2],TD; f SAP[5]; f TM[9],TI[9];
 struct Deg{Im p,a,m;Sp t;f M[9],I[9],dx,dy,dk;}; Deg ET,K2;
 void pr(const f*M,f x,f y,f&u,f&v){f w=M[6]*x+M[7]*y+M[8];u=(M[0]*x+M[1]*y+M[2])/w;v=(M[3]*x+M[4]*y+M[5])/w;}
 void okuM(const char*s,f*a,int n){FILE*F=fopen(s,"r");if(!F)hata(s);for(int i=0;i<n;i++)if(fscanf(F,"%f",a+i)!=1)hata(s);fclose(F);}
@@ -56,8 +56,9 @@ void elCiz(Fr&F,f t,f hx,f hy,f ro){const f k=1.05f/2;const Sp&A=HS[0];f cr=cosf
  for(int y=max(0,(int)hy-60);y<min(H,(int)(hy+860));y++)for(int x=max(0,(int)hx-40);x<=x1;x++){f dx=x+.5f-px,dy=y+.5f-py;f u=(dx*cr+dy*sr)+px-hx,v=(-dx*sr+dy*cr)+py-hy;u/=1.05f;v/=1.05f;
   f w=ss(470,690,v);u+=w*(9*sinf(t*2.0f+u*.011f)+5*sinf(t*3.4f+u*.02f+2));v+=w*(6*sinf(t*1.7f+u*.016f+1)); // parmaklar tek tek kıpırdar
   f o[4];if(!A.al(u/k*1.05f,v/k*1.05f,o)||o[3]<.004f)continue;V c(o[0],o[1],o[2]);f al=ss(690,520,v);c=c*mx(.80f,1.10f,al);c=c*V(1.04f,.99f,.93f);V&p=F.at(x,y);p=p*(1-o[3])+c;}}
+Sp DAG; // Erciyes: gerçek yükseklik verisinden, kuzeybatı yüzü
 void A(Fr&F,f t){f cam=camA(t);const f hz=905;f zk=1+.05f*ss(0,10,t);
- for(int y=0;y<H;y++)for(int x=0;x<W;x++){f X=(x-540)/zk/2.62f+430+cam*46,Y=(y-hz)/zk/2.62f+367;V c=P1.al(X,Y).c;c=c*V(1.0f,1.0f,1.02f);f gu=expf(-(powf((x-1010)/620.f,2)+powf((y-800)/520.f,2)));c=c+V(1,.80f,.48f)*(gu*.20f);F.at(x,y)=c;}
+ for(int y=0;y<H;y++)for(int x=0;x<W;x++){f X=(x-540)/zk/2.62f+430+cam*46,Y=(y-hz)/zk/2.62f+367;V c=P1.al(X,Y).c;if(y<1000){f o[4];f zd=1+.022f*ss(0,10,t);if(DAG.al((x-540)/zd/1.12f+508+cam*62,(y-hz)/zd/1.12f+622,o))c=c*(1-o[3])+V(o[0],o[1],o[2]);}c=c*V(1.0f,1.0f,1.02f);f gu=expf(-(powf((x-1010)/620.f,2)+powf((y-800)/520.f,2)));c=c+V(1,.80f,.48f)*(gu*.20f);F.at(x,y)=c;}
  f hx,hy,ro;elYer(t,hx,hy,ro);Golge G;G.x=hx+700;G.y=hy+930;G.rx=330;G.ry=330;G.a=.50f*s5(.8f,2.8f,t)*(1-s5(8.8f,10.2f,t));
  bool el=false;for(auto&b:BA){if(!el&&b.z<.985f){elCiz(F,t,hx,hy,ro);el=true;}
   f xs=540+(b.X-cam)*1000/b.z*zk;f s=.95f/b.z*zk;if(xs<-900*s-200||xs>W+900*s+200)continue;
@@ -149,7 +150,7 @@ void Dsah(Fr&F,f t){f e=s5(T_DAL,T_SON,t);const f s0=.73f,s1=3.46f;f gir=1+.035f
   f ex=(ux-400)*KS,ey=(uy-850)*KS+34;f gm=0,kx=0,ky=0;
   if(ger>0){f an=mx(1.118f,1.061f,s5(T_GER+.6f,T_SON+.3f,t));kx=506.7f+(ex-494.2f)*1.061f;ky=457.3f+(ey-458.3f)*an;f d=hypotf(x-hx,(y-hy)*.9f);f R=1500*s5(0,2.3f,ger)-130;f n=fb(ex*.012f,ey*.012f,4,33);gm=ss(R+95,R-95,d+(n-.45f)*300)*ss(-2,14,kx)*ss(1026,1010,kx)*ss(-2,14,ky)*ss(1026,1010,ky);}
   if(gm<1){f a=0;V b;if(ux>-4&&uy>-4&&ux<1028&&uy<1540){D4 q=UN.al(ux*2.5f,uy*2.5f);b=q.c;a=q.a;}
-   if(a<.999f&&bou>0){f sx=(x-540)/bs+540,sy=(y-1330)/bs+1330;V g=bf<1?S1.al(sx,sy).c:V(0);V g2=S1b.al(sx*.5f,sy*.5f).c;c=mx(g,g2,sy<1270?max(bf,.55f):bf);{f go=ss(560,120,sy)*(1-bf);c=mx(c,c*V(.20f,.40f,.72f),go);}c=c*V(1.04f,.97f,.86f)*mx(.92f,1.f,ss(1900,1300,y));
+   if(a<.999f&&bou>0){f sx=(x-540)/bs+540,sy=(y-1330)/bs+1330;V g=bf<1?S1.al(sx,sy).c:V(0);V g2=S1b.al(sx*.5f,sy*.5f).c;c=mx(g,g2,sy<1270?max(bf,.55f):bf);{f go=ss(560,120,sy)*(1-bf)*(1-.74f*S1M.al(sx,sy).c.x);c=mx(c,c*V(.20f,.40f,.72f),go);}c=c*V(1.04f,.97f,.86f)*mx(.92f,1.f,ss(1900,1300,y));
      // yumuşak gölge, temas karartması (AO) ve düzlemsel yansıma
      f dy=y-tab,rx=(x-px)/(455*s);if(sy>1275){f sh=.74f*expf(-powf(max(0.f,fabsf(rx-.10f)-.93f)/.10f,2))*expf(-powf((dy-6*s)/((dy>0?72:120)*s),2));f uz=.52f*expf(-powf(max(0.f,fabsf(rx-.42f+dy/(900*s))-.85f)/.20f,2))*ss(150*s,-160*s,dy)*(dy<60*s?1.f:0.f)*ss(60*s,20*s,dy);f ao=.72f*expf(-powf(max(0.f,fabsf(rx)-.95f)/.03f,2))*expf(-powf(dy/(15*s),2));c=c*(1-max(sh,uz))*(1-ao);
       if(dy>0&&dy<230*s){f ry=1488-dy/s*1.25f;f wob=6*(ns(x*.05f,y*.3f,3)-.5f);V r(0);f ra=0;for(int i=-2;i<=2;i++){D4 q=UN.al((ux+wob+i*7)*2.5f,(ry+i*6)*2.5f);r=r+q.c*(q.a*.2f);ra+=q.a*.2f;}f k=.20f*expf(-dy/(90*s))*(.55f+.9f*ns(x*.02f,y*.12f,4));c=c*(1-ra*k*.5f)+r*k;}}}
@@ -177,8 +178,8 @@ int main(int c,char**v){int i0=atoi(v[1]),n=atoi(v[2]),st=c>3?atoi(v[3]):1;for(i
  f tmin=i0/60.f,tmax=(i0+(n-1)*st)/60.f;auto lz=[&](f a,f b){return tmax>=a&&tmin<=b;};
  for(int i=0;i<5;i++){for(int l=0;l<5;l++)WS[i][l].yukle("w"+to_string(i)+"."+to_string(l));char s[40];sprintf(s,"veri/w%d.txt",i);okuM(s,&SAP[i],1);}
  for(int i=0;i<6;i++)for(int l=0;l<2;l++)GS[i][l].yukle("g"+to_string(i)+"."+to_string(l));
- if(lz(0,11.2f)){P1.yukle("p1");HS[0].yukle("h.0");kurA();}if(lz(9,17.7f))M1.yukle("m1");if(lz(15.5f,24)){T1.yukle("t1");TD.yukle("tas.d",false,1500,1500);f a[18];okuM("veri/tas.txt",a,18);memcpy(TM,a,36);memcpy(TI,a+9,36);}
- if(lz(22,99)){S1.yukle("s1");S1b.yukle("s1b");UN.yukle("un");for(auto p:{make_pair(&ET,string("et")),make_pair(&K2,string("k2"))}){p.first->p.yukle(p.second+".p");p.first->a.yukle(p.second+".a");p.first->m.yukle(p.second+".m");p.first->t.yukle(p.second+".t");f a[21];okuM(("veri/"+p.second+".txt").c_str(),a,21);memcpy(p.first->M,a,36);memcpy(p.first->I,a+9,36);p.first->dx=a[18];p.first->dy=a[19];p.first->dk=a[20];}}
+ if(lz(0,11.2f)){P1.yukle("p1");DAG.yukle("dag");HS[0].yukle("h.0");kurA();}if(lz(9,17.7f))M1.yukle("m1");if(lz(15.5f,24)){T1.yukle("t1");TD.yukle("tas.d",false,1500,1500);f a[18];okuM("veri/tas.txt",a,18);memcpy(TM,a,36);memcpy(TI,a+9,36);}
+ if(lz(22,99)){S1.yukle("s1");S1b.yukle("s1b");S1M.yukle("s1m");UN.yukle("un");for(auto p:{make_pair(&ET,string("et")),make_pair(&K2,string("k2"))}){p.first->p.yukle(p.second+".p");p.first->a.yukle(p.second+".a");p.first->m.yukle(p.second+".m");p.first->t.yukle(p.second+".t");f a[21];okuM(("veri/"+p.second+".txt").c_str(),a,21);memcpy(p.first->M,a,36);memcpy(p.first->I,a+9,36);p.first->dx=a[18];p.first->dy=a[19];p.first->dk=a[20];}}
  {FILE*Fy=fopen("veri/yazi.bin","rb");int k;if(!Fy||fread(&k,4,1,Fy)!=1)hata("yazi");while(k--){Yz q;f d[4];if(fread(d,4,4,Fy)!=4)hata("yazi");q.a=d[0];q.b=d[1];q.y=d[2];q.h=d[3];q.m.resize(q.h*W);q.t.resize(q.h*W);if(fread(q.m.data(),1,q.m.size(),Fy)!=q.m.size()||fread(q.t.data(),2,q.t.size(),Fy)!=q.t.size())hata("yazi");YZ.push_back(q);}fclose(Fy);}
  Fr X,Y,Z;vector<unsigned char>out(W*H*3);
  for(int k=0;k<n;k++){int fr=i0+k*st;f t=fr/60.f;

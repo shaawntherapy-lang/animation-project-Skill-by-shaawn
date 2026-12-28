@@ -66,7 +66,7 @@ void petal(V2 m,F boy,F a,F b,F c,V3 dip,V3 uc,F blur,F opak){const int N=13;vec
   ciz(k,N,N,[&](F v,F u,V2 n,V2 p)->Renk{V3 q=mx(dip,uc,ss(.05,.8,v));F l=fabs(n.x);F tr=n.x<0?1.f:0.f;q=q*(.72f+.34f*l);q=q+V3{.16f,.07f,.06f}*(tr*.6f+.4f*(1-l));F dm=fabs(sin(u*11+sin(v*6)));q=q*(1-.05f*exp(-dm*dm*14));return{q,.97f};},2,blur,opak);}
 const F HB[6][2]={{0,0}};
 int main(int ac,char**av){int f0=atoi(av[1]),f1=atoi(av[2]),st=ac>3?atoi(av[3]):1;
-  pl=yukU("veri/plaka.bin",2160u*3840*3);el=yukU("veri/el.bin",2160u*800*4);lg=yukU("veri/logo.bin",2160u*2000*6);al=yukF("veri/alan.bin",540*960*4);se=yukF("veri/serit.bin",2*400*4);hazir();
+  pl=yukU("veri/plaka.bin",2160u*3840*3);el=yukU("veri/el.bin",2160u*800*4);lg=yukU("veri/logo.bin",2160u*2000*6);al=yukF("veri/alan.bin",540*960*4);auto dg=yukU("veri/dag.bin",1344u*756*4),gm=yukU("veri/gok.bin",1080u*1920);se=yukF("veri/serit.bin",2*400*4);hazir();
   // harf merkezleri
   F hx[6],hy=(LY(638)+LY(752))/2;{FILE*p=fopen("veri/harf.txt","r");for(int i=0;i<6;i++)if(fscanf(p,"%f",&hx[i])!=1)return 1;fclose(p);}
   vector<U8>out(W*H*3);
@@ -92,6 +92,8 @@ int main(int ac,char**av){int f0=atoi(av[1]),f1=atoi(av[2]),st=ac>3?atoi(av[3]):
       if(ca>.02f){F gb=fbm(q.x*.009f+t*.10f,q.y*.007f-t*.05f,3);o=o*(1-ca*.20f*ss(.52f,.34f,gb));F yl=ca*ss(.5f,.68f,gb);o=o+o*V3{.42f,.30f,.16f}*yl;}
       // gökyüzü markanın pudra rengine
       if(gk>0){V3 h=mx(MARKA,rgb(252,238,230),.55f*exp(-((x-250)*(x-250)+(y-620.f)*(y-620))/(520.f*520)));o=mx(o,h,gk*(.25f+.55f*marka));}
+      // Erciyes (doğu yüzü, karlı): gül tarlasının arkasında, kendi derinliğinde; logo gelince sise çekilir
+      if(y<1100){F zd=1+z*.42f;F mx1=(pv.x+(x-pv.x)/zd-700)/1.06f+672,my=(pv.y+(y-pv.y)/zd-566)/1.06f+304;if(mx1>1&&mx1<1342&&my>1&&my<754){F gk1;smp<1>(gm.data(),1080,1920,q.x,q.y,&gk1);F d[4];smp<4>(dg.data(),1344,756,mx1,my,d);V3 dc={d[0],d[1],d[2]};F si=fbm(x*.0032f-t*.05f,y*.009f+t*.02f,3);F yk=ss(330,640,my);F pu=cl(.04f+.54f*marka+yk*(.18f+.25f*marka)+(si-.42f)*.7f*(.35f+yk));dc=mx(dc,o,pu);o=mx(o,dc,d[3]*gk1);}}
       // ışık huzmeleri
       {F ax=x+240,ay=y-420;F an=atan2(ay,ax),r=sqrt(ax*ax+ay*ay);F b=fbm(an*5.5f+t*.05f,t*.09f+2,2);F k=ss(.22f,.70f,b)*exp(-r/1000)*ss(-.35f,.15f,an)*isin;em[y*W+x]=em[y*W+x]+V3{.22f,.15f,.09f}*(k*(.75f-.35f*marka*gk));}
       // sis

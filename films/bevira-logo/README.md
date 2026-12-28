@@ -6,7 +6,7 @@ Her Bevira videosunun sonuna eklenir. Hazır dosya: `bevira-logo.mp4`
 
 `film_bitis_sn`: film kendi sonunda kararıyorsa kararmanın başladığı an. Konuşma geçişten önce bitmiş olmalı.
 
-**Hikâye:** Şafakta gül tarlası. Bir el gülleri okşayıp geçer; dokunduğu yerden bir filiz yükselir, iki yaprağı eğreltiotu gibi açılıp logonun kalbini oluşturur. Kalpten düşen çiy damlası suda halka yapar. Altı gül yaprağı BEVIRA'nın altı harfine dönüşür. Slogan: "Reveal Your Nature, Glow"; "Glow" altın gibi ışıldar.
+**Hikâye:** Şafakta gül tarlası, arkada karlı Erciyes (bkz. `films/erciyes`; logo gelince sise çekilir). Bir el gülleri okşayıp geçer; dokunduğu yerden bir filiz yükselir, iki yaprağı eğreltiotu gibi açılıp logonun kalbini oluşturur. Kalpten düşen çiy damlası suda halka yapar. Altı gül yaprağı BEVIRA'nın altı harfine dönüşür. Slogan: "Reveal Your Nature, Glow"; "Glow" altın gibi ışıldar.
 
 | Saniye | Olay |
 |---|---|

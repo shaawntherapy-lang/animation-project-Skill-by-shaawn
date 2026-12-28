@@ -6,7 +6,7 @@
 
 | Saniye | Sahne |
 |---|---|
-| 0–10 | Tarla: el başaklara dokunur, sap eğilir ve yaylanarak döner |
+| 0–10 | Arkada Erciyes (bkz. `films/erciyes`). Tarla: el başaklara dokunur, sap eğilir ve yaylanarak döner |
 | 10–16 | Tek başak; tane kopar |
 | 16–23 | Kamera taneyle değirmene iner; taş döner, un ve kepek dökülür |
 | 23–28,9 | Un bulutu açılır, paket; etiketteki çark dönmeye başlar |
