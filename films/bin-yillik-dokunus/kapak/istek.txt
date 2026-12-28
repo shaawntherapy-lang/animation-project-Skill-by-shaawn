@@ -1,0 +1,13 @@
+Use your built-in image generation tool to make ONE finished Instagram Reels cover, tall portrait 9:16 (1080x1920 or the nearest tall size). Instagram shows only the central 3:4 part in the profile grid, so ALL text, the logo and the whole product must lie inside the central 70 % of the height; above and below only calm background. Do not draw it with code, do not run scripts.
+
+Attached images, in order:
+1. urun: photo of the product, a 1 kg paper bag of flour. Reproduce the bag and its printed label EXACTLY: every word, icon, the painted mill with water wheel, the bowl of flour, the green badges, colours, proportions, folded top. Change nothing.
+2. erciyes: Mount Erciyes. Use exactly this mountain shape (two summits, snowfields) as the background.
+3. logo: the brand logo. Reproduce it exactly: olive-green open heart, dark burgundy "BEVIRA", smaller "ORGANICS" between two thin lines. Without its pink background.
+4. stil: the brand's own Instagram grid. The new cover must look as if it belongs in this grid.
+
+Style from the grid: warm cream / beige palette, soft morning sunlight, blurred soft leaf and wheat shadows, rough travertine stone slab as podium, airy, calm, premium, photorealistic studio-quality photo, lots of empty space, low saturation.
+Scene: in front, the flour bag standing upright on a rough travertine slab, centred, large, sharp, fully visible, with a soft contact shadow. Behind it, far away and slightly out of focus, Mount Erciyes rising in pale cream-coloured haze: clearly recognisable, its two summits visible ABOVE and beside the bag, not hidden, in soft beige, rose-brown and white tones, under a plain cream sky (no blue sky). Between them a softly blurred ripe wheat field in pale gold. On the left of the slab a few real golden long-awned wheat ears, in the place where the grid uses gypsophila; on the right a small heap of wheat grains and a little flour dust on the stone. Nothing covers the label.
+Text, top to bottom, all centred: the logo, medium size; below it the headline in a big dark olive-green elegant high-contrast serif, the same typography as the "Kendine zaman ayır" tile, in two lines: "Atalık" / "Akkunduz Unu"; below it in small wide-spaced sans, dark olive: "Taş değirmende öğütüldü". Then the mountain and the bag. Spell the Turkish letters exactly. No other text, no phone interface, no icons, no grid, no watermark.
+
+Save the result in the current folder as kapak.png if you can, and tell me where the image file is.

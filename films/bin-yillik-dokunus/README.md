@@ -18,3 +18,5 @@
 
 Görseller yalnız Google'dan, hareket kendi C++ kodumuzdan, sesler ElevenLabs'ten. Ses dosyaları depoya konmaz.
 Söylenen bilgiler markanın hikâyesindeki ve sitesindeki ifadelerle sınırlı (Yozgat Devecipınar, ilaçsız, taş değirmen, kepeği ayrılmadan, laboratuvar analizi). "Şifa" denmez.
+
+**Kapak:** `kapak/` (kullanıcı isteğiyle ChatGPT çizdi, `istek.txt`; paket ve logo `otur.py` ile gerçek dosyalardan üstüne oturtuldu).
