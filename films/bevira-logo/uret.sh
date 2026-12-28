@@ -1,0 +1,4 @@
+cd /home/user/logo; T=/home/user/logo/kare/tarla2.png
+H="Keep this exact photograph completely unchanged: same framing, same camera, same roses, same leaves, same sky, same hills, same colours and light. The only change: "
+bash gcek.sh el1 "$H add one elegant natural woman's hand and forearm entering horizontally from the right edge of the frame at about 58 to 66 percent of the height, palm facing down, relaxed fingers pointing left, fingertips lightly brushing the tops of the pink roses in the middle of the frame. Loose cream linen sleeve on the forearm. Realistic skin, natural short nails, no jewellery, five correct fingers, warm backlight rim on the skin. The hand is in front of the roses." $T &
+sleep 2; bash gcek.sh su1 "$H the lowest 13 percent of the frame becomes a perfectly still, glassy narrow irrigation water channel running along the bottom edge, its far bank hidden under the rose leaves, the water mirroring the pale blush sky and the roses." $T & wait
