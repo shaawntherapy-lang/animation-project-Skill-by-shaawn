@@ -1,0 +1,2 @@
+cd /home/user/bugday
+ORAN=1:1 bash gcek.sh k2c "Edit the photo k2.png: keep everything exactly the same, same framing, pixel aligned, same light, but remove the large wooden water wheel completely and remove the waterfall that comes out of it. Where the wheel was, show the old stone wall of the mill in deep shadow, dark, and the river water and rocks below. Real photograph. Change nothing else." /home/user/bugday/kare/k2.png

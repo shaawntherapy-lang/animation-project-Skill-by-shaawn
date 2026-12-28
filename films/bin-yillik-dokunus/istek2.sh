@@ -1,0 +1,7 @@
+cd /home/user/bugday
+F="Real photograph, shot on a full-frame cinema camera, natural, unretouched, realistic texture, not an illustration, not CGI."
+bash gcek.sh t1 "$F Inside an old traditional Anatolian stone flour mill. A large round horizontal granite millstone seen from about 35 degrees above, perfectly round, in the center of the frame, its complete upper runner stone visible as one full unobstructed ellipse with a round hole in the middle, radial chisel marks on top, and its stone side visible at the front. It lies on a slightly larger round lower stone inside a wooden rim covered with fresh pale flour with fine brown bran flakes. Nothing stands on the stone or in front of it. Dark warm room with rough stone walls behind, one strong sunbeam from a small window at the upper left, floating flour dust." &
+bash gcek.sh s1 "$F Empty rustic old wooden table top in the foreground filling the lower 24 percent of the frame, seen from slightly above front, sharp wood grain. Behind it a very blurred ripe golden wheat field in warm late afternoon light, bright soft bokeh, blue sky softly visible in the top third. Nothing on the table. Warm light from the upper left." &
+wait
+ORAN=1:1 bash gcek.sh k1 "Edit the image ref.png: keep everything exactly the same, same painting style, same position and framing, pixel aligned, but remove the large wooden water wheel and the waterfall coming from it. Where the wheel was, show the stone wall of the mill in shadow and the river rocks below. Change nothing else." /home/user/bugday/kaynak/etiket.png &
+wait

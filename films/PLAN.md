@@ -8,7 +8,7 @@ Taslak. Her film kendi fikriyle ayrılır; imza ortaktır: tek damla, gerçek ü
 | Yağlı Gül Suyu | "Bir Damla, İki Toprak": Isparta'dan Jeju'ya | bitti |
 | Hyaluronic Acid Boosting Ampoule | "Sekiz Katman": susuz toprak, 8 su katmanı | v2 ve Antigravity sürümü bitti |
 | Saf Gül Yağı | Kapalı bir gülün içi katedral gibi; yapraklar tek tek düşer, hepsi 5 ml şişede tek altın damlada toplanır | fikir |
-| Atalık Akkunduz Unu | Devecipınar'da bir buğday tanesinin çevresinde dönen kamera, Kayseri'de dönen taş değirmene dönüşür; un kepeğiyle kadraja yağar | fikir |
+| Atalık Akkunduz Unu | "Bin Yıllık Dokunuş": el başakları okşar, düşen tane taş değirmende un olur; paketin resmi canlanıp gerçek değirmene dönüşür. Stil: Gerçekçi Doğa Filmi | bitti |
 | Jeju Green Tea Foam Cleanser | "Bulut Köpük": bulutlar aslında köpük; kadın bulutu avuçlar, yüzünü yıkar. Stil: Rüya Gibi Yaz Animesi | bitti |
 | Green Calming Clear Toner | Pamuk, gölün yüzeyinden tek geçişte dökülmüş yaprakları toplar; parmak ucu ritmiyle su aynaya döner, müzik de susar | fikir |
 | Vitamin C Serum | "Güneş Nereye Gider?": gün batınca güneş limonların içine saklanır; damla yanağa düşer, gece sabaha döner. Stil: Rüya Gibi Yaz Animesi | bitti |

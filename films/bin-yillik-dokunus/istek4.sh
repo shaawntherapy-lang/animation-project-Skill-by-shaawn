@@ -1,0 +1,6 @@
+cd /home/user/bugday
+R=/home/user/bugday/kaynak/etiket.png
+ORAN=1:1 bash gcek.sh k2 "Edit the image ref.png: turn this painted illustration into a real photograph of the same place. Keep exactly the same composition, framing and position of every object, pixel aligned: the same stone water mill, the same big wooden water wheel at the same place, same size and same spokes, the same waterfall, rocks, river, trees, hills. Real camera photo, natural warm morning light, realistic stone, wood, water and leaves, no painting strokes. Remove the green sign, the flour bowl, the wheat ears and all text, and continue the riverbank, rocks and river naturally there. No text, no people." $R &
+sleep 1
+ORAN=9:16 bash gcek.sh k3 "Real photograph, natural, unretouched. An old Anatolian stone water mill beside a clear mountain stream in warm early morning sunlight. A very large old wooden water wheel seen exactly from the front, face-on, a perfect circle with twelve straight wooden spokes and a round hub, fully visible with nothing covering it, mounted on the stone wall, its center in the middle of the picture at 42 percent height, its width 60 percent of the picture width. Below it a stream with rocks and small rapids. Green trees at both sides, blue hills and pale golden sky above the shingle roof. No people, no text." &
+wait
