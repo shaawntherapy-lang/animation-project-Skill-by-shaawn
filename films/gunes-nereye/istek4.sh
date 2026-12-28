@@ -1,0 +1,5 @@
+cd /home/user/limon
+KP="Edit the reference image. Keep EXACTLY the same composition, framing, face, hair, shirt, background, light and every line pixel aligned. Only add one thing:"
+bash gcek.sh e1h "$KP her own raised hand and forearm in the lower LEFT area of the image: the forearm with bare wrist rises from the bottom left edge in front of the shirt, and the relaxed fingertips (index, middle and ring finger, natural short nails, five fingers in total, correct anatomy) lightly touch her cheek just below and left of the mouth level at the jaw, as if gently patting in a serum. White shirt cuff at the elbow. Same cool blue twilight shadow on the hand. The hand must not cover eyes, nose or lips." /home/user/limon/kare/e1.png &
+bash gcek.sh e1j "$KP her own raised hand coming from the lower LEFT: bare forearm rising from the bottom left edge, slim fingers together, the fingertips softly resting on her cheek between ear and mouth, back of the hand toward the viewer, five fingers, correct anatomy, natural size. Same cool blue twilight shadow on the hand. Eyes, nose and lips stay fully visible." /home/user/limon/kare/e1.png &
+wait

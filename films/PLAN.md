@@ -11,7 +11,7 @@ Taslak. Her film kendi fikriyle ayrılır; imza ortaktır: tek damla, gerçek ü
 | Atalık Akkunduz Unu | Devecipınar'da bir buğday tanesinin çevresinde dönen kamera, Kayseri'de dönen taş değirmene dönüşür; un kepeğiyle kadraja yağar | fikir |
 | Jeju Green Tea Foam Cleanser | "Bulut Köpük": bulutlar aslında köpük; kadın bulutu avuçlar, yüzünü yıkar. Stil: Rüya Gibi Yaz Animesi | bitti |
 | Green Calming Clear Toner | Pamuk, gölün yüzeyinden tek geçişte dökülmüş yaprakları toplar; parmak ucu ritmiyle su aynaya döner, müzik de susar | fikir |
-| Vitamin C Serum | Bir Kakadu eriğinin içinden doğan ışık, odanın yalnız gölgede kalan yerlerini yavaşça aydınlatır | fikir |
+| Vitamin C Serum | "Güneş Nereye Gider?": gün batınca güneş limonların içine saklanır; damla yanağa düşer, gece sabaha döner. Stil: Rüya Gibi Yaz Animesi | bitti |
 | Ceramide Cream | Kar fırtınasında beş farklı taş, bir elin hafif baskısıyla kenetlenip koruyucu duvarı tamamlar | fikir |
 | Peptide Eye Cream | 13 ipek iplik, göz çevresindeki masaj hareketini izleyerek gece göğünde dev bir göz dokur; sabah olur | fikir |
 | Aloe maske | Çölde dev bir aloe yaprağı açılır; kamera nemli, yarı saydam içinden geçip maskeye ulaşır | fikir |
