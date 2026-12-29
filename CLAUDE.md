@@ -22,6 +22,7 @@ Kullanıcı isteği (29 Aralık 2026): zamanın büyük kısmı araştırmaya, d
 
 - "Bu iş için elimizde şu skill'ler var": genelde 2-4 tane, her biri için tek satır: ne kazandırır, burada çalışır mı.
 - Hangisini veya hangi birleşimi önerdiğin ve nedeni.
+- Hazır tarzlar (`explainer-video`, `blender-stiller`, `minecraft`, `low-poly`, `breakdown` vb.) işe uyuyorsa en az birini önerinin içine kat; Bevira'nın sakin, doğal havasına uymayanı önerme.
 - Aklına gelen daha iyi bir fikir varsa onu da söyle; kullanıcının sormasını bekleme.
 
 Sonra önerdiğin yolla devam et. Yalnız ücretli, çok uzun veya yönü baştan değiştiren bir seçimde cevabı bekle. Küçük düzeltmelerde öneri listesi yazma.

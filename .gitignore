@@ -2,3 +2,5 @@ vendor/
 outputs/
 .venv*/
 __pycache__/
+node_modules/
+.claude/kit/vendor/

@@ -14,6 +14,10 @@ Her işten önce okunur, her işten sonra güncellenir. Yalnız denenmiş veya k
 | Fotoğraftan 3D, derinlik, mekân | `3b-araclar`, `hunyuan3d`, `map-anything` (çoğu ekran kartı ister) |
 | Model onarma, sadeleştirme | MeshLab (`3b-araclar`) |
 | Tarayıcıda gezilen 3D ürün | Babylon.js, Filament (`3b-araclar`) |
+| Ürün, kapak, kutu, mekanik parça gibi temiz katı model; çok hızlı deneme | `sculta` |
+| Bilgi anlatan video, harita, kesit, ürün tanıtımı; 133 hazır şablon; kapak düzeni | `explainer-video` |
+| Reel'e uygun hazır tarzlar: `minecraft`, `low-poly`, `ps2`, `sims`, `roblox`, `vox`, `anthropic`, `kurzgesagt`, `stick-figure`, `map-route`, `breakdown`, `graph`, `dan-koe`, `minimalistic-graphics`, `zach-3d-films` | aynı adlı skill (ortak motor `.claude/kit/`) |
+| Blender'da farklı görünüş (kil, anime, elle boyanmış, isometrik, 95 kılavuz) | `blender-stiller` |
 | Reel izleme | Agent Reach |
 | Görsel ve video üretimi | Google (Flow veya `agy`) |
 | Kapak | ChatGPT, kullanıcı isterse |
@@ -27,6 +31,9 @@ Her işten önce okunur, her işten sonra güncellenir. Yalnız denenmiş veya k
 - Ortam geçici: teslim edilen dosya gönderilir, kaynak depoya kaydedilir.
 
 ## Öğrenilenler
+
+- Tarayıcıyla çizen skill'ler: `CHROME_PATH=/opt/pw-browsers/chromium`; hazır tarzlar için `HYPERFRAMES_BROWSER_PATH` ve `PRODUCER_HEADLESS_SHELL_PATH` `/opt/pw-browsers/chromium_headless_shell` olmalı. Playwright yeniden kurulmaz; kit'in `setup.sh` dosyasını çalıştırma, `scripts/fetch-tools.sh` yeter.
+- Hazır tarzlardan yalnız teknik alınır; oyunların ve kanalların logosu, karakteri, müziği kopyalanmaz.
 
 - Compositor'da ekran kartı yoksa `render.compositor_device='CPU'`.
 - `resolution_percentage` tam sayı ister. Uzun işi başlatınca ilk karenin gerçekten çıktığını kontrol et.
