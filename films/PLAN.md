@@ -11,9 +11,9 @@ Taslak. Her film kendi fikriyle ayrılır; imza ortaktır: tek damla, gerçek ü
 | Saf Gül Yağı | Kapalı bir gülün içi katedral gibi; yapraklar tek tek düşer, hepsi 5 ml şişede tek altın damlada toplanır | fikir |
 | Atalık Akkunduz Unu | "Bin Yıllık Dokunuş": el başakları okşar, düşen tane taş değirmende un olur; paketin resmi canlanıp gerçek değirmene dönüşür. Stil: Gerçekçi Doğa Filmi | bitti |
 | Jeju Green Tea Foam Cleanser | "Bulut Köpük": bulutlar aslında köpük; kadın bulutu avuçlar, yüzünü yıkar. Stil: Rüya Gibi Yaz Animesi | bitti |
-| Green Calming Clear Toner | Pamuk, gölün yüzeyinden tek geçişte dökülmüş yaprakları toplar; parmak ucu ritmiyle su aynaya döner, müzik de susar | fikir |
+| Green Calming Clear Toner | Pamuk, gölün yüzeyinden tek geçişte dökülmüş yaprakları toplar; parmak ucu ritmiyle su aynaya döner, müzik de susar | film: fikir; bağlı 3 slayt bitti (`films/toner-slayt`) |
 | Vitamin C Serum | "Güneş Nereye Gider?": gün batınca güneş limonların içine saklanır; damla yanağa düşer, gece sabaha döner. Stil: Rüya Gibi Yaz Animesi | bitti |
-| Ceramide Cream | Kar fırtınasında beş farklı taş, bir elin hafif baskısıyla kenetlenip koruyucu duvarı tamamlar | fikir |
+| Ceramide Cream | "Beş Taş": tipide beş farklı taş duvardaki boşluğu kapatır, içerideki filiz durulur; taş halka kavanoz ağzına dönüşür. `films/bes-tas` | yapılıyor |
 | Peptide Eye Cream | 13 ipek iplik, göz çevresindeki masaj hareketini izleyerek gece göğünde dev bir göz dokur; sabah olur | fikir |
 | Aloe maske | Çölde dev bir aloe yaprağı açılır; kamera nemli, yarı saydam içinden geçip maskeye ulaşır | fikir |
 | Cica maske | Ormanda yürüyen kaplanın çizgileri, yaklaştıkça tek bir centella (kaplan otu) yaprağının damarlarına dönüşür | fikir |
