@@ -6,6 +6,7 @@ Taslak. Her film kendi fikriyle ayrılır; imza ortaktır: tek damla, gerçek ü
 | Ürün | Yönetmen fikri | Durum |
 |---|---|---|
 | Yağlı Gül Suyu | "Bir Damla, İki Toprak": Isparta'dan Jeju'ya | bitti |
+| Marka filmi (bütün ürünler) | "Doğanın Senfonisi": altın bir tel gül, buğday ve çaydan geçip ürünleri tek halkada toplar; epik orkestra | bitti |
 | Hyaluronic Acid Boosting Ampoule | "Sekiz Katman": susuz toprak, 8 su katmanı | v2 ve Antigravity sürümü bitti |
 | Saf Gül Yağı | Kapalı bir gülün içi katedral gibi; yapraklar tek tek düşer, hepsi 5 ml şişede tek altın damlada toplanır | fikir |
 | Atalık Akkunduz Unu | "Bin Yıllık Dokunuş": el başakları okşar, düşen tane taş değirmende un olur; paketin resmi canlanıp gerçek değirmene dönüşür. Stil: Gerçekçi Doğa Filmi | bitti |

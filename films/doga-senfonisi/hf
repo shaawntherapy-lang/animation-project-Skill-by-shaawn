@@ -1,0 +1,3 @@
+#!/bin/bash
+export HYPERFRAMES_BROWSER_PATH=/opt/pw-browsers/chromium_headless_shell PRODUCER_HEADLESS_SHELL_PATH=/opt/pw-browsers/chromium_headless_shell HYPERFRAMES_NO_TELEMETRY=1 DO_NOT_TRACK=1
+exec npx -y hyperframes@0.10.80 "$@"

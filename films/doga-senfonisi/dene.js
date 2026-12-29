@@ -1,0 +1,7 @@
+// node dene.js cikis.jpg t1 t2 ... : hızlı kare denemesi (yalnız GL + yazı)
+const{chromium}=require('playwright'),http=require('http'),fs=require('fs'),path=require('path');const D='/home/user/senfoni/film';
+(async()=>{const s=http.createServer((q,r)=>{const f=path.join(D,decodeURIComponent(q.url.split('?')[0]));if(!fs.existsSync(f)){r.writeHead(404);return r.end()}r.writeHead(200,{'content-type':{'.html':'text/html','.js':'text/javascript','.png':'image/png','.jpg':'image/jpeg','.ttf':'font/ttf'}[path.extname(f)]||'application/octet-stream'});fs.createReadStream(f).pipe(r)}).listen(0);
+const b=await chromium.launch({args:['--use-gl=angle','--use-angle=swiftshader','--enable-unsafe-swiftshader']}),p=await b.newPage({viewport:{width:1080,height:1920}});p.on('console',m=>console.log(m.text().slice(0,400)));p.on('pageerror',e=>console.log('HATA',e.message.slice(0,600)));
+await p.goto(`http://localhost:${s.address().port}/index.html`);await p.waitForFunction('window.HAZIR===true',{timeout:60000});const out=[];
+for(const t of process.argv.slice(3)){const a=Date.now();await p.evaluate(t=>window.ATLA(t),+t);const f=`/tmp/claude-0/k_${t}.png`;await p.screenshot({path:f});console.log(t,Date.now()-a,'ms');out.push(f)}
+await b.close();s.close();require('child_process').execFileSync('montage',[...out,'-geometry',(process.env.G||'480x')+'+3+3','-tile',(process.env.T||'4')+'x','-quality','88',process.argv[2]]);process.exit()})()
