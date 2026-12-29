@@ -8,6 +8,18 @@ Shaawn'ın animasyon projesi. Animasyon işleri burada yapılır. Yanıtlar Tür
   vidIQ veya başka bir izleme aracı kullanma; vidIQ ücretli.
 - Agent Reach bir linki açamazsa başka araca geçme: nedenini söyle ve videonun dosya olarak yüklenmesini iste.
 
+## Önce araştır ve düşün
+
+Kullanıcı isteği (29 Aralık 2026): zamanın büyük kısmı araştırmaya, düşünmeye ve eldeki imkânları bilmeye gitsin; bunlar bilinmeden işe başlanmaz.
+
+1. **İmkânlar:** `IMKANLAR.md` dosyasını oku, skill listesine bak; işe uyan skill'in talimatını aç. Kullanıcı skill adı söylemek zorunda değil.
+2. **Konu:** ürün, marka, mekân ve referans videoyu asıl kaynağından incele. Hatırladığınla yetinme.
+3. **Fikir:** en az üç farklı yol düşün, en güçlüsünü seç, nedenini bir cümleyle yaz. Eski filmleri tekrarlama.
+4. **Plan ve prova:** plan listesi, 11 efekt, süre ve render hesabı. En zor kareyi önce küçük dene; uzun render ondan sonra.
+5. **İş bitince:** işe yarayan ve yaramayan şeyi `IMKANLAR.md` içine yaz.
+
+Araştırma sessiz yapılır; kullanıcıya kısa sonuç söylenir, küçük kararlar sorulmaz. Küçük düzeltmelerde bu adımlar kısa tutulur.
+
 ## İş akışı
 
 Mekân (`map-anything`) → modeller (`poly-haven` veya `hunyuan3d`) → iskelet (`unirig`) → sahne, hareket, render (`blender-mcp`) → ışık ve doku (`poly-haven`).
@@ -67,6 +79,7 @@ Kaynak: https://www.instagram.com/reel/DhbyNCWyFxr/ (9 plan, her biri yaklaşık
 - Her Bevira videosu `films/bevira-logo/bevira-logo.mp4` ile biter: gül tarlası, açılan filizden logo, "Bevira Organics… Reveal your nature" sesi (İngilizce okunuş) ve "Reveal Your Nature, Glow" yazısı. "Glow" söylenmez, yalnız görünür.
 - Slogan yalnız logo kapanışında geçer; filmin içinde ne yazılır ne söylenir.
 - Ekleme: `bash films/bevira-logo/ekle.sh film.mp4 cikis.mp4 [gecis_sn] [film_bitis_sn]`. Geçiş en az 1,3 sn; filmdeki konuşma geçişten önce bitmeli.
+- Kullanıcı bir video için outro istemezse eklenmez (ör. 30 sn'lik Blender kamera arkası).
 - Slogan her yerde aynen: **Reveal Your Nature, Glow**. Logo rengi ve şekli değiştirilmez.
 
 ## Ürün kuralı

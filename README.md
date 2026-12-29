@@ -21,6 +21,8 @@ scripts/setup-blender.sh
 
 Sonra bu klasörde Claude'u aç ve ne canlandırmak istediğini söyle.
 
+Araç ve sınır listesi: `IMKANLAR.md`.
+
 ## Eklenen skill'ler (29 Aralık 2026)
 
 - `cinetic-studio`: tanıtım filmi yönetmenliği, hareketli yazı, geçiş, ses zamanlaması. Kaynak: Leonxlnx/cinetic (MIT), `07e41b2`.

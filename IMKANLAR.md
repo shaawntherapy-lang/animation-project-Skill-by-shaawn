@@ -1,0 +1,35 @@
+# İmkânlar
+
+Her işten önce okunur, her işten sonra güncellenir. Yalnız denenmiş veya kontrol edilmiş bilgiler yazılır.
+
+## Hangi işte ne
+
+| İş | Önce bak |
+|---|---|
+| 3D sahne, ürün, kamera, ışık | `blender-core`, sonra konuya göre `blender-*`; örnek `films/un-blender/`, `films/erciyes/` |
+| Tanıtım filmi kurgusu, hareketli yazı, geçiş | `cinetic-studio` |
+| Rüya gibi yaz animesi | `CLAUDE.md` stil bölümü, örnek `films/bulut-kopuk/` |
+| C++ ile özel görünüş | `films/sekiz-katman/`, hesaptaki `cpp-3d-styles` |
+| Hazır model, doku, gökyüzü | `poly-haven` |
+| Fotoğraftan 3D, derinlik, mekân | `3b-araclar`, `hunyuan3d`, `map-anything` (çoğu ekran kartı ister) |
+| Model onarma, sadeleştirme | MeshLab (`3b-araclar`) |
+| Tarayıcıda gezilen 3D ürün | Babylon.js, Filament (`3b-araclar`) |
+| Reel izleme | Agent Reach |
+| Görsel ve video üretimi | Google (Flow veya `agy`) |
+| Kapak | ChatGPT, kullanıcı isterse |
+| Ses, müzik, efekt | ElevenLabs |
+
+## Bu bilgisayarın sınırları
+
+- Ekran kartı yok, 4 işlemci çekirdeği var. TRELLIS.2, VGGT, Hunyuan3D, Dream Textures burada çalışmaz.
+- Blender Cycles, un sahnesi, 720x1280, 16 örnek: 2 çekirdekle kare başına yaklaşık 50 saniye. Uzun renderda önce çift kareleri çiz, araları `minterpolate` ile doldur (yavaş kamerada temiz sonuç verdi).
+- EEVEE büyük sahnede takılıyor; canlı görüntü için Cycles kullan.
+- Ortam geçici: teslim edilen dosya gönderilir, kaynak depoya kaydedilir.
+
+## Öğrenilenler
+
+- Compositor'da ekran kartı yoksa `render.compositor_device='CPU'`.
+- `resolution_percentage` tam sayı ister. Uzun işi başlatınca ilk karenin gerçekten çıktığını kontrol et.
+- Gerçek Blender ekranı kaydı: `--enable-event-simulate` ve ekran yakalama (`films/un-blender/motor.py`).
+- ElevenLabs müzik süresi ayarı `duration_seconds`.
+- Ürün etiketi üretken araçla bozulur; her zaman gerçek fotoğraftan kaplanır.
