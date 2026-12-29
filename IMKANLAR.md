@@ -27,7 +27,7 @@ Her işten önce okunur, her işten sonra güncellenir. Yalnız denenmiş veya k
 | Reel izleme | Agent Reach |
 | Görsel ve video üretimi | Google (Flow veya `agy`) |
 | Kapak | ChatGPT, kullanıcı isterse |
-| Ses efekti | önce Openverse kaydı, sonra `earshot`; ElevenLabs yedek (`CLAUDE.md` ses kuralı) |
+| Ses efekti | önce gerçek kayıt: Freesound (`video-shotcraft` içindeki `sfx-source.py search "wind snow"`, CC0, kayıt gerekmez, denendi) veya Openverse, sonra `earshot`; ElevenLabs yedek (`CLAUDE.md` ses kuralı) |
 | Sesi yerleştirme, karıştırma, denetleme | `real-sound`, `real-sfx` |
 | Bitmiş videoyu dinleme | `earshot timeline`, `critique`, `match` |
 | Seslendirme, müzik | ElevenLabs |
