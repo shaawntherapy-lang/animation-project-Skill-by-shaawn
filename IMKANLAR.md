@@ -7,6 +7,7 @@ Her işten önce okunur, her işten sonra güncellenir. Yalnız denenmiş veya k
 | İş | Önce bak |
 |---|---|
 | 3D sahne, ürün, kamera, ışık | `blender-core`, sonra konuya göre `blender-*`; örnek `films/un-blender/`, `films/erciyes/` |
+| Her video: sahne sahte görünmesin | `gercekci-sahne` (6 şart) |
 | Tanıtım filmi kurgusu, hareketli yazı, geçiş | `cinetic-studio` |
 | Rüya gibi yaz animesi | `CLAUDE.md` stil bölümü, örnek `films/bulut-kopuk/` |
 | C++ ile özel görünüş | `films/sekiz-katman/`, hesaptaki `cpp-3d-styles` |

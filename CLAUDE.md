@@ -83,6 +83,10 @@ Hangi skill veya araçla yapılırsa yapılsın (C++, Blender, three.js, HyperFr
 - Örnek uygulama: `films/sekiz-katman/film.cpp`.
 - Kullanıcı bir video için "efektsiz" veya "sade" derse o videoda uygulanmaz.
 
+## Gerçekçilik kuralı: 6 şart, her videoda
+
+Kullanıcı isteği (29 Aralık 2026). `gercekci-sahne` skill'i her videoda açılır: 1) yumuşak kenar, gerçek ölçü 2) gerçek malzeme (PBR) 3) seken ışık 4) yüzey kusurları 5) görünen ışık 6) kamera netliği. 11 efektin yanında uygulanır; teslimde nerede olduğu yazılır.
+
 ## Yönetmenlik kuralı
 
 - Her videonun tek cümlelik, o ürüne özel bir fikri olur; önceki filmin sahnesini, geçişini veya kamera hareketini tekrarlama. Fikirler: `films/PLAN.md`.
