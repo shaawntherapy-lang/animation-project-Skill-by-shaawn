@@ -26,6 +26,7 @@ Araç ve sınır listesi: `IMKANLAR.md`.
 ## Eklenen skill'ler (29 Aralık 2026)
 
 - `cinetic-studio`: tanıtım filmi yönetmenliği, hareketli yazı, geçiş, ses zamanlaması. Kaynak: Leonxlnx/cinetic (MIT), `07e41b2`.
+- `earshot`, `real-sound`: ses efekti yapma, bitmiş videoyu dinleme, gerçek kayıtla ses tasarımı. Kaynak: Leonxlnx/earshot (MIT), `613c867`. Kurulum: `scripts/setup-ses.sh`.
 - `blender-*` (28 skill): modelleme, malzeme, ışık, kamera, render, kontrol. Kaynak: EL4CTEO/blender-skills (MIT), `d26a132`.
 - `3b-araclar`: TRELLIS.2, Depth Anything 3, VGGT, MeshLab, Infinigen, Dream Textures, Filament, Babylon.js; hangisi ne zaman, GPU gerekir mi.
 - `sculta` (wrong-nebula/sculta, MIT, `933d7e1`): yazıyla temiz katı model.

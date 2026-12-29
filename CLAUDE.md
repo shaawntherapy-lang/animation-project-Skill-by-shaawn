@@ -34,8 +34,22 @@ Her adımın skill'i `.claude/skills/` içinde; gereken adımları kullan, hepsi
 
 - GPU isteyenler: `map-anything`, `hunyuan3d`, `unirig`. Bulut oturumunda GPU yok; bunu baştan söyle.
 - `vendor/` ve `outputs/` depoya girmez. Yeni oturumda önce `scripts/fetch-tools.sh`.
-- **Video, görsel, animasyon ve fotoğraf üretimi yalnız Google'dan:** Google Flow; Flow bağlı değilse Google'ın Antigravity (`agy`) içindeki görsel aracı. ElevenLabs yalnız ses, efekt, müzik ve seslendirme. Kendi kodumuzla (C++, Blender vb.) çizmek serbest. ChatGPT görsel üretmez, yalnız eleştiri ve fikir verir (kullanıcı ayrıca istemedikçe).
+- **Video, görsel, animasyon ve fotoğraf üretimi yalnız Google'dan:** Google Flow; Flow bağlı değilse Google'ın Antigravity (`agy`) içindeki görsel aracı. ElevenLabs yalnız seslendirme ve müzik; ses efektleri için aşağıdaki **Ses kuralı** geçerli. Kendi kodumuzla (C++, Blender vb.) çizmek serbest. ChatGPT görsel üretmez, yalnız eleştiri ve fikir verir (kullanıcı ayrıca istemedikçe).
 - Ücretli bir servis kullanmadan önce fiyatı söyle ve onay al.
+
+## Ses kuralı: önce ücretsiz araçlar, sonra dinle
+
+Ses efektinde ElevenLabs ilk seçenek değildir. Sıra:
+
+1. **Gerçek kayıt:** Openverse / Freesound, yalnız CC0 (CC BY olursa isim yazılır; NC ve ND asla). Skill: `real-sound`, hesaptaki `openverse-sfx` ve `real-sfx`.
+2. **earshot ile yap:** `earshot make "..."`; katalogda yoksa `earshot build`. "makes no X" veya "guess" derse o sesi gerçekmiş gibi kullanma, başka tasarım seç.
+3. **ElevenLabs efekti** yalnız ilk ikisi uygun ses vermezse; teslimde söyle.
+
+- Seslendirme ve müzik ElevenLabs'te kalır.
+- Yerleştirme `real-sound` kurallarıyla: her ses ekrandaki bir olaya ait, vuruş tam karede, az ve öz.
+- **Her videoda teslimden önce dinle:** `earshot timeline film.mp4` (saniye saniye ne duyuluyor), `earshot critique` (karışım), `earshot match` (tek efekt, istenen şeye benziyor mu). Yanlış duyulanı düzelt, yeniden dinle.
+- Dinleme bir modelin tahminidir, insan kulağı değildir: "kulağa güzel geliyor" deme; modelin ne duyduğunu söyle, kullanıcıdan bir kez dinlemesini iste.
+- Yeni oturumda önce `scripts/setup-ses.sh` (arka planda). İndirilen ses dosyaları depoya konmaz.
 
 ## Görüntü kalitesi kuralı: 11 efekt, her videoda
 

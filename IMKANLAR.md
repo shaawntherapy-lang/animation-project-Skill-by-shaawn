@@ -21,7 +21,10 @@ Her işten önce okunur, her işten sonra güncellenir. Yalnız denenmiş veya k
 | Reel izleme | Agent Reach |
 | Görsel ve video üretimi | Google (Flow veya `agy`) |
 | Kapak | ChatGPT, kullanıcı isterse |
-| Ses, müzik, efekt | ElevenLabs |
+| Ses efekti | önce Openverse kaydı, sonra `earshot`; ElevenLabs yedek (`CLAUDE.md` ses kuralı) |
+| Sesi yerleştirme, karıştırma, denetleme | `real-sound`, `real-sfx` |
+| Bitmiş videoyu dinleme | `earshot timeline`, `critique`, `match` |
+| Seslendirme, müzik | ElevenLabs |
 
 ## Bu bilgisayarın sınırları
 
@@ -41,3 +44,5 @@ Her işten önce okunur, her işten sonra güncellenir. Yalnız denenmiş veya k
 - Gerçek Blender ekranı kaydı: `--enable-event-simulate` ve ekran yakalama (`films/un-blender/motor.py`).
 - ElevenLabs müzik süresi ayarı `duration_seconds`.
 - Ürün etiketi üretken araçla bozulur; her zaman gerçek fotoğraftan kaplanır.
+- `earshot timeline` (`--detail low`) ve `critique` 35 saniyelik filmde birlikte yaklaşık 1,5 dakika sürdü. Vuruş zamanı, konuşma, çan notası doğru çıktı; konuşmanın bazı parçalarına "mesaj sesi" dedi, yani etiketler ipucudur.
+- Openverse kayıtsız kullanımda ortak adresi sınırlıyor (29 Aralık 2026: 8 saat bekletti). O zaman `earshot` ile yap.
