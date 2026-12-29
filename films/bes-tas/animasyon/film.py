@@ -1,6 +1,6 @@
 # film.py: Google'ın çizdiği boyalı kareleri canlandırır (1080x1920, 60 fps). film.py tek t.. | film.py x i m
 import cv2,numpy as np,sys,math,os,subprocess
-import P
+import P,kus as K
 os.chdir('/home/user/tas2'); cv2.setNumThreads(1)
 W,H=1080,1920; ss,lerp=P.ss,P.lerp; Q=W/756; SON=26.5
 YY,XX=np.mgrid[0:H,0:W].astype(np.float32)
@@ -139,18 +139,35 @@ def golet(o,cam,t,k):
 UV=None
 def hall(cam): return isle(cam,378,712,.42)
 def sah_A(t):   # tipi, geniş
-    global UV; u=ss(-1.5,7.5,t); cam=(lerp(1.02,1.22,u),378,880,.5,lerp(.655,.64,u),lerp(-16,16,u),10); UV=bak('w0',cam); a,b=dal_salla(*UV,t,1.25); a,b=kay(OT,7*nz(t*1.5,2)+5,1.5*nz(t,5),a,b); a,b=kay(FW,5.5*nz(t*2.2,1)+4,1,a,b); a,b=kus(a,b,KW,t,.55,427,890,.0)
+    global UV; u=ss(-1.5,7.5,t); cam=(lerp(1.02,1.22,u),378,880,.5,lerp(.655,.64,u),lerp(-16,16,u),10); UV=bak('w0',cam); a,b=dal_salla(*UV,t,1.25); a,b=kay(OT,7*nz(t*1.5,2)+5,1.5*nz(t,5),a,b); a,b=kay(FW,5.5*nz(t*2.2,1)+4,1,a,b); a,b=kus(a,b,KW,t,.35*patla(t,(1.0,.6),(2.6,.7),(3.9,.6)),427,890,.0)
     o=orn('w0',a,b); o=golet(o,cam,t,.8); s=1.0; w=np.float32([1,.95,.90])
     o=o+(w*.93-o)*(P.akan(t,isle(cam,0,790,.3)[1],.55,.42)*(.4+.6*np.clip((YY/Q-820)/200,0,1)))[...,None]; o=o+(w-o)*(dolan(t,cam,.95))[...,None]
     is_=.16+.05*nz(t*1.4,7); o=o+(gz(385,900,105,85)*is_)[...,None]*np.float32([.25,.62,1])
     return ondal(o,t,1,-60+30*u,-190-30*u),None
+def blink(t,*T):   # hızlı göz kırpma: kapanış .07, bekleme .04, açılış .11
+    return max([ss(x,x+.07,t)*(1-ss(x+.11,x+.22,t)) for x in T]+[0])
+def baş(t,D):   # D: (zaman, süre, Ex,Ey, açı): konumlar arası çabuk geçiş, arada durur
+    e=np.array(D[0][2:],float)
+    for x in D[1:]:
+        if t>x[0]: q=K.yay(x[0],x[0]+x[1],t); e=e+(np.array(x[2:],float)-e)*q
+    return e
+def sabit(cam,d):   # tek derinlikteki katmanın kamerası
+    z,fx,fy,tx,ty,px,py=cam; zz=1+(z-1)*(.55+.75*d); k=d-.45; return (XX-tx*W)/zz+fx*Q-px*k,(YY-ty*H)/zz+fy*Q-py*k
+def ust_uste(o,r,a): return o*(1-a[...,None])+r*a[...,None]
+def der(n,x,y): return float(dp(n)[int(y*Q),int(x*Q)])
+def patla(t,*T): return max([ss(x,x+.10,t)*(1-ss(x+s*.45,x+s,t)) for x,s in T]+[0])   # ürperme dalgası
 def sah_B(t):   # kuş, yakın, tipi
-    global UV; u=ss(3.8,11,t); cam=(lerp(1.16,1.06,u),430,900,.56,.655,lerp(16,-14,u),6); UV=bak('k0',cam); a,b=UV; g=ss(7.25,8.35,t)
-    a,b=kay(FB,11*nz(t*2.3,1)+7,2*nz(t*2,3),a,b); w=al(KA,a,b); r=.045*nz(t*1.6,6)+.05*g; dx,dy=a-430*Q,b-850*Q; a,b=a-w*(-r*dy),b-w*(r*dx); a,b=kus(a,b,KB,t,1.15,520,890,1)
-    o=morf('k0','k1',g,a,b); n=(.5+.5*np.roll(TX,int(t*90),1))*np.exp(-((XX-90*Q)/(230*Q))**2-((YY-720*Q)/(230*Q))**2); o=o+(np.float32([1,.86,.72])-o)*(np.clip(n,0,1)*.33)[...,None]
+    global UV; u=ss(3.8,11,t); cam=(lerp(1.16,1.06,u),430,900,.56,.655,lerp(16,-14,u),6); UV=bak('k3',cam)
+    o=cv2.remap(K.zemin('k0s','k3',['k0s']),UV[0]*2+.5,UV[1]*2+.5,1,borderMode=cv2.BORDER_REFLECT101).astype(np.float32)/255
+    e=baş(t,[(0,1,444,738,5.7),(5.75,.11,448,736,1),(6.45,.12,441,741,9.5),(7.35,.15,436,752,17),(8.25,.75,434,757,21)])
+    kp=max(blink(t,5.72,6.62),.46*ss(7.72,8.05,t),ss(8.28,8.72,t)); uy=ss(8.2,9.0,t); tr=patla(t,(5.05,.6),(6.75,.8),(7.9,.5))
+    p=dict(E=e[:2],a=e[2],kapak=kp,nefes=.013*math.sin(t*2*math.pi*lerp(1.0,.7,uy))+.016*uy+.010*tr,egX=1.5*ss(6.75,7.0,t)+.8*math.sin(t*.9),egY=3.5*ss(7.35,7.8,t)+2.5*uy+2*tr,tit=1.15*tr*math.sin(t*2*math.pi*12.5),kanat=-1.2+4.2*K.yay(6.8,7.05,t)*(t>6.8)+.8*nz(t*1.3,6),kuyruk=5*patla(t,(6.0,.35)),t=t,ruz=.35+.65*max(0,nz(t*1.1,3)+.4))
+    a,b=sabit(cam,der('k3',490,1080)); r,m=K.ciz('k0s',a,b,p); o=ust_uste(o,r,m)
+    a,b=sabit(cam,der('k3',335,1085)); r,m=K.filiz_ciz('k0','k0s',a,b,5*nz(t*2.0,1)+3+2.0*tr*math.sin(t*31),1082,945,335); o=ust_uste(o,r,m)
+    n=(.5+.5*np.roll(TX,int(t*90),1))*np.exp(-((XX-90*Q)/(230*Q))**2-((YY-720*Q)/(230*Q))**2); o=o+(np.float32([1,.86,.72])-o)*(np.clip(n,0,1)*.33)[...,None]
     is_=.15+.05*math.sin(t*1.7); return o+(gz(380,1040,220,130)*is_)[...,None]*np.float32([.2,.62,.95]),None
 def sah_C(t):   # beş taş
-    global UV; u=ss(8,16.4,t); y=ss(14.7,16.6,t); cam=(lerp(1.03,1.15,u)+.05*y,378,900,.5,.665+.05*y,lerp(-14,14,u),8); UV=bak('w0',cam); rz=1-ss(14.4,16,t); a,b=dal_salla(*UV,t,1.1*rz+.1); a,b=kay(OT,(7*nz(t*1.5,2)+5)*rz,1,a,b); a,b=kay(FW,5*nz(t*2.2,1)+4,1,a,b); a,b=kus(a,b,KW,t,.5,427,890,0)
+    global UV; u=ss(8,16.4,t); y=ss(14.7,16.6,t); cam=(lerp(1.03,1.15,u)+.05*y,378,900,.5,.665+.05*y,lerp(-14,14,u),8); UV=bak('w0',cam); rz=1-ss(14.4,16,t); a,b=dal_salla(*UV,t,1.1*rz+.1); a,b=kay(OT,(7*nz(t*1.5,2)+5)*rz,1,a,b); a,b=kay(FW,5*nz(t*2.2,1)+4,1,a,b); a,b=kus(a,b,KW,t,.35*patla(t,(10.6,.6),(11.9,.6)),427,890,0)
     o=orn('w0',a,b); kap=sum(ss(O-.3,O,t) for O in OTR)/5; w=np.float32([1,.95,.90])
     if kap<1: o=o+(w-o)*(dolan(t,cam,.95*(1-kap)**.7*ss(8.5,9,t)))[...,None]
     tm=ss(14.75,15.0,t)
@@ -170,8 +187,13 @@ def sah_D(t):   # sabah, yukarıdan
     global UV; cam=cam_D(t); UV=bak('r2',cam); a,b=dal_salla(*UV,t,.12); z=max(0,math.sin((t-15.6)*2*math.pi/1.5))**2*(15.6<t<16.35 or 17.1<t<17.85); a,b=kay(KF,1.2*math.sin(t*3),-9*z,a,b); a,b=kay(filiz(378,772,730,22) if 'fr' not in AK else AK['fr'],2*nz(t,1),0,a,b)
     o=orn('r2',a,b); return gunes(o,t,W*.52,-260,.30),None
 def sah_K(t):   # filiz ve kuş, sabah, yakın
-    global UV; u=ss(16.8,21.8,t); cam=(lerp(1.20,1.05,u),440,880,.57,.65,lerp(12,-12,u),5); UV=bak('k2',cam); a,b=UV; a,b=kay(FG,6*nz(t*.8,1),1.5*nz(t*.7,3),a,b); s=al(gz(330,970,95,110),a,b)*.05*(1-ss(17.2,19.6,t)); a,b=a+(a-331*Q)*s,b+(b-1082*Q)*s; a,b=kus(a,b,KG,t,0,500,880,.35)
-    g=1-ss(19.02,19.34,t); k=ss(20.0,20.10,t)*(1-ss(20.24,20.36,t)); o=morf('k2','k5',g,a,b) if g>0 else morf('k2','k4',k,a,b)
+    global UV; u=ss(16.8,21.8,t); cam=(lerp(1.20,1.05,u),440,880,.57,.65,lerp(12,-12,u),5); UV=bak('k6',cam)
+    o=cv2.remap(K.zemin('k5s','k6',['k5s','k2s']),UV[0]*2+.5,UV[1]*2+.5,1,borderMode=cv2.BORDER_REFLECT101).astype(np.float32)/255
+    T=19.10; e=baş(t,[(0,1,413,746,30.2),(18.05,.12,409,750,34),(18.55,.12,415,745,27),(T,.13,457,720,-5.1),(19.72,.11,453,722,1),(20.35,.12,459,719,-7)])
+    kp=max(blink(t,18.32,20.0),ss(T-.03,T+.04,t)*(1-ss(T+.15,T+.28,t))); ka=ss(T,T+.2,t)
+    p=dict(E=e[:2],a=e[2],kapak=kp,nefes=.012*math.sin(t*2*math.pi*.62)+.010*(1-ka),egX=-2*(1-ka)+.6*math.sin(t*.8),egY=2.5*(1-ka)-1.5*ka+2.5*patla(t,(T-.08,.22)),tit=0,kanat=0,kuyruk=-7*patla(t,(19.5,.3),(20.55,.3)),t=t,ruz=0)
+    a,b=sabit(cam,der('k6',490,1080)); g=ss(T+.035,T+.065,t); r,m=K.ciz('k5s' if g<.5 else 'k2s',a,b,p); o=ust_uste(o,r,m)
+    a,b=sabit(cam,der('k6',331,1085)); r,m=K.filiz_ciz('k5','k5s',a,b,3.2*nz(t*.7,1)+1.5*math.exp(-max(0,t-T)*3)*math.sin((t-T)*16)*(t>T),1082,931,331); o=ust_uste(o,r,m)
     o=gunes(o,t,-120,-160,.34); g=np.zeros((H//2,W//2),np.float32)
     for q in SR[:70]: x=(q[0]*W+30*math.sin(t*.7+q[1]*9)+14*t)%W; y=(q[2]*H*.75+H*.2-16*t+20*math.sin(t+q[3]*9))%H; cv2.circle(g,(int(x/2),int(y/2)),1 if q[4]<.7 else 2,.35+.5*q[5]*(.6+.4*math.sin(t*3+q[1]*20)),-1,cv2.LINE_AA)
     g=cv2.resize(yum(g,1)+yum(g,4)*1.5,(W,H)); return o+g[...,None]*np.float32([.35,.8,1])*.8,None

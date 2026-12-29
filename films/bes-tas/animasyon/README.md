@@ -10,3 +10,12 @@ Fikir: tipide küçük filizi kanadıyla koruyan bir kızılgerdan. Beş renkli 
 
 Dersler: "yastık" gibi çizilen taşlar için "irregular angular fieldstones, NOT cushions" yaz, sayıyı say. Sahne geçişinde düz erime hayalet yapar; yumuşak halka maskesi (`halk`) temiz geçer.
 Omni Flash: Chrome'daki Flow'a bulut oturumundan ulaşılamıyor; kullanıcı ElevenLabs, vidIQ ve Composio üzerinden istemedi.
+
+## v2: doğal kuş (`kus.py`)
+
+v1'de kuş, iki çizim arasında akışla eritiliyordu: gaga lastik gibi eğildi, baş kalkarken çift kafa göründü. Hayvan veya insan başını **asla çizimden çizime eritme**; kukla kur:
+- Google'a "yalnız göz kapalı", "filiz yok", "kuş yok" diye piksel hizalı çizimler yaptır; kuşu zeminden ayır (`maske2.py`).
+- Baş, göz merkezli sert döner, yalnız boyunda yumuşar. İki farklı baş çizimi, aynı göz konumu ve gaga açısında, göz kırpma anında değişir.
+- Kuş hareketi: 0,1 sn'lik çabuk baş hareketi, sonra bekleme; göz kırpma 0,2 sn; titreme sürekli değil, dalga dalga; ayaklar sabit, karın nefes alır.
+- Kapak gagaya doğru eğik inerse kuş kızgın görünür; dışa doğru eğik insin.
+- `seri.py ad t0 t1 n x y w h`: hareketi yan yana karelerle denetler.
