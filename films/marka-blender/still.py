@@ -1,0 +1,2 @@
+import sys,time; sys.path.insert(0,'/home/user/marka3d'); import bpy,model as M,sahne2 as N
+a=sys.argv[sys.argv.index('--')+1:]; t=time.time(); N.hepsi(); M.render_ayar(spp=int(a[1]),yuzde=int(a[0])); s=bpy.context.scene; s.render.threads_mode='FIXED'; s.render.threads=3; s.frame_set(75); s.render.filepath='/home/user/marka3d/log/s.png'; bpy.ops.wm.save_as_mainfile(filepath='/home/user/marka3d/sahne.blend'); t1=time.time(); bpy.ops.render.render(write_still=True); print('SURE',round(t1-t,1),round(time.time()-t1,1))

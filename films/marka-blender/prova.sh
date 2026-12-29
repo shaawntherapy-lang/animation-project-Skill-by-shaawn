@@ -1,0 +1,1 @@
+cd /home/user/marka3d; for b in "$@"; do n=$(ffprobe -v error -count_packets -show_entries stream=nb_read_packets -of csv=p=0 f/b$b/v.mkv); echo b$b $n; ffmpeg -v error -y -i f/b$b/v.mkv -vf "select='not(mod(n,ceil($n/12)))',scale=330:-1,tile=6x2" -frames:v 1 -update 1 log/c$b.jpg; done

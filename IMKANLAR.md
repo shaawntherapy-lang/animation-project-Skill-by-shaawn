@@ -52,3 +52,9 @@ Her işten önce okunur, her işten sonra güncellenir. Yalnız denenmiş veya k
 - `earshot timeline` (`--detail low`) ve `critique` 35 saniyelik filmde birlikte yaklaşık 1,5 dakika sürdü. Vuruş zamanı, konuşma, çan notası doğru çıktı; konuşmanın bazı parçalarına "mesaj sesi" dedi, yani etiketler ipucudur.
 - Openverse kayıtsız kullanımda ortak adresi sınırlıyor (29 Aralık 2026: 8 saat bekletti). O zaman `earshot` ile yap.
 - `playwright-cli` bevirabeauty.com üzerinde denendi, çalışıyor. Büyük bannerlar `bevirabeauty.tsoft.biz` adresinden geliyor; ağ izninde olmadığı için burada boş görünür, site hatası sanma.
+
+## Son işlerden dersler (29 Aralık 2026)
+
+- **Küçük etiket yazısı:** render büyütülünce bozulur. Yalnız ürün bölgesini tam çözünürlükte render edip oturt (`films/marka-blender/urunr.py`).
+- **Fotoğrafa dağ ekleme:** gerçek yükseklik verisinden kesilmiş Erciyes, sahnenin kendi pusuyla karıştırılır; hareketli gök maskesi dağdan uzak tutulur (`films/doga-senfonisi/dag.py`).
+- **Kesintisiz klik sesi:** gerçek fare kayıtlarından iki katman; ekrandaki halkalarla aynı kare listesi (`films/marka-blender/sesyap.py`).

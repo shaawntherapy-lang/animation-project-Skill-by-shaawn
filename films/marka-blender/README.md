@@ -8,3 +8,6 @@ Marka filminin son sahnesi Blender'da baştan kurulur ve gerçek Blender arayüz
 - Klik sesi baştan sona sürer: `klik.py` altı gerçek fare kaydından (Freesound, CC0) dilim keser ve tek bir kare listesi üretir. Aynı liste hem sesi hem ekrandaki halkaları sürer.
 - Gerekenler: `films/un-blender` içindeki `model.py`, `motor.py`, `bak.py`.
 - Ders: `ncnn.Mat(dizi.copy())` geçici diziyi tutmaz; bellek boşalınca kare bozulur. `ncnn.Mat(dizi).clone()` kullan ve büyütmeden sonra her kareyi kaynağıyla karşılaştır.
+- `urunr.py`: yalnız ürün bölgesini tam çözünürlükte yeniden çizer (kare başına yaklaşık 25-35 sn); `buyut.py` bunu büyütülmüş karenin üstüne oturtur. Küçük etiket yazısı böyle okunur, büyütme tek başına yetmez.
+- `dik.py`: ara kare üretimini üç parçada koşturup diker.
+- Ders: son kareyi rendera başlamadan denetle; kamera ilerledikçe kenardaki ürün taşabilir. Klik katmanı müzikten önce dengelenir, AAC sonrası tepe ayrıca ölçülür.
