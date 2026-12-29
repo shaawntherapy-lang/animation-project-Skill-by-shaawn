@@ -25,6 +25,14 @@ Kullanıcı isteği (29 Aralık 2026): zamanın büyük kısmı araştırmaya, d
 - Hazır tarzlar (`explainer-video`, `blender-stiller`, `minecraft`, `low-poly`, `breakdown` vb.) işe uyuyorsa en az birini önerinin içine kat; Bevira'nın sakin, doğal havasına uymayanı önerme.
 - Aklına gelen daha iyi bir fikir varsa onu da söyle; kullanıcının sormasını bekleme.
 
+**Skill'leri unutma, kullan ve öner (kullanıcı tekrar istedi, 29 Aralık 2026):**
+
+- Her işte listedeki uygun skill'leri gerçekten kullan; işe başlarken hangilerini açtığını tek satırda söyle. Uymayanı zorla katma.
+- Önerini somut yaz: "**<skill>** ile **<şu işi>** yapabilirim", Bevira'dan bir örnekle. Soyut tanıtım yazma.
+- İş bitince, kullanıcının işine yarayacak 1-3 yeni fikri aynı biçimde sun; son teslimde sunulanı tekrarlama.
+- Teslimde hangi skill'in nerede kullanıldığını yaz.
+- Yeni skill gelince `IMKANLAR.md` tablosuna "hangi işte" satırını ekle ve bir kez gerçekten dene.
+
 Sonra önerdiğin yolla devam et. Yalnız ücretli, çok uzun veya yönü baştan değiştiren bir seçimde cevabı bekle. Küçük düzeltmelerde öneri listesi yazma.
 
 ## İş akışı

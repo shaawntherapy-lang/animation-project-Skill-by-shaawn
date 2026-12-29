@@ -18,6 +18,10 @@ Her işten önce okunur, her işten sonra güncellenir. Yalnız denenmiş veya k
 | Bilgi anlatan video, harita, kesit, ürün tanıtımı; 133 hazır şablon; kapak düzeni | `explainer-video` |
 | Reel'e uygun hazır tarzlar: `minecraft`, `low-poly`, `ps2`, `sims`, `roblox`, `vox`, `anthropic`, `kurzgesagt`, `stick-figure`, `map-route`, `breakdown`, `graph`, `dan-koe`, `minimalistic-graphics`, `zach-3d-films` | aynı adlı skill (ortak motor `.claude/kit/`) |
 | Blender'da farklı görünüş (kil, anime, elle boyanmış, isometrik, 95 kılavuz) | `blender-stiller` |
+| Web sitesi, ürün sayfası, landing page tasarımı | `taste-skill`; görsel dil için `awesome-design`; hesaptaki `impeccable` |
+| Yapılmış sayfayı kurallara göre denetleme | `web-design-guidelines` |
+| Beğenilen ekran görüntüsünden benzerini yapma | `gorselden-koda` |
+| Siteyi tarayıcıda açma, deneme, ekran görüntüsü | `playwright-cli` |
 | Reel izleme | Agent Reach |
 | Görsel ve video üretimi | Google (Flow veya `agy`) |
 | Kapak | ChatGPT, kullanıcı isterse |
@@ -46,3 +50,4 @@ Her işten önce okunur, her işten sonra güncellenir. Yalnız denenmiş veya k
 - Ürün etiketi üretken araçla bozulur; her zaman gerçek fotoğraftan kaplanır.
 - `earshot timeline` (`--detail low`) ve `critique` 35 saniyelik filmde birlikte yaklaşık 1,5 dakika sürdü. Vuruş zamanı, konuşma, çan notası doğru çıktı; konuşmanın bazı parçalarına "mesaj sesi" dedi, yani etiketler ipucudur.
 - Openverse kayıtsız kullanımda ortak adresi sınırlıyor (29 Aralık 2026: 8 saat bekletti). O zaman `earshot` ile yap.
+- `playwright-cli` bevirabeauty.com üzerinde denendi, çalışıyor. Büyük bannerlar `bevirabeauty.tsoft.biz` adresinden geliyor; ağ izninde olmadığı için burada boş görünür, site hatası sanma.
