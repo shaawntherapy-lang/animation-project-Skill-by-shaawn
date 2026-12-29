@@ -1,5 +1,5 @@
 #!/usr/bin/env bash
-# Beş aracın kaynağını, incelenen sabit sürümlerde vendor/ içine indirir.
+# Araçların kaynağını, incelenen sabit sürümlerde vendor/ içine indirir.
 set -euo pipefail
 cd "$(dirname "$0")/.."; mkdir -p vendor
 get() { # repo klasör commit
@@ -14,3 +14,11 @@ get ahujasid/mcp-for-blender       blender-mcp     ed60f22a78d1a30e57178622092dc
 get Tencent-Hunyuan/Hunyuan3D-2.1  Hunyuan3D-2.1   cb8965df64dd1b462fd77cbe86d7728e6b2e23ef
 get VAST-AI-Research/UniRig        UniRig          6793c6640ff01c8fb389f3993434124bb43d2933
 get Poly-Haven/Public-API          Public-API      ff96508111013b5cf267c6aace12dc016510a39e
+get EL4CTEO/blender-skills         blender-skills  d26a1324ab74b5e1b952b1f7d5e776231d3aae8e
+get microsoft/TRELLIS.2            TRELLIS.2       75fbf0183001ed9876c8dbb35de6b68552ee08bd
+get ByteDance-Seed/Depth-Anything-3 Depth-Anything-3 3d835ec1a5802d64a8b8b15f817a1ab54809bfe4
+get facebookresearch/vggt          vggt            a288dd0f14786c93483e45524328726ab7b1b4ce
+get cnr-isti-vclab/meshlab         meshlab         71e7b0b53cd98f520f84cb17b31bac6f1ef947cc
+get princeton-vl/infinigen         infinigen       3a33ea7191a9cece395eb572ee6136643b3c2a80
+get carson-katri/dream-textures    dream-textures  5895fcb5cb20eab1885276145b4d6ecec3d5a191
+mkdir -p vendor/web3d; (cd vendor/web3d; [ -f package.json ] || npm init -y >/dev/null; npm i --ignore-scripts --no-audit --no-fund @babylonjs/core@9.40.0 @babylonjs/loaders@9.40.0 filament@1.53.4)

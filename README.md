@@ -20,3 +20,9 @@ scripts/setup-blender.sh
 ```
 
 Sonra bu klasörde Claude'u aç ve ne canlandırmak istediğini söyle.
+
+## Eklenen skill'ler (29 Aralık 2026)
+
+- `cinetic-studio`: tanıtım filmi yönetmenliği, hareketli yazı, geçiş, ses zamanlaması. Kaynak: Leonxlnx/cinetic (MIT), `07e41b2`.
+- `blender-*` (28 skill): modelleme, malzeme, ışık, kamera, render, kontrol. Kaynak: EL4CTEO/blender-skills (MIT), `d26a132`.
+- `3b-araclar`: TRELLIS.2, Depth Anything 3, VGGT, MeshLab, Infinigen, Dream Textures, Filament, Babylon.js; hangisi ne zaman, GPU gerekir mi.
