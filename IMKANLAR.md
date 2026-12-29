@@ -9,6 +9,7 @@ Her işten önce okunur, her işten sonra güncellenir. Yalnız denenmiş veya k
 | 3D sahne, ürün, kamera, ışık | `blender-core`, sonra konuya göre `blender-*`; örnek `films/un-blender/`, `films/erciyes/` |
 | Her video: sahne sahte görünmesin | `gercekci-sahne` (6 şart) |
 | Tanıtım filmi kurgusu, hareketli yazı, geçiş | `cinetic-studio` |
+| Hazır sinema çekimi: ışık taraması, kamera, geçiş, hareketli yazı (124 kart); web sitesi tanıtımı | `video-shotcraft` |
 | Rüya gibi yaz animesi | `CLAUDE.md` stil bölümü, örnek `films/bulut-kopuk/` |
 | C++ ile özel görünüş | `films/sekiz-katman/`, hesaptaki `cpp-3d-styles` |
 | Hazır model, doku, gökyüzü | `poly-haven` |
@@ -42,6 +43,7 @@ Her işten önce okunur, her işten sonra güncellenir. Yalnız denenmiş veya k
 
 - Tarayıcıyla çizen skill'ler: `CHROME_PATH=/opt/pw-browsers/chromium`; hazır tarzlar için `HYPERFRAMES_BROWSER_PATH` ve `PRODUCER_HEADLESS_SHELL_PATH` `/opt/pw-browsers/chromium_headless_shell` olmalı. Playwright yeniden kurulmaz; kit'in `setup.sh` dosyasını çalıştırma, `scripts/fetch-tools.sh` yeter.
 - HyperFrames eklentisinin kendi başlatıcısı 0.10.81 ister, npm'de yok. Doğrudan `npx -y hyperframes@0.10.80 <komut>` çalışır (hazır betik: `films/doga-senfonisi/hf`). WebGL kareleri ekran kartı olmadan 1080x1920'de yaklaşık 1 saniye sürer.
+- `video-shotcraft` (Remotion) denendi: 1920x1080'de 60 kare 13 saniyede çizildi, ekran kartı gerekmiyor. Tarayıcı yolu elle verilir (skill içinde yazılı).
 - Hazır tarzlardan yalnız teknik alınır; oyunların ve kanalların logosu, karakteri, müziği kopyalanmaz.
 
 - Compositor'da ekran kartı yoksa `render.compositor_device='CPU'`.

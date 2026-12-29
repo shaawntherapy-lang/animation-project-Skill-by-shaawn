@@ -25,6 +25,8 @@ get wrong-nebula/sculta             wrong-nebula_sculta     933d7e1ba93dbe2df895
 get doorlessai/explainer-video     explainer-video         342e7a0d4ec2924d45d6bac742a09133706b5198
 get Leonxlnx/taste-skill         taste-skill      033b4aa63209158a6a8dd90c8a20bc2e782efbca
 get VoltAgent/awesome-design-md    awesome-design-md 990a5dcc995de6690a4af28ad65c2cad0b2eb475
+get Vincentwei1021/video-shotcraft video-shotcraft 7c8f06b6720833a48809f2201d8085b78fa4a486
+(cd vendor/video-shotcraft/template; npm ci --ignore-scripts --no-audit --no-fund; npm i --no-save --ignore-scripts --no-audit --no-fund @remotion/motion-blur@4.0.484)
 (cd vendor/explainer-video; npm i --ignore-scripts --no-audit --no-fund)
 (cd .claude/kit; npm i --ignore-scripts --no-audit --no-fund; mkdir -p vendor; cp node_modules/gsap/dist/gsap.min.js vendor/)
 mkdir -p vendor/web3d; (cd vendor/web3d; [ -f package.json ] || npm init -y >/dev/null; npm i --ignore-scripts --no-audit --no-fund @babylonjs/core@9.40.0 @babylonjs/loaders@9.40.0 filament@1.53.4)

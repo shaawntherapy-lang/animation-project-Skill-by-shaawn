@@ -29,6 +29,7 @@ Araç ve sınır listesi: `IMKANLAR.md`.
 - `earshot`, `real-sound`: ses efekti yapma, bitmiş videoyu dinleme, gerçek kayıtla ses tasarımı. Kaynak: Leonxlnx/earshot (MIT), `613c867`. Kurulum: `scripts/setup-ses.sh`.
 - `gercekci-sahne`: kendi yazdığımız; altı başlık https://www.instagram.com/reel/Dhb9_EupcwP/ videosundan.
 - `taste-skill` (Leonxlnx/taste-skill, MIT), `awesome-design` (VoltAgent/awesome-design-md, MIT), `web-design-guidelines` (vercel-labs/agent-skills, MIT), `playwright-cli` (microsoft/playwright-cli, Apache-2.0), `gorselden-koda` (kendi yazdığımız): web sitesi tasarımı, denetimi ve denemesi.
+- `video-shotcraft` (Vincentwei1021/video-shotcraft, Apache-2.0, `7c8f06b`): 124 sinema çekimi kartı ve Remotion kodları.
 - `blender-*` (28 skill): modelleme, malzeme, ışık, kamera, render, kontrol. Kaynak: EL4CTEO/blender-skills (MIT), `d26a132`.
 - `3b-araclar`: TRELLIS.2, Depth Anything 3, VGGT, MeshLab, Infinigen, Dream Textures, Filament, Babylon.js; hangisi ne zaman, GPU gerekir mi.
 - `sculta` (wrong-nebula/sculta, MIT, `933d7e1`): yazıyla temiz katı model.
