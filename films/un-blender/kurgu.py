@@ -50,7 +50,7 @@ def bant(i):
     im=Image.new('RGBA',(W,H)); yaz(im,(56,112),'KAMERA ARKASI  ·  BLENDER 3D',j(27,500),ALTIN); yaz(im,(54,143),AD[i],font('serif.ttf',68,600),KREM); yaz(im,(W-56,192),f'{i+1}/9',j(34,400),KREM,'ra',.75)
     yaz(im,(W-56,1716),'10× hızlı',j(34,500),ALTIN,'ra'); UC[i]=np.array(im); return UC[i]
 def alt(im,k):
-    s=min(300,(k+30)*300//TOP) if k>1700 else k*300//TOP; o=Image.new('RGBA',(620,64)); yaz(o,(0,2),f'{s//60:02d}:{s%60:02d}',j(46,600),KREM); yaz(o,(138,12),'/ 05:00',j(34,400),KREM,a=.6); ust(im,np.array(o),56,1706)
+    s=min(300,k*300//(TOP-30)); o=Image.new('RGBA',(620,64)); yaz(o,(0,2),f'{s//60:02d}:{s%60:02d}',j(46,600),KREM); yaz(o,(138,12),'/ 05:00',j(34,400),KREM,a=.6); ust(im,np.array(o),56,1706)
     cv2.rectangle(im,(56,1784),(W-56,1790),(70,62,50),-1); x=56+int((W-112)*k/TOP); cv2.rectangle(im,(56,1784),(x,1790),ALTIN,-1); cv2.circle(im,(x,1787),10,ALTIN,-1,cv2.LINE_AA)
     q=HOOK
     for n in N[:-1]: q+=n; xx=56+int((W-112)*q/TOP); cv2.line(im,(xx,1780),(xx,1794),(20,16,10),3)
