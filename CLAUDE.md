@@ -18,7 +18,13 @@ Kullanıcı isteği (29 Aralık 2026): zamanın büyük kısmı araştırmaya, d
 4. **Plan ve prova:** plan listesi, 11 efekt, süre ve render hesabı. En zor kareyi önce küçük dene; uzun render ondan sonra.
 5. **İş bitince:** işe yarayan ve yaramayan şeyi `IMKANLAR.md` içine yaz.
 
-Araştırma sessiz yapılır; kullanıcıya kısa sonuç söylenir, küçük kararlar sorulmaz. Küçük düzeltmelerde bu adımlar kısa tutulur.
+**Kullanıcıya sen git (kullanıcı isteği):** yeni işin başında, araştırmadan sonra ve üretimden önce kısa bir öneri yaz:
+
+- "Bu iş için elimizde şu skill'ler var": genelde 2-4 tane, her biri için tek satır: ne kazandırır, burada çalışır mı.
+- Hangisini veya hangi birleşimi önerdiğin ve nedeni.
+- Aklına gelen daha iyi bir fikir varsa onu da söyle; kullanıcının sormasını bekleme.
+
+Sonra önerdiğin yolla devam et. Yalnız ücretli, çok uzun veya yönü baştan değiştiren bir seçimde cevabı bekle. Küçük düzeltmelerde öneri listesi yazma.
 
 ## İş akışı
 
