@@ -1,15 +1,16 @@
-# "Beş Taş" Google Flow sürümü (EcoBe Ceramide Cream)
+# "Beş Taş" Google Omni Flash sürümü
 
-Bu iş kullanıcının bilgisayarındaki oturumda yapılır: Google Flow, onun Chrome'unda açık ve hesabı girişli. Kareler `flow/` içinde.
-Kurallar: görüntü yalnız Google Flow'dan. Ürün, etiket, logo ve yazı Flow'a çizdirilmez; onları montajda gerçek fotoğraftan biz koyarız. Üretmeden önce Flow'un gösterdiği kredi miktarını kullanıcıya söyle. Dikey 9:16, sesi kullanma.
+Kareler `flow/` içinde; Google görsel aracıyla (Antigravity) çizildi. Dikey 9:16, sahne başına 1 sonuç, önce kredi söylenir. Ürün, etiket, logo ve yazı modele çizdirilmez.
+Kahraman: tipide filizi koruyan kızılgerdan.
 
-Ortak stil (her metnin sonuna ekle): `Stylized cinematic 3D animated film, painterly light, soft volumetric snowfall, rich natural textures, gentle slow camera, vertical 9:16, no text, no logo, no people, no product.`
-
-| Plan | Başlangıç / bitiş karesi | Metin |
+| Sahne | Kareler | Metin |
 |---|---|---|
-| 1 | `A-ilk` / `A-son` | A winter storm blows through a bare forest at dusk. Snow streams through a gap in a low round stone wall. Behind the gap, one tiny green sprout shivers. Slow push-in. |
-| 2 | `B-son` (başlangıç) | Close-up of the small green sprout inside the wall, trembling in cold wind, its leaves folding inward, snowflakes passing. A faint warm light on the moss. |
-| 3 | `C-ilk` / `C-son` | Five different stones, each with its own warm colour, rise out of the snow, float, turn slowly and settle one by one into the gap until the wall is whole. A soft warm glow runs along the seams. |
-| 4 | `D-ilk` / `D-son` | The wind goes quiet inside the wall. The sprout straightens and opens its leaves. Camera rises to a high view: the wall is a perfect ring of stones, snow falls only outside. |
+| 1 | `1-tipi` | Winter storm at dusk. Strong wind drives snow through the gap in the round stone wall. Bare branches sway, the little robin huddles beside the sprout and shivers. Slow push-in toward the gap. |
+| 2 | `2-kus` → `2-kus-son` | Close-up. The robin shivers in the cold wind, feathers and sprout tremble, it pulls its wing closer around the sprout and slowly closes its eyes. Snowflakes drift past. Almost still camera. |
+| 3 | `1-tipi` → `3-duvar` | Exactly five coloured stones rise one by one out of the snow, float gently, turn slowly and settle into the gap: terracotta and honey-gold at the bottom, rose and cream in the middle, amber on top. When the last one settles, golden light glows in the seams. Static camera. |
+| 4 | `4-sabah` | Calm warm morning. The robin fluffs its feathers, blinks and looks up happily; the sprout sways softly in golden light. Slow push-in. |
+| 5 | `4-halka` | Calm winter morning seen from above. Snow falls gently only outside the stone ring; inside, the robin hops once beside the sprout. Very slow push-in toward the ring. |
 
-Son plan (taş halka kavanoz ağzına dönüşür, gerçek ürün), yazı, ses, 60 fps ve logo: bizim montaj. Klipler gelince `post.py` ve `sesmix.py` zamanlarına oturtulur; anlatım değişmez.
+Her metnin sonu: `Hand-painted animated feature film look, keep the painting style of the input image exactly, natural motion, no text, no logo, no people.`
+
+Son plan (halka kavanoz ağzına dönüşür, `5-zemin` üstünde gerçek ürün), yazı, ses, 60 fps ve logo bizim montaj (`post.py`, `sesmix.py`).
