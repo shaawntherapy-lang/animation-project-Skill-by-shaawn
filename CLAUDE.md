@@ -113,6 +113,7 @@ Kaynak: https://www.instagram.com/reel/DhbyNCWyFxr/ (9 plan, her biri yaklaşık
 - Slogan yalnız logo kapanışında geçer; filmin içinde ne yazılır ne söylenir.
 - Ekleme: `bash films/bevira-logo/ekle.sh film.mp4 cikis.mp4 [gecis_sn] [film_bitis_sn]`. Geçiş en az 1,3 sn; filmdeki konuşma geçişten önce bitmeli.
 - Kullanıcı bir video için outro istemezse eklenmez (ör. 30 sn'lik Blender kamera arkası).
+- Blender kamera arkası videosu asıl filmin gerçek bir sahnesine dönüşerek biter. Fare kliği yalnız fare ekrandayken duyulur; tempo rahat (saniyede yaklaşık 5 klik).
 - Slogan her yerde aynen: **Reveal Your Nature, Glow**. Logo rengi ve şekli değiştirilmez.
 
 ## Ürün kuralı

@@ -11,17 +11,14 @@ def dilimler():
             else: i+=1
         print(f,round(len(a)/R,1),len(L)); S+=L[:14]
     return S
-def liste(HOOK,B,TOP):
-    """gerçek basışlar + aralar dolar: hiç susmaz, saniyede ~14"""
-    K=set(); o=HOOK
+def liste(HOOK,B):
+    """yalnız imleç ekrandayken: gerçek basışlar + imlecin hareket ettiği aralar; saniyede ~5-6, rahat tempo"""
+    o=HOOK; out=[]; son=-99
     for L in B:
+        P={o+k for k in range(1,len(L)) if L[k][2] and not L[k-1][2]}; bek=random.randint(8,13)
         for k in range(1,len(L)):
-            if L[k][2] and not L[k-1][2]: K.add(o+k)
+            f=o+k; g=f-son; yol=sum(abs(L[q][0]-L[q-1][0])+abs(L[q][1]-L[q-1][1]) for q in range(max(1,k-6),k+1))
+            if g>=bek and (f in P or (g>=bek+3 and yol>6) or g>=24): out.append(f); son=f; bek=random.choice((8,9,9,10,11,13,15))
         o+=len(L)
-    k=2; out=[]; son=-9
-    while k<TOP-14:
-        g=[q for q in range(k,k+6) if q in K]; q=g[0] if g else k+random.choice((3,4,4,5,6)); 
-        if q-son<3: k+=1; continue
-        out.append(q); son=q; k=q+2
     return out
 if __name__=='__main__': print(len(dilimler()))
