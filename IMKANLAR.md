@@ -25,7 +25,7 @@ Her işten önce okunur, her işten sonra güncellenir. Yalnız denenmiş veya k
 | Beğenilen ekran görüntüsünden benzerini yapma | `gorselden-koda` |
 | Siteyi tarayıcıda açma, deneme, ekran görüntüsü | `playwright-cli` |
 | Reel izleme | Agent Reach |
-| Görsel ve video üretimi | Google (Flow veya `agy`) |
+| Görsel ve video üretimi | Google (Flow veya `agy`). Bulut oturumu Chrome içindeki Flow penceresine ulaşamaz, `agy` video üretmez; hareket kendi kodumuzla: `films/bes-tas/animasyon` |
 | Kapak | ChatGPT, kullanıcı isterse |
 | Ses efekti | önce gerçek kayıt: Freesound (`video-shotcraft` içindeki `sfx-source.py search "wind snow"`, CC0, kayıt gerekmez, denendi) veya Openverse, sonra `earshot`; ElevenLabs yedek (`CLAUDE.md` ses kuralı) |
 | Sesi yerleştirme, karıştırma, denetleme | `real-sound`, `real-sfx` |

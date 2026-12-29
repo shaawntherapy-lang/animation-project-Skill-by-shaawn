@@ -13,7 +13,7 @@ Taslak. Her film kendi fikriyle ayrılır; imza ortaktır: tek damla, gerçek ü
 | Jeju Green Tea Foam Cleanser | "Bulut Köpük": bulutlar aslında köpük; kadın bulutu avuçlar, yüzünü yıkar. Stil: Rüya Gibi Yaz Animesi | bitti |
 | Green Calming Clear Toner | Pamuk, gölün yüzeyinden tek geçişte dökülmüş yaprakları toplar; parmak ucu ritmiyle su aynaya döner, müzik de susar | film: fikir; bağlı 3 slayt bitti (`films/toner-slayt`) |
 | Vitamin C Serum | "Güneş Nereye Gider?": gün batınca güneş limonların içine saklanır; damla yanağa düşer, gece sabaha döner. Stil: Rüya Gibi Yaz Animesi | bitti |
-| Ceramide Cream | "Beş Taş": tipide beş farklı taş duvardaki boşluğu kapatır, içerideki filiz durulur; taş halka kavanoz ağzına dönüşür. `films/bes-tas` | bitti |
+| Ceramide Cream | "Beş Taş": tipide beş farklı taş duvardaki boşluğu kapatır, içerideki filiz durulur; taş halka kavanoz ağzına dönüşür. `films/bes-tas`; boyalı animasyon sürümü: kızılgerdan filizi korur, `films/bes-tas/animasyon` | bitti |
 | Peptide Eye Cream | 13 ipek iplik, göz çevresindeki masaj hareketini izleyerek gece göğünde dev bir göz dokur; sabah olur | fikir |
 | Aloe maske | Çölde dev bir aloe yaprağı açılır; kamera nemli, yarı saydam içinden geçip maskeye ulaşır | fikir |
 | Cica maske | Ormanda yürüyen kaplanın çizgileri, yaklaştıkça tek bir centella (kaplan otu) yaprağının damarlarına dönüşür | fikir |

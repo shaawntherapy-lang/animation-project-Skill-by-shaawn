@@ -1,5 +1,7 @@
 # Beş Taş: EcoBe Ceramide Cream (yaklaşık 35 sn, dikey, 60 fps)
 
+> Boyalı animasyon sürümü (kızılgerdanlı): [`animasyon/`](animasyon/README.md).
+
 Tek fikir: cilt bariyeri bir taş duvardır. Tipi duvardaki boşluktan girer; beş farklı taş (beş tür seramid) kardan kalkıp boşluğu kapatır. Dışarıda kış sürer, içeride filiz durulur. Yukarıdan bakınca taş halka, kremin kavanoz ağzına dönüşür.
 
 - Sahne: Blender 5.2, Cycles (işlemci). `sahne.py` kurar, `still.py` tek kare dener, `ren.py -- i n thread` seyrek kareleri çizer (önce kaba, sonra ara kareler).
