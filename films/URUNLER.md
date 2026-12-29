@@ -51,3 +51,7 @@ Maskeler vegan, tek kullanımlık, 25 ml; kutuda 10 adet.
 ## Dikkat
 - Saf Gül Yağı sayfasındaki "325 MHz frekans, enerji" ve un sayfasındaki "şifa" ifadeleri filmde kullanılmaz: kanıtlanamaz iddialar.
 - Doz veya oran (ppm) yazılmaz.
+
+## Etiket düzeltmesi: Yağlı Gül Suyu
+
+Sitedeki fotoğrafta şişede yanlışlıkla "Yağlı Cilt Suyu" yazıyor. Doğrusu **Yağlı Gül Suyu** (kullanıcı onayı, 29 Aralık 2026). Yeni videolarda düzeltilmiş görseli kullan: `films/etiket-duzeltme/etiket.py`. Bu, "etikete dokunma" kuralının tek istisnasıdır.

@@ -1,0 +1,10 @@
+# "Bu sahne nasıl yapıldı?": marka filminin hazırlanış videosu (yaklaşık 32 sn, dikey, 60 fps)
+
+Marka filminin son sahnesi Blender'da baştan kurulur ve gerçek Blender arayüzünde kaydedilir. (Asıl film kod ve fotoğrafla yapıldı; bu sahne bu video için yeniden kuruldu.)
+
+- `sahne2.py` sahne kütüphanesi (gül, altın tel, gül ağacı, çay tarlası, taş zemin, dokuz ürün). Ürünler sitedeki gerçek fotoğraflardan: siluet döndürülür, etiket önden yansıtılır.
+- `b1..b9.py` bölümler, `cek.sh` kaydeder (Blender `--enable-event-simulate`, xvfb), `hepsi.sh` hepsini sırayla çeker ve çökerse yeniden dener.
+- `son.py` son Cycles render, `buyut.py` büyütme, `kurgu.py` kurgu, `sesyap.py` ses.
+- Klik sesi baştan sona sürer: `klik.py` altı gerçek fare kaydından (Freesound, CC0) dilim keser ve tek bir kare listesi üretir. Aynı liste hem sesi hem ekrandaki halkaları sürer.
+- Gerekenler: `films/un-blender` içindeki `model.py`, `motor.py`, `bak.py`.
+- Ders: `ncnn.Mat(dizi.copy())` geçici diziyi tutmaz; bellek boşalınca kare bozulur. `ncnn.Mat(dizi).clone()` kullan ve büyütmeden sonra her kareyi kaynağıyla karşılaştır.

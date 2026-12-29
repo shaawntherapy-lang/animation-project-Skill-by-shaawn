@@ -10,7 +10,7 @@ B=[ # yer, satırlar[(kelime, zaman, vurgu)], en, giriş, çıkış
 ('YOZGAT, TÜRKİYE',[[('Kadim',11.8,0),('buğday',of(3,10.804),1)],[('zirai',of(3,11.684),0),('ilaçsız,',of(3,12.284),0)],[('taş',of(3,13.044),0),('değirmende.',of(3,13.284),0)]],'Ancient wheat. No pesticides, stone-ground.',11.75,15.55),
 ('JEJU, KORE',[[('Ve',15.75,0),('Kore’nin',of(4,14.644),0)],[('Jeju',of(4,15.204),0),('adasından,',of(4,15.524),0)],[('yeşil',of(4,16.324),1),('çay.',of(4,16.724),1)]],'And green tea, from Korea’s Jeju Island.',15.85,18.55),
 ('',[[('Biz,',18.95,0)],[('özenle',of(5,18.084),1),('seçtik.',of(5,18.564),0)]],'We chose with care.',18.95,20.8),
-('',[[('Doğal',20.95,1),('içerik.',of(6,19.844),0)],[('Gerçek',22.15,1),('kalite.',of(7,21.204),0)],[('Cildinle',23.3,0),('uyum',of(8,22.724),1),('içinde.',of(8,22.964),0)]],'Natural ingredients. Genuine quality.<br>In harmony with your skin.',20.95,26.1)]
+('',[[('Doğal',20.95,1),('içerik.',of(6,19.844),0)],[('Gerçek',22.15,1),('kalite.',of(7,21.204),0)],[('Vücudunla',23.3,0),('uyum',24.12,1),('içinde.',24.36,0)]],'Natural ingredients. Genuine quality.<br>In harmony with your body.',20.95,26.1)]
 H=[];T=[]
 for i,(yer,sat,en,a,b) in enumerate(B):
     w=0; h=[]

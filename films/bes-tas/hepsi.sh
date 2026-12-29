@@ -1,7 +1,8 @@
 #!/bin/bash
-cd /home/user/krem; A=/home/user/animation-project-skill-by-shaawn; V=$A/outputs/bevira/v2/venv/bin/python
-while pgrep -f "ren.py -- . 2 2" >/dev/null; do sleep 5; done; echo RENDER BITTI
-(./ara.sh A 4; ./ara.sh E 1.5) & (./ara.sh B 8) & (./ara.sh D 4) & (./ara.sh C 10) & wait
+cd /home/user/krem; A=/home/user/animation-project-skill-by-shaawn; V=$A/outputs/bevira/v2/venv/bin/python; mkdir -p ara/{A,B,C,D,E}
+for w in 0 1; do (for p in A B C D E; do $V buyut2.py $p $w 2 || echo HATA $p; done) & done; wait; echo BUYUTME
+$V kontrol.py || { echo BOZUK; exit 1; }
+(./ara.sh A 4; ./ara.sh E 1.5; ./ara.sh B 8) & (./ara.sh C 10; ./ara.sh D 4) & wait
 for i in 0 1 2 3; do $V post.py yap $i 4 & done; wait; echo POST
 for i in 0 1 2 3; do echo "file 'son$i.mp4'"; done > ara/l.txt; ffmpeg -v error -y -f concat -i ara/l.txt -c copy log/film.mp4
 (cd ses && python3 sesmix.py)
