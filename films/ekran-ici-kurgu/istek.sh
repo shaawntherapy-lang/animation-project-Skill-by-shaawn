@@ -1,0 +1,13 @@
+cd /home/user/on
+F="Photorealistic premium commercial photography, tack sharp, rich natural colours, no people."
+is(){ bash gcek.sh "$@"; }
+export -f is
+( is gul "$F One single huge fully open pink damask rose with many layered petals and fine dew drops, seen from the front and slightly above so that its centre is clearly visible, the complete flower inside the frame with a margin on every side, no stem, no leaves, isolated on a completely plain flat light grey background without shadow."
+ is petal "$F Eight loose single pink rose petals, each curled differently, seen from different angles, well separated from each other, floating, on a completely plain flat pure white background without shadows." 
+ is taszemin "$F Empty set: a big old round granite millstone lying flat in the lower third as a podium, a few wheat grains and a light dusting of flour on it; behind it a plain deep olive-green plaster wall with a hard diagonal beam of warm sunlight. Nothing standing on the stone. Large empty wall above." )&
+( is duvar "$F Empty set: a plain warm blush-pink plaster wall with diagonal morning sunlight and soft shadows of window bars and leaves; the lower fifth is a smooth stone ledge in the same warm tone. Nothing else, no flowers."
+ is buhar "$F Empty set: in the lower third a wet dark slate table with a thin film of water, reflections, and some pink rose petals at the left and right edges, nothing in the middle; behind it, strongly out of focus, a glowing old copper rose-water still and warm bokeh in a dark burgundy-red room with soft drifting steam. Large empty dark upper half."
+ is unpatla "$F A big symmetrical burst of white flour powder exploding upwards and sideways from the bottom centre, fine airy dust with small grains, on a completely pure black background." )&
+( is tarla "The file is a reference for the mountain. $F A vast ripe golden wheat field at golden hour, low camera, the sun low at the right, in the far distance on the horizon exactly this mountain (Mount Erciyes with its two summits and snowfields), hazy warm air; horizon in the lower 40 percent of the picture, the upper half a calm empty warm orange-gold sky. No wheat ears close to the camera." $PWD/kare/_erc.png
+ is basak "$F A dense row of tall ripe golden long-awned wheat ears with stalks growing from the bottom edge up to about 60 percent of the height, side view, on a completely plain flat pure white background without shadows."
+ is krem "$F Empty set: a rough travertine stone slab as a wide podium in the lower fifth, behind it a plain warm cream plaster wall with soft morning light and soft blurred leaf shadows. Nothing on the slab. Large empty wall above." )& wait; echo BITTI
