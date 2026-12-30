@@ -1,0 +1,14 @@
+cd /home/user/ozet
+F="Photorealistic studio product photography, tack sharp, soft light, no people, no text, no brand names."
+W="on a completely plain flat pure white background, no shadows, objects well separated with wide gaps, nothing touching"
+export F W
+is(){ bash gcek.sh "$@"; }
+( is yesil "$F Eight separate green-tea themed objects $W: a sprig of fresh green tea leaves, a single glossy tea leaf, a bamboo matcha whisk, a green ceramic bowl filled with matcha seen from above, a wooden scoop with green tea powder, another tea sprig with three leaves, a small green glass bottle without label, a round slice of cucumber."
+  is kol "$F One polished chrome slot-machine lever arm seen from the front: a big mirror-chrome ball at the left end, a straight horizontal steel rod, and a round chrome hub joint at the right end. Perfectly horizontal, centred, whole object visible, $W."
+  is foto1 "Candid analogue instant-film snapshot with hard direct on-camera flash, dark black background with vignette, film grain: a pile of cut lemons and whole lemons with leaves on a dark table, juicy; the middle of the picture is an empty patch of table in the foreground. No people, no text." )&
+( is meyve "$F Eight separate objects $W: a halved lemon showing the cut face, a whole lemon with a leaf, a small bunch of golden wheat ears, one big clear blue water drop splash crown, one fully open pink rose seen from the front, a pink rosebud with stem, a swirl of cream, a single wheat ear."
+  is kamera "$F Close-up front view of only the top edge of a silver and black-leather retro instant film camera, a long horizontal camera body that spans the complete image width and continues beyond both edges, with a thin photo exit slot along its flat silver top; the camera occupies only the lower quarter of the image, everything above it is plain pure white background."
+  is foto2 "Candid analogue instant-film snapshot with hard direct on-camera flash, dark black background with vignette, film grain: splashing blue water and wet black stones; the middle foreground is an empty flat wet stone. No people, no text." )&
+( is duvar "Flat frontal photo of a wall of large glossy white square ceramic tiles with thin dark grey grout lines, soft bright studio light with a gentle gradient, perfectly straight grid parallel to the image edges. Nothing else."
+  is foto3 "Candid analogue instant-film snapshot with hard direct on-camera flash, dark black background with vignette, film grain: crumpled pink satin fabric with a few pink roses at the edges; the middle foreground is empty satin. No people, no text."
+  is foto4 "Candid analogue instant-film snapshot with hard direct on-camera flash, dark black background with vignette, film grain: a beige knitted blanket with a smear of thick white cream on a small plate at the edge; the middle foreground is empty blanket. No people, no text." )& wait; echo BITTI

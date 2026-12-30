@@ -107,6 +107,14 @@ Kaynak: https://www.instagram.com/reel/DhbyNCWyFxr/ (9 plan, her biri yaklaşık
 - **Plan geçişleri** hikâyeden doğar (bulut köpüğe dönüşür, kabarcık yeni sahneyi açar); müzik ölçüsüne oturur.
 - Örnek: `films/bulut-kopuk/`.
 
+## Stil: "Grafik Vitrin" ve "Dev Kelime" (taoagou tarzı)
+
+Kullanıcı iki örnek reel gönderdi (DhkLFaDxqCE, DazesZIOQZb) ve bu tarzı sonraki editlerde akılda tutmamı istedi.
+
+- **Grafik Vitrin** (DhkLFaDxqCE; Bevira uygulaması `films/grafik-vitrin/`): beyaz/düz renk zemin, ortada kesilmiş özne; her 1,5-3 sn'de yeni bir "nesne dünyası": şişme 3B harfler, renk kartelası, sohbet ekranı, şipşak foto, kaydırmalı telefon, kollu makine, düz renkte beyaz siluet, biniş kartı, geniş açı kapanış. Her değişim vuruşta; özne kendi ekseninde dönerek değişir.
+- **Dev Kelime** (DazesZIOQZb, 16 sn): beyaz zemin, kareyi dolduran dar ve uzun tek kelime (3-2-1, WALK, ALERT, STOP), hafif çizik baskı dokusu, öne kesilmiş özne. Bir sahne = bir renk + bir kelime + özneye aynı renkte tek vurgu. Son harf kısa, üstündeki boşlukta küçük bir nesne (trafik lambası) duruma göre yanar. Özne yerinde yürür, altta zemin şeridi kayar. Sahne yaklaşık 2 sn, değişim tek karede vuruşta. Bevira'da: SU/GÜL/UN/ÇAY gibi kısa kelimeler, ürün renginde.
+- Ortak: az öğe, bol boşluk, gölge hafif, hareket bulanıklığı yalnız geçişte. Kişi, marka adı ve logo kopyalanmaz; yalnız dil alınır.
+
 ## Logo kapanışı kuralı
 
 - Her Bevira videosu `films/bevira-logo/bevira-logo.mp4` ile biter: gül tarlası, açılan filizden logo, "Bevira Organics… Reveal your nature" sesi (İngilizce okunuş) ve "Reveal Your Nature, Glow" yazısı. "Glow" söylenmez, yalnız görünür.
