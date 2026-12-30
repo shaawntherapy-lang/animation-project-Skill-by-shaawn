@@ -19,3 +19,9 @@ Stil: `CLAUDE.md` "Grafik Vitrin" (örnek reel DhkLFaDxqCE). 1080x1920, 60 fps, 
 - `foto.py`: ürünü flaşlı fotoğrafa sert gölge ve grenle yerleştirir.
 - `index.html`: bütün film, `CIZ(t)`. `cek.js` kare veya film çeker; hareket bulanıklığı 4 ara kare, hızlı geçişte 10 (`film2.sh`). `birlestir.py` ekler.
 - Ses: müzik ElevenLabs; pop sesleri "Pop 2" (greenvwbeetle, CC0), deklanşör "Camera Shutter" (roachpowder, CC0); kalanı earshot.
+
+## v2: yeni açılış (27 sn)
+
+- İlk 5 sn (`index2.html`): Bevira Organics logosu, "ürünlerimiz", "parmağını oynat / swipe your finger", ok.
+- Sağ alttan giren başparmak çizgisi örnek reel'deki gibi: dört duruş (`BP`) arasında nokta nokta geçer, saniyede bir sallanır; harfler ve ok aynı `A` değerini izler. Son sallanış ekranı sola süpürür, film başlar.
+- `film3.sh` açılışı (`r/`), `birlestir2.py` açılışı eski filmin 3. saniyesinden sonrasına ekler, `sesmix2.py` sesi 2 sn kaydırır.
