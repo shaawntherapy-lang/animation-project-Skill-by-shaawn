@@ -8,7 +8,7 @@ A(BUM,.12,-15,.13); A(SW,.1,-15,.29)
 for i in range(11): A('pop1.mp3',.32+i*.035,-15,.004,f'asetrate={42000+i*1500}')
 for i in range(9): A('tik.wav',.68+i*.035,-15,.01,f'asetrate={44000+i*1200}')
 for i in range(5): A('pop1.mp3',.95+i*.035,-15,.004,f'asetrate={48000+i*2000}')
-for i in range(6): A(SW,1.25+i*.5+.02,-15-(i%2),.29,f'asetrate={50000 if i%2 else 45000}')
+for i in range(3): A(SW,1.79+i,-15.5,.29,f'asetrate={41000 if i%2 else 38000}')
 A(W1,4.82,-5,.2); A(SW,4.72,-8,.29)
 KAY=2
 # 2 renk kartları

@@ -2,6 +2,14 @@
 
 Shaawn'ın animasyon projesi. Animasyon işleri burada yapılır. Yanıtlar Türkçe.
 
+## Çıktı kalitesi (kural, bütün videolar)
+
+- Bundan sonra **her video 4K dikey (2160x3840) ve 120 kare/sn** teslim edilir. Büyütme değil, baştan 4K çizilir. HEVC (`hvc1`).
+- Yanında 4K'dan küçültülmüş **1080x1920, 60 kare Instagram kopyası** verilir; Instagram 4K ve 120 kareyi korumaz.
+- Kaynak 4K değilse (fotoğraf, Google Flow videosu) gerçek çözünürlüğünü söyle.
+- Denemeler 1080p ile yapılır, 4K yalnız son işlemde. Örnek: `films/grafik-vitrin/cek4k.js`, `film4k.sh`, `son4k.sh`.
+- Yönlendiren hareketler (parmak, ok) ürünlerin değişim hızıyla aynı ritimde olur.
+
 ## Kurallar
 
 - Link, reel veya video izlemek/okumak için **yalnızca Agent Reach** kullan (`agent-reach` ve onunla gelen `yt-dlp`).
