@@ -26,8 +26,8 @@ BT=[dict(x=rng.uniform(-700,700),z=rng.uniform(-500,-60),g=rng.uniform(1,1.6)) f
 def yaprak(L,p,x,y,z,t,a=1,g=1,renk=None):
     s=math.sin(t*2.4*p['w']+p['f']); L.append(K(T(p['d']),x,y,z,p['g']*g,r=math.degrees(p['f'])+t*70*p['w'],sx=.35+.65*abs(s),a=a,renk=renk))
 def s1(t):   # GÜL: 0 – 2.03
-    L=[]; k=gir(1.42,2.06,t,3.2); cam=(0,0,lerp(-40,30,t/1.4)+k*1085,math.sin(t*1.1)*1.2+k*32,40,26*(1-k)+4)
-    b=1+.05*t; L.append(K(T('duvar'),0,-60,420,1680*(1+.5*k)))
+    L=[]; k=gir(1.42,2.06,t,3.2); cam=(0,236*ss(1.22,1.86,t),lerp(-40,30,t/1.4)+k*1085,math.sin(t*1.1)*1.2+k*32,40,26*(1-k)+4)
+    b=1+.05*t; L.append(K(T('duvar'),0,-60+190*ss(1.22,1.86,t),420,1680*(1+.5*k)))
     kelime(L,'gul',t,.06,-290,150,1.0,sir=[1,0,2],ara=.06); alt(L,'rose',t,.42,-915,150,1.15)
     y=250+14*math.sin(t*2.2); w=940*(.80+.20*cik(-.25,.6,t,3)); r=-26*(1-cik(-.3,1.3,t,2.4))+t*5
     L.append(K(T('yum'),60,y+120,400,1500,sy=.8,a=.42,renk=(.16,.10,.22)))
@@ -40,7 +40,7 @@ def s1(t):   # GÜL: 0 – 2.03
 def s2(t):   # GÜL SUYU: 1.95 – 4.03
     q=t-2; L=[]; g=cik(-.12,.75,q,3.4); k=gir(1.44,2.06,q,3.0)
     HX,HY=0,-44     # kameranın gireceği cam bölge
-    cam=(lerp(0,HX,ss(1.2,1.75,q)),lerp(0,HY,ss(1.2,1.75,q)),-30+q*22+k*985,math.sin(q)*.8-(1-g)*16-k*10,10,20)
+    cam=(lerp(0,HX,ss(1.2,1.75,q)),lerp(0,HY,ss(1.2,1.75,q)),-40+q*50+k*975,math.sin(q)*.8-(1-g)*16-k*10,10,20)
     L.append(K(T('buhar_arka'),30,-70,380,1700*(1.35-.35*g),ay=.5,renk=(1.05,1.05,1.12)))
     for i in range(4): L.append(K(T('yum'),-240+i*190+40*math.sin(q+i*2),-80-q*60-i*70,300,900,a=.10,renk=(.75,.72,.85)))
     kelime(L,'gulsuyu',t,2.42,-420,170,.90,ara=.03); alt(L,'rosewater',t,2.78,-745,170,1.15)
@@ -52,7 +52,7 @@ def s2(t):   # GÜL SUYU: 1.95 – 4.03
     r=(-9*max(0,min(1,h)))+(2.6*math.exp(-(q-d)*5)*math.sin((q-d)*20) if q>d else 0)
     if q>.08:
         yk=1-min(1,abs(dus)/900); by=zy+18
-        L.append(K(T('siseopak'),0,by-4,1,W0,sy=-.26,a=.26*yk,bl=7,ay=1.0,renk=(.75,.72,.85)))
+        L.append(K(T('yansi'),0,by-4,1,W0,sy=-.40,a=.34*yk,bl=7,ay=1.0,renk=(.75,.72,.85)))
         L.append(K(T('yum'),10,by-6,0,560+(1-yk)*300,sy=.17,a=.85*yk,renk=(.02,.015,.03)))
         L.append(K(T('yum'),0,-60,60,1250,a=.34*ss(.5,.9,q),renk=(.42,.45,.95),n=1))
         L.append(K(T('sise'),0,by+dus,0,W0,r=r,ay=.996,renk=(.93,.96,1.0)))
@@ -71,10 +71,10 @@ def s2(t):   # GÜL SUYU: 1.95 – 4.03
 DR=[(rng.normal(0,.55),rng.uniform(.25,1.0),rng.uniform(-1,1),rng.uniform(.7,2.2)) for _ in range(46)]
 def s3(t):   # BUĞDAY: 3.95 – 6.06
     q=t-4; L=[]; g=cik(-.1,.9,q,3); k=gir(1.45,2.06,q,3); X=k*2500
-    cam=(X*.55,40-30*g,lerp(-260,-20,g)+q*24,-k*3,480,15)
+    cam=(X*.55-45+q*45,40-30*g,lerp(-260,-40,g)+q*85,-k*3,480,15)
     gy=1700; yg=.405*gy*1.7778
     L.append(K(T('gok'),X*.45,-60,900,2900,ay=.40)); L.append(K(T('yum'),X*.45+640,30,880,2300,a=.85,renk=(.55,.86,1.0),n=1)); L.append(K(T('yum'),X*.45+640,40,880,620,a=.9,renk=(.8,.96,1.0),n=1))
-    kelime(L,'bugday',t,4.22,290,640,1.40,ara=.035,yon=1) ; 
+    kelime(L,'bugday',t,4.22,290,640,1.30,ara=.035,yon=1) ; 
     L.append(K(T('dag'),X*.4,300,500,1980,ay=.44)); alt(L,'wheat',t,4.62,-420,640,1.75)
     L.append(K(T('yum'),X*.4,400,480,2600,sy=.16,a=.38,renk=(.62,.84,1.0)))
     s=math.sin(q*2.1)
@@ -115,18 +115,18 @@ def s4(t):   # UN: 5.9 – 8.1
 LZ=np.load('u/logo.npz'); lh,lw=LZ['kalp'].shape
 for n_ in LZ.files: _D['l_'+n_]=Doku(np.dstack([np.full((lh,lw,3),(62,108,105) if n_=='kalp' else (31,13,109),np.uint8),LZ[n_]]))
 def s5(t):   # BEVIRA: 7.95 – 10
-    q=t-8; L=[]; g=cik(-.1,1.5,q,3); cam=(0,0,lerp(130,0,g)+q*10,0,20,14)
+    q=t-8; L=[]; g=cik(-.1,1.5,q,3); cam=(0,0,lerp(130,-20,g)+q*26,0,20,14)
     L.append(K(T('krem_arka'),0,-60,300,1560)); zy=610
     L.append(K(T('yum'),0,-520,280,1500,sy=.8,a=.5,renk=(.93,.97,1.0),n=1))
-    ly=-470
+    ly=-510
     for n_,t0 in (('kalp',.22),('bevira',.42),('cizgi',.62),('organics',.72)):
-        a=cik(t0,t0+.55,q,2.5); L.append(K(T('l_'+n_),0,ly+34*(1-a),60,900,a=a,bl=(1-a)*12))
+        a=cik(t0,t0+.55,q,2.5); L.append(K(T('l_'+n_),0,ly+34*(1-a),60,820,a=a,bl=(1-a)*12))
     L.append(K(T('krem_on'),0,zy,0,1150,ay=.825)); by=zy+22
     for ad,x,H,asp,z in (('un',165,690,913/1470,30),('sise',-215,640,702/2000,0)):
         W0=H*asp; y=by-(14 if ad=='un' else 0); o=(1-cik(-.1,.5,q,3))*40
-        L.append(K(T('yum'),x+80,y-4,z,W0*2.3,sy=.12,a=.42,renk=(.16,.22,.30))); L.append(K(T('yum'),x+6,y-1,z,W0*1.25,sy=.07,a=.75,renk=(.08,.11,.16)))
+        L.append(K(T('yum'),x-70,y+2,z,W0*2.6,sy=.16,a=.75,renk=(.16,.22,.30))); [L.append(K(T('yum'),x+u*W0*.27,y+4,z,W0*.95,sy=.12,a=.8,renk=(.06,.09,.13))) for u in (-1,0,1)]
         L.append(K(T('siseopak' if ad=='sise' else ad),x,y-o*0,z,W0,ay=.996,renk=(.95,.98,1.0)))
-    for i,(x,yy,gg,r) in enumerate(((-420,10,120,20),(-60,34,105,200),(395,30,120,100),(-330,52,90,300))): L.append(K(T('yum'),x+8,by+yy+6,-10,gg*1.3,sy=.3,a=.45,renk=(.12,.16,.25))); L.append(K(T(f'y{(i*3)%8}'),x,by+yy-gg*.22,-10,gg,r=r*.2,sy=.75))
+    for i,(x,yy,gg,r) in enumerate(((-425,-22,105,20),(-45,4,95,200),(440,-16,100,100),(-345,16,80,300))): L.append(K(T('yum'),x-6,by+yy+gg*.12,-10,gg*1.5,sy=.34,a=.8,renk=(.12,.16,.25))); L.append(K(T(f'y{(i*3)%8}'),x,by+yy-gg*.22,-10,gg,r=r*.2,sy=.75))
     for p in YP[:9]: yaprak(L,p,math.copysign(430+230*abs(p['x']),p['x'])+30*math.sin(q+p['f']),p['y']*900-250+q*110*p['v'],p['z']*.6-140,t*.6,a=.95*ss(.1,.5,q),g=.9)
     f=1-ss(-.12,.36,q)
     for i in range(12): x,y,z,_=TZ[i]; L.append(K(T('yum'),x*500*(1+q*1.6),-y*650-q*160,-150,2300+700*q,a=.95*f,renk=(.86,.93,.965)))

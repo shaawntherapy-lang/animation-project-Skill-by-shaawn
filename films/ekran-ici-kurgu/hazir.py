@@ -67,3 +67,6 @@ json.dump({k:harf(k,*v) for k,v in B.items()},open('u/harf.json','w'))
 M={k:cv2.imread(f'../logo/m_{k}.png',0) for k in ('kalp','bevira','organics','cizgi')}; t=np.max(list(M.values()),0); y,x=np.where(t>8); b=(slice(y.min()-20,y.max()+20),slice(x.min()-20,x.max()+20)); oz={}
 for k,m in M.items(): m=cv2.resize(m[b],None,fx=.3,fy=.3,interpolation=cv2.INTER_AREA); oz[k]=m; print(k,m.shape,np.argwhere(m>30).min(0),np.argwhere(m>30).max(0))
 np.savez('u/logo.npz',**oz)
+m=cv2.imread('u/krem_on.png',-1); hh,ww=m.shape[:2]; m[:int(.822*hh),:int(.075*ww),3]=0; cv2.imwrite('u/krem_on.png',m)
+m=cv2.imread('u/krem_on.png',-1).astype(np.float32); x=np.arange(ww)/ww; r=np.clip((x-.075)/.05,0,1)*np.clip((.96-x)/.05,0,1); q=np.clip((np.arange(hh)/hh-.818)/.02,0,1)[:,None]; m[...,3]*=np.maximum(q,r[None]); cv2.imwrite('u/krem_on.png',np.clip(m,0,255).astype(np.uint8))
+m=cv2.imread('u/siseopak.png',-1).astype(np.float32); hh=m.shape[0]; m=m[int(.5*hh):]; m[...,3]*=np.linspace(0,1,len(m))[:,None]**1.3; cv2.imwrite('u/yansi.png',m.astype(np.uint8))
