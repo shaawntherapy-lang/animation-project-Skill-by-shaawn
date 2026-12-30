@@ -25,3 +25,4 @@ Stil: `CLAUDE.md` "Grafik Vitrin" (örnek reel DhkLFaDxqCE). 1080x1920, 60 fps, 
 - İlk 5 sn (`index2.html`): Bevira Organics logosu, "ürünlerimiz", "parmağını oynat / swipe your finger", ok.
 - Sağ alttan giren başparmak çizgisi örnek reel'deki gibi: dört duruş (`BP`) arasında nokta nokta geçer, saniyede bir sallanır; harfler ve ok aynı `A` değerini izler. Son sallanış ekranı sola süpürür, film başlar.
 - `film3.sh` açılışı (`r/`), `birlestir2.py` açılışı eski filmin 3. saniyesinden sonrasına ekler, `sesmix2.py` sesi 2 sn kaydırır.
+- 4K 120 kare: `film4k.sh` (`cek4k.js`, sayfa 2 kat büyük çizilir; büyütme değil). Parçalar HEVC, sonda kopyalanarak eklenir.
