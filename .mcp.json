@@ -2,10 +2,43 @@
   "mcpServers": {
     "blender": {
       "command": "uvx",
-      "args": ["--python", "3.11", "mcp-for-blender==2.7.0"],
+      "args": [
+        "--python",
+        "3.11",
+        "mcp-for-blender==2.7.0"
+      ],
       "env": {
         "DISABLE_TELEMETRY": "true",
         "BLENDER_MCP_SAFE_MODE": "1"
+      }
+    },
+    "playwright": {
+      "command": "npx",
+      "args": [
+        "-y",
+        "@playwright/mcp@0.0.88",
+        "--headless",
+        "--isolated",
+        "--no-sandbox",
+        "--executable-path",
+        "/opt/pw-browsers/chromium"
+      ]
+    },
+    "headroom": {
+      "command": "uvx",
+      "args": [
+        "--python",
+        "3.11",
+        "--from",
+        "headroom-ai[mcp]==0.47.0",
+        "headroom",
+        "mcp",
+        "serve"
+      ],
+      "env": {
+        "HEADROOM_BEACON": "off",
+        "HEADROOM_TELEMETRY": "off",
+        "DO_NOT_TRACK": "1"
       }
     }
   }

@@ -24,6 +24,11 @@ Her işten önce okunur, her işten sonra güncellenir. Yalnız denenmiş veya k
 | Yapılmış sayfayı kurallara göre denetleme | `web-design-guidelines` |
 | Beğenilen ekran görüntüsünden benzerini yapma | `gorselden-koda` |
 | Siteyi tarayıcıda açma, deneme, ekran görüntüsü | `playwright-cli` |
+| Tarayıcıyı araç olarak adım adım kullanma | `playwright` MCP (`.mcp.json`, denendi); betik için `playwright-cli` |
+| İngilizce caption veya yazı yapay duruyorsa | `humanizer` |
+| Paylaşım planı, reklam metni, influencer, satış yazısı, SEO, fiyat, lansman | `marketing-skills` (53 kılavuz) |
+| Çok uzun kayıt veya tabloyu kısaltma | `headroom` MCP (`.mcp.json`, denendi, kullanım bildirimi kapalı) |
+| Limit dolunca başka modele geçen yerel sunucu | OmniRoute: `scripts/setup-omniroute.sh`; kendiliğinden çalışmaz, önce kullanıcıya sor |
 | Reel izleme | Agent Reach |
 | Görsel ve video üretimi | Google (Flow veya `agy`). Bulut oturumu Chrome içindeki Flow penceresine ulaşamaz, `agy` video üretmez; hareket kendi kodumuzla: `films/bes-tas/animasyon` |
 | Kapak | ChatGPT, kullanıcı isterse |

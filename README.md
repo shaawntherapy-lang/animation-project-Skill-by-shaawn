@@ -36,3 +36,10 @@ Araç ve sınır listesi: `IMKANLAR.md`.
 - `explainer-video` (doorlessai/explainer-video, MIT, `342e7a0`): 133 video şablonu.
 - 16 hazır tarz (artemnovitckii/claude-animation-skills, MIT, `e225238`): minecraft, low-poly, vox, breakdown ve diğerleri; ortak motor `.claude/kit/`.
 - `blender-stiller` (arjun988/blender-skills, MIT, `7738b6a`): 95 Blender kılavuzu tek skill içinde.
+
+31 Aralık 2026, https://www.instagram.com/reel/Dhk9Zrrh9Ka/ videosundan:
+
+- `humanizer` (blader/humanizer, MIT, `4440bf2`): İngilizce yazıyı yapay havadan çıkarır.
+- `marketing-skills` (coreyhaines31/marketingskills, MIT, `47035bb`): 53 pazarlama kılavuzu tek skill içinde.
+- Playwright MCP (microsoft/playwright-mcp, Apache-2.0, 0.0.88) ve Headroom MCP (headroomlabs-ai/headroom, Apache-2.0, 0.47.0): `.mcp.json` içinde. Headroom yalnız çağrılınca metni kısaltır, model trafiğinin arasına girmez.
+- OmniRoute (cheaper-inference/OmniRoute, MIT, 3.8.56): `scripts/setup-omniroute.sh`. Kendiliğinden çalışmaz; abonelik hesabı bağlanmaz (nedeni betikte).

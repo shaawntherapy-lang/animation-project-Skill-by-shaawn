@@ -31,3 +31,8 @@ Stil: `CLAUDE.md` "Grafik Vitrin" (örnek reel DhkLFaDxqCE). 1080x1920, 60 fps, 
 
 - `index3.html`: parmak ve bütün görsel değişimleri aynı 0,8 sn aralıkla (`PD`), aynı 0,46 sn sürede (`2*HD`) ve aynı eğriyle (`gec`) geçer. Değişim anları `C(k)`, 26 ürün anı; her ürün kapanıştan önce en az iki kez görünür.
 - Müzik 75 vuruş/dk, ölçülen vuruş 0,800 sn. Ses: `sesmix3.py`. Çekim: `film4v4.sh`, ekleme: `son4v4.sh`.
+
+## v6: gül tarlası kapanışı (40,2 sn)
+
+- `index5.html`: rafın üstündeki logo ve slogan kaldırıldı; aynı şey kapanışta geliyor. Ürünler 28,5'te tamam, 30,0'da kapanışa 1,35 sn yumuşak geçiş.
+- `film4v6.sh`: yalnız son parçaları ve geçişi yeniden çizer, gerisi v5'ten kopyalanır. `sesmix4.py`: logonun parıltı sesi çıkarıldı.
