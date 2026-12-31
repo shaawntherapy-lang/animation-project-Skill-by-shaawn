@@ -58,3 +58,5 @@ else:
     once('ku=.5f+.0008f*(t-18.2f);TUM{V&o','ku=.5f+.0008f*(t-18.2f);auto N1=yum([&](f x,f y){return fb(x*.0030f,y*.0030f+t*.06f,3,77);});TUM{V&o')
     once('n=fb(x*.0030f,y*.0030f+t*.06f,3,77)','n=N1(x,y)')
 once('int main(int n,char**a){','int main(int n,char**a){mallopt(M_MMAP_THRESHOLD,1<<30);mallopt(M_TRIM_THRESHOLD,2000000000);mallopt(M_TOP_PAD,64<<20);')
+
+if '/*KB1*/' in s: s=s.replace('/*KB1*/','KB[0]=480;KB[1]=640;KB[2]=870;KB[3]=1110;').replace('/*KB0*/','KB[0]=KB[2]=-1e9;KB[1]=KB[3]=1e9;')
