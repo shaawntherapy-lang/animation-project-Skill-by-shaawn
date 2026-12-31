@@ -16,3 +16,7 @@
 
 Görseller yalnız Google'dan, hareket kendi C++ kodumuzdan, sesler ElevenLabs'ten. Ses dosyaları depoya konmaz.
 Söylenen iddialar üreticinin sitesindeki ifadelerle sınırlı; yüzde veya klinik sonuç verilmez.
+
+## Gerçek 4K 120 kare, yeni karakter (`4k/`)
+
+Kadın yeni karaktere göre yeniden çizildi (gözlüklü). Yazılar saçın üstüne gelmesin diye yukarı alındı. Çevirme ve çekim araçları `films/bulut-kopuk/4k` içinde.

@@ -21,3 +21,10 @@ Anlatım: "Bazen gökyüzüne bakıp düşünüyorum… Ya bulutlar, köpük ols
 ## v6 (44 sn)
 
 Son cümle ("Az karmaşa… Daha çok özen.") yazı ve ses olarak çıkarıldı; ürün sahnesinde ad söylenir: "Jeju Green Tea Foam Cleanser" (İngilizce); slogan yalnız logo kapanışında. Film kararmadan logo kapanışına geçer. `altyazi3.py` yalnız altyazıyı yeniler, `render3b.sh` yalnız son bölümü çizer (`film3`: `src/film2.cpp` derlemesi).
+
+## v7: gerçek 4K 120 kare, yeni karakter (`4k/`)
+
+- Kadın yeni karaktere göre yeniden çizildi (gözlüksüz). Karakter resimleri depoda yok.
+- `src/dort_k.py` + `kural_kopuk.py`: eski 1080p kodu 2160x3840 piksele çevirir; hareketler aynı mantıksal ölçüde kalır. `kural_hiz.py`: yavaş değişen alanları ızgarada hesaplar, yaklaşık 4 kat hızlanır, görüntü farkı 255'te 0,07'nin altında.
+- Kollar `kol4.py` ile kesilir, `kontur.py` kenarı siyah çizgiye oturtur. Yazı, ürün ve logo 2 kat çözünürlükte (`altyazi4.py`, `urun4.py`).
+- `cekim.sh` iki filmi ve logo kapanışını parça parça çeker, `son.sh` yeniden sıkıştırmadan birleştirir ve 1080p60 Instagram kopyası çıkarır.
