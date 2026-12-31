@@ -26,3 +26,8 @@ Stil: `CLAUDE.md` "Grafik Vitrin" (örnek reel DhkLFaDxqCE). 1080x1920, 60 fps, 
 - Sağ alttan giren başparmak çizgisi örnek reel'deki gibi: dört duruş (`BP`) arasında nokta nokta geçer, her saniye bir kez geçer (ürünlerin değişim hızı); harfler ve ok aynı `A` değerini izler. Son sallanış ekranı sola süpürür, film başlar.
 - `film3.sh` açılışı (`r/`), `birlestir2.py` açılışı eski filmin 3. saniyesinden sonrasına ekler, `sesmix2.py` sesi 2 sn kaydırır.
 - 4K 120 kare: `film4k.sh` (`cek4k.js`, sayfa 2 kat büyük çizilir; büyütme değil). Parçalar HEVC, sonda kopyalanarak eklenir.
+
+## v4: tek ritim (32 sn)
+
+- `index3.html`: parmak ve bütün görsel değişimleri aynı 0,8 sn aralıkla (`PD`), aynı 0,46 sn sürede (`2*HD`) ve aynı eğriyle (`gec`) geçer. Değişim anları `C(k)`, 26 ürün anı; her ürün kapanıştan önce en az iki kez görünür.
+- Müzik 75 vuruş/dk, ölçülen vuruş 0,800 sn. Ses: `sesmix3.py`. Çekim: `film4v4.sh`, ekleme: `son4v4.sh`.

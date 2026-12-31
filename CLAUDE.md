@@ -8,7 +8,7 @@ Shaawn'ın animasyon projesi. Animasyon işleri burada yapılır. Yanıtlar Tür
 - Yanında 4K'dan küçültülmüş **1080x1920, 60 kare Instagram kopyası** verilir; Instagram 4K ve 120 kareyi korumaz.
 - Kaynak 4K değilse (fotoğraf, Google Flow videosu) gerçek çözünürlüğünü söyle.
 - Denemeler 1080p ile yapılır, 4K yalnız son işlemde. Örnek: `films/grafik-vitrin/cek4k.js`, `film4k.sh`, `son4k.sh`.
-- Yönlendiren hareketler (parmak, ok) ürünlerin değişim hızıyla aynı ritimde olur.
+- Yönlendiren hareketler (parmak, ok) ürünlerin değişim hızıyla aynı ritimde olur. Çok ürünlü videoda bütün geçişler tek aralık, tek süre ve tek eğriyle yapılır (0,8 sn iyi), her ürün en az iki kez gösterilir.
 
 ## Kurallar
 
