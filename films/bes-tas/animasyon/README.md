@@ -19,3 +19,9 @@ v1'de kuş, iki çizim arasında akışla eritiliyordu: gaga lastik gibi eğildi
 - Kuş hareketi: 0,1 sn'lik çabuk baş hareketi, sonra bekleme; göz kırpma 0,2 sn; titreme sürekli değil, dalga dalga; ayaklar sabit, karın nefes alır.
 - Kapak gagaya doğru eğik inerse kuş kızgın görünür; dışa doğru eğik insin.
 - `seri.py ad t0 t1 n x y w h`: hareketi yan yana karelerle denetler.
+
+## 4K 120 kare (1 Ocak 2027)
+
+- `4k/donustur.py`: `film.py`, `kus.py`, `P.py` dosyalarından 4K sürümünü üretir. Hareket ve ışık hesabı 1080 ölçüsünde kalır; doku, yazı, kar, kavanoz 2160x3840'ta çizilir. Kareler eski filmle aynı.
+- `4k/cekim.sh`: 53 parça, 4 işlem, logo kapanışına geçiş, birleştirme. 4 çekirdekte yaklaşık 57 dakika (kare başına 2-5 sn). `numexpr` gerekir.
+- Boyalı resimlerin aslı 4K değil (büyütülmüş); yazı, kar ve hareket gerçek 4K.
