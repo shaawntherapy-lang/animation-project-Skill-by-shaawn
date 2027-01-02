@@ -140,16 +140,16 @@ def kel(ad, sat, f, cx, by, renk=N, ara=0):
         else: dr.text((p, by0), k, 255, font=f, anchor='ls')
         Y.append((ad, i, np.array(im), int(round(x - p)), by - by0, renk)); x += gen[i] + bos
 c = W // 2
-kel('a', 'Aradığı', font(0, 200), c, 2590)
-kel('a', 'sihirli maskeyi', font(1, 318), c, 2870)
-kel('a', 'bir türlü bulamayanlar için', font(0, 166), c, 3085)
-kel('b', 'For those still searching for their magic mask', jost(62), c, 3215, N, 5)
+kel('a', 'Aradığı', font(0, 200), c, 2530)
+kel('a', 'sihirli maskeyi', font(1, 318), c, 2810)
+kel('a', 'bir türlü bulamayanlar için', font(0, 166), c, 3025)
+kel('b', 'For those still searching for their magic mask', jost(62), c, 3150, N, 5)
 U = [('Hiyalüronik', 'cildi nemlendirir', 'Hyaluronic Acid · hydrates', (38, 84, 138)), ('Kolajen', 'tazelik ve ferahlık', 'Collagen · fresh and comfortable', (160, 44, 110)),
      ('Cica', 'nemlendirir ve yumuşatır', 'Centella Asiatica · hydrates and softens', (28, 98, 88)), ('Aloe', 'kuru cildi yumuşatır', 'Aloe Vera · softens dry skin', (66, 104, 34))]
 for i, (a, b, e, r) in enumerate(U):
-    kel(f'u{i}', a, font(1, 300), c, 690, r); kel(f'u{i}', b, font(0, 132), c, 880, N); kel(f'u{i}', e, jost(60), c, 995, N, 4)
-kel('s', 'Aradığın maske', font(0, 190), c, 640); kel('s', 'burada.', font(1, 330), c, 920)
-kel('t', 'EcoBe Vegan Ampul Yüz Maskesi', jost(76, 500), c, 1055, N, 3); kel('t', 'Four vegan ampoule sheet masks', jost(58), c, 1145, N, 5)
+    kel(f'u{i}', a, font(1, 300), c, 780, r); kel(f'u{i}', b, font(0, 132), c, 970, N); kel(f'u{i}', e, jost(60), c, 1085, N, 4)
+kel('s', 'Aradığın maske', font(0, 190), c, 695); kel('s', 'burada.', font(1, 330), c, 965)
+kel('t', 'EcoBe Vegan Ampul Yüz Maskesi', jost(76, 500), c, 1092, N, 3); kel('t', 'Four vegan ampoule sheet masks', jost(58), c, 1176, N, 5)
 with open(R + 'h/yazi.txt', 'w') as f:
     b = b''; of = 0
     for ad, i, im, x, y, r in Y:

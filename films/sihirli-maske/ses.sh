@@ -11,4 +11,5 @@ ek s2 11330 -15 .80 "lowpass=5000"
 ek p2 18400 -8 1.0 "lowpass=6500,pan=stereo|c0=c0|c1=0.6*c1"
 ek p3 18600 -8 1.08 "lowpass=6500,pan=stereo|c0=0.6*c0|c1=c1"
 ek p1 18800 -8 .92 "lowpass=6500,pan=stereo|c0=c0|c1=0.6*c1"
+if [ "$OUTRO" = 0 ]; then ffmpeg -v error -y -i muzik.mp3 $inp -filter_complex "$f$mix amix=$n:normalize=0:duration=longest,alimiter=limit=0.84:level=0,apad,atrim=0:23.85[o]" -map "[o]" log/ses-outrosuz.wav; exit; fi
 ffmpeg -v error -y -i muzik.mp3 $inp -i /home/user/logo/bevira-logo.mp4 -filter_complex "$f[$n:a]aresample=48000,adelay=22500:all=1[lg];$mix amix=$n:normalize=0:duration=longest[f0];[f0][lg]amix=2:normalize=0:duration=longest,alimiter=limit=0.84:level=0,apad,atrim=0:$TS[o]" -map "[o]" log/ses.wav
