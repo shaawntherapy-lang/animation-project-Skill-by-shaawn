@@ -4,3 +4,4 @@ outputs/
 __pycache__/
 node_modules/
 .claude/kit/vendor/
+CLAUDE.local.md
