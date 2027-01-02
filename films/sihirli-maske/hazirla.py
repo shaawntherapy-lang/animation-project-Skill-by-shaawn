@@ -140,10 +140,10 @@ def kel(ad, sat, f, cx, by, renk=N, ara=0):
         else: dr.text((p, by0), k, 255, font=f, anchor='ls')
         Y.append((ad, i, np.array(im), int(round(x - p)), by - by0, renk)); x += gen[i] + bos
 c = W // 2
-kel('a', 'Aradığı', font(0, 200), c, 2530)
-kel('a', 'sihirli maskeyi', font(1, 318), c, 2810)
-kel('a', 'bir türlü bulamayanlar için', font(0, 166), c, 3025)
-kel('b', 'For those still searching for their magic mask', jost(62), c, 3150, N, 5)
+kel('a', 'Aradığı', font(0, 200), c, 2584)
+kel('a', 'sihirli maskeyi', font(1, 318), c, 2860)
+kel('a', 'bir türlü bulamayanlar için', font(0, 166), c, 3070)
+kel('b', 'For those still searching for their magic mask', jost(62), c, 3188, N, 5)
 U = [('Hiyalüronik', 'cildi nemlendirir', 'Hyaluronic Acid · hydrates', (38, 84, 138)), ('Kolajen', 'tazelik ve ferahlık', 'Collagen · fresh and comfortable', (160, 44, 110)),
      ('Cica', 'nemlendirir ve yumuşatır', 'Centella Asiatica · hydrates and softens', (28, 98, 88)), ('Aloe', 'kuru cildi yumuşatır', 'Aloe Vera · softens dry skin', (66, 104, 34))]
 for i, (a, b, e, r) in enumerate(U):
