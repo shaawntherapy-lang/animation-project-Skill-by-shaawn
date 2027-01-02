@@ -52,7 +52,7 @@ Her adımın skill'i `.claude/skills/` içinde; gereken adımları kullan, hepsi
 
 - GPU isteyenler: `map-anything`, `hunyuan3d`, `unirig`. Bulut oturumunda GPU yok; bunu baştan söyle.
 - `vendor/` ve `outputs/` depoya girmez. Yeni oturumda önce `scripts/fetch-tools.sh`.
-- **Video, görsel, animasyon ve fotoğraf üretimi yalnız Google'dan:** Google Flow; Flow bağlı değilse Google'ın Antigravity (`agy`) içindeki görsel aracı. ElevenLabs yalnız seslendirme ve müzik; ses efektleri için aşağıdaki **Ses kuralı** geçerli. Kendi kodumuzla (C++, Blender vb.) çizmek serbest. ChatGPT görsel üretmez, yalnız eleştiri ve fikir verir (kullanıcı ayrıca istemedikçe).
+- **Video, görsel, animasyon ve fotoğraf üretimi yalnız Google'dan:** Google Flow; Flow bağlı değilse Google'ın Antigravity (`agy`) içindeki görsel aracı. ElevenLabs yalnız seslendirme ve müzik; ses efektleri için aşağıdaki **Ses kuralı** geçerli. Kendi kodumuzla (C++, Blender vb.) çizmek serbest. **İstisna (kullanıcı isteği, 2 Ocak 2027): kapak/thumbnail ve karakter sayfası (character sheet) her zaman ChatGPT ile** (Codex CLI) yapılır. Başka görselde ChatGPT yalnız eleştiri ve fikir verir.
 - Ücretli bir servis kullanmadan önce fiyatı söyle ve onay al.
 
 ## Ses kuralı: önce ücretsiz araçlar, sonra dinle

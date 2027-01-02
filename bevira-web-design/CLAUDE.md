@@ -18,7 +18,7 @@ Bevira'nın web tasarım işleri burada yapılır. Kullanıcı: Shaawn. Yanıtla
 - Ürün fotoğrafı ve etiketi gerçeğin aynısı kalır; yeniden çizilmez, yazısı değiştirilmez. Tek istisna Yağlı Gül Suyu (düzeltilmişi `gorseller/urun/` içinde).
 - Logonun rengi ve şekli değiştirilmez. Kullanıcı logoyu büyük sever.
 - Slogan aynen: **Reveal Your Nature, Glow**
-- Yeni görsel gerekirse yalnız Google'dan (Flow veya Antigravity); kapak ve thumbnail'i kullanıcı isterse ChatGPT yapar. vidIQ, Composio, Higgsfield ve ElevenLabs görsel için kullanılmaz.
+- Yeni görsel gerekirse yalnız Google'dan (Flow veya Antigravity); kapak, thumbnail ve karakter sayfasını her zaman ChatGPT yapar. vidIQ, Composio, Higgsfield ve ElevenLabs görsel için kullanılmaz.
 - Metinlerde yalnız `../films/URUNLER.md` ve sitede yazan bilgi kullanılır. Tıbbi iddia, "şifa", "325 MHz", ppm, klinik yüzde, "anti-inflammatory", "detox", "damage care" yazılmaz. Una "organik" denmez (belge onayı gelmedikçe).
 - EcoBe ürünlerinin menşei Kore; gül suyu ve gül yağı Isparta; un Yozgat ve Kayseri.
 
