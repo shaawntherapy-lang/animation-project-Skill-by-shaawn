@@ -1,0 +1,89 @@
+<!DOCTYPE html><html lang="tr"><meta charset="utf-8"><link rel="stylesheet" href="/font/font.css"><style>
+*{margin:0;box-sizing:border-box}html,body{width:1080px;height:1920px;overflow:hidden;background:#efeae6}body{font-family:Jost,sans-serif;color:#2b1016;position:relative}
+body>*{position:absolute}#ar,#on{left:0;top:0;width:1080px;height:1920px}
+.hap{background:#fff;border-radius:99px;height:54px;padding:0 25px;display:flex;align-items:center;font-size:26px;font-weight:500;box-shadow:0 1px 2px #2b101614,0 8px 20px #2b10160d;white-space:nowrap}
+#bas{left:24px;top:146px;font-size:88px;font-weight:600;letter-spacing:-.035em;line-height:1.1;white-space:nowrap;height:100px}
+.don{display:inline-block;position:relative}.don>i{font-style:normal;display:block;white-space:nowrap}
+#iko{right:22px;top:136px;width:96px;height:112px}#iko img{position:absolute;width:100%;height:100%;object-fit:contain;filter:drop-shadow(0 6px 7px #2b101640)}
+#pc{left:24px;top:262px;width:1032px;height:668px;border-radius:26px;overflow:hidden;box-shadow:0 2px 4px #2b101622,0 10px 22px #2b101624,0 34px 60px -12px #2b101640}
+#pc img,#ek img{width:100%;height:100%;display:block}
+#tel{left:323px;top:946px;width:434px;height:834px;border-radius:64px;background:linear-gradient(105deg,#55494b,#171012 7%,#0d090a 50%,#171012 93%,#5d5153);box-shadow:inset 0 0 0 2px #0008,0 3px 6px #2b101633,0 16px 30px #2b10162e,0 50px 80px -14px #2b10165c}
+#ek{position:absolute;left:12px;top:12px;width:410px;height:810px;border-radius:53px;overflow:hidden;background:#000}
+#cub{position:absolute;inset:0 0 auto;height:48px;padding:12px 30px 0 40px;display:flex;justify-content:space-between;font-size:22px;font-weight:600;color:var(--cub)}#cub svg{height:17px;margin-top:8px}
+#alt{position:absolute;left:50%;bottom:9px;width:134px;height:5px;margin-left:-67px;border-radius:9px;background:var(--altr)}
+.parla{position:absolute;inset:0;pointer-events:none;mix-blend-mode:screen}
+.sut{width:284px;height:204px;overflow:hidden}.sut>div{position:absolute;inset:0}.sut .k{font-size:29px;color:#7d6468}.sut .b{font-size:82px;font-weight:600;letter-spacing:-.04em;line-height:1.08}.sut .a{font-size:29px;font-weight:500;letter-spacing:-.01em;margin-top:4px;white-space:nowrap}
+#sol{left:26px;top:1062px}#sag{right:26px;top:1062px;text-align:right}
+#cub2{left:26px;top:1276px;display:flex;gap:8px}#cub2 b{width:44px;height:6px;border-radius:9px;background:#2b101622;overflow:hidden}#cub2 i{display:block;height:100%;border-radius:9px;background:var(--v)}
+#ciz{right:26px;top:1276px;width:78px;height:6px;border-radius:9px;background:var(--v)}
+#kart{left:22px;top:1408px;width:284px;height:224px;border-radius:30px;rotate:-4deg;padding:30px 0 0 32px;background:#fff;box-shadow:0 2px 4px #2b101618,0 22px 44px -6px #2b101638}
+#kart .u{font-size:28px;font-weight:500;position:relative}#kart .o{height:82px;position:relative}#kart .o i{position:absolute;left:-8px;top:2px;font-style:normal;font-weight:700;letter-spacing:-.03em;white-space:nowrap;line-height:1.2}
+#yuv{left:236px;top:1362px;width:96px;height:96px;border-radius:50%;background:#fff;box-shadow:0 8px 22px #2b101633;overflow:hidden}#yuv img{position:absolute;inset:12px;width:72px;height:72px;object-fit:contain}
+#logo{right:24px;top:1408px;width:272px}
+#tl{left:28px;top:1834px;font-size:25px;color:#7d6468}
+.im{width:50px;height:50px;margin:-25px;border-radius:50%;background:radial-gradient(#ffffffd0,#ffffff8a 60%,#ffffff66);box-shadow:0 0 0 1.5px #ffffffc0,0 3px 12px #2b101655,0 0 26px #fff9}
+.hl{margin:-50px;width:100px;height:100px;border-radius:50%;border:3px solid #fff;box-shadow:0 0 24px #fff,inset 0 0 18px #fff8}
+#pc>*,#ek>*{position:absolute}#pc>img,#ek>img{position:static}
+</style><body>
+<canvas id="ar"></canvas>
+<div style="left:24px;top:76px;display:flex;gap:12px"><div class="hap">Isparta</div><div class="hap">Kayseri</div><div class="hap">Jeju</div></div>
+<div class="hap" style="right:24px;top:76px;background:#2b1016;color:#fff8f6">@bevira_organics</div>
+<div id="bas"></div><div id="iko"></div>
+<div id="pc"><img><div class="hl"></div><div class="im"></div><div class="parla"></div></div>
+<div class="hap" style="left:24px;top:954px;gap:12px"><span style="width:12px;height:12px;border-radius:9px;background:var(--v)"></span>Bevira Organics</div>
+<div id="tel"><div id="ek"><img><div class="hl"></div><div class="im"></div><div id="cub"><span>9:41</span><svg viewBox="0 0 66 17" fill="currentColor"><rect x="0" y="11" width="4" height="6" rx="1"/><rect x="6" y="8" width="4" height="9" rx="1"/><rect x="12" y="4" width="4" height="13" rx="1"/><rect x="18" y="0" width="4" height="17" rx="1"/><rect x="33" y="1" width="28" height="15" rx="5" fill="none" stroke="currentColor" stroke-width="1.6"/><rect x="35.5" y="3.5" width="21" height="10" rx="3"/><rect x="62.5" y="6" width="2.5" height="5" rx="1"/></svg></div><div id="alt"></div><div class="parla"></div></div></div>
+<div class="sut" id="sol"></div><div class="sut" id="sag"><div><div class="k">Bilgisayar ve</div><div class="b">Mobil</div><div class="a">tek akıcı site</div></div></div>
+<div id="cub2"></div><div id="ciz"></div>
+<div id="kart"><div class="u">Favorin hangisi?</div><div class="o"></div><div class="u" style="margin-top:2px">yorumlara yaz</div></div><div id="yuv"></div>
+<img id="logo" src="/g/logo.webp">
+<div id="tl">© 2027 Bevira Organics</div><div class="hap" style="right:24px;top:1822px">bevirabeauty.com</div>
+<canvas id="on"></canvas>
+<script>
+const kis=(x,a=0,b=1)=>x<a?a:x>b?b:x,yum=x=>{x=kis(x);return x*x*x*(x*(6*x-15)+10)},cik=x=>1-Math.pow(1-kis(x),3),$=s=>document.querySelector(s);
+const rs=n=>{let a=n*1831565813|0;return()=>{a=a+0x6D2B79F5|0;let t=Math.imul(a^a>>>15,1|a);t=t+Math.imul(t^t>>>7,61|t)^t;return((t^t>>>14)>>>0)/4294967296}};
+/* dünya değişimleri: an, renk, ürün, kelime, yağan şey (yaprak atlasındaki kutular) */
+const D=[[-9,'#c03e5c','yagli-gul-suyu','GÜL',[0,3,7,10,15]],[2.9,'#a86a12','atalik-akkunduz-unu','BUĞDAY',[28,28,29]],[5.25,'#4c7c28','ecobe-jeju-kopuk','ÇAY',[20,21,22,23]],[7.85,'#a9683a','ecobe-seramid-krem','KORU',[33,34,33]],[14.1,'#b3283f','yagli-gul-suyu','GÜL',[1,4,8,12]],[19,'#26807f','ecobe-toner','SAKİN',[24,25,26]],[25.3,'#5f6636','ecobe-maske-aloe','MASKE',[24,25,31]],[27.1,'#c03e5c','yagli-gul-suyu','GÜL',[0,3,7,10,15]]];
+const A=[[-9,'Tek dokunuşla','Seç','on ürün, on dünya'],[9.35,'Yakından','İncele','içerik ve kullanım'],[13.6,'Gülden suya','İzle','damıtmanın yolunu'],[18.75,'Altı adımda','Uygula','temizlikten kreme'],[23.55,'Aradığını','Bul','kategoriye göre']],SON=30.6;
+const S=window.DSF=devicePixelRatio,ar=$('#ar'),on=$('#on');for(const c of[ar,on]){c.width=1080*S;c.height=1920*S}
+$('#iko').innerHTML=D.map(d=>`<img src="/g/u/${d[2]}.webp">`).join('');$('#yuv').innerHTML=D.map((d,i)=>`<img src="/g/u/${D[(i+1)%D.length][2]}.webp">`).join('');
+$('#kart .o').innerHTML=D.map(d=>`<i style="font-size:${d[3].length>5?49:d[3].length>4?56:d[3].length>3?60:74}px;color:${d[1]}">“${d[3]}”</i>`).join('');
+$('#bas').innerHTML=`<span class="don" id="b1"><i>Bevira’nın yeni <span style="color:var(--v)">dünyası.</span></i><i style="position:absolute;top:0;left:0">Senin dünyan <span style="color:var(--v)">hangisi?</span></i></span>`;
+$('#sol').innerHTML=A.map(a=>`<div><div class="k">${a[1]}</div><div class="b">${a[2]}</div><div class="a">${a[3]}</div></div>`).join('');$('#cub2').innerHTML='<b><i></i></b>'.repeat(5);
+const hx=h=>[1,3,5].map(i=>parseInt(h.substr(i,2),16));
+/* özyinelemeli dal: duvara düşen gölgesi büyür, uçlara doğru yumuşar */
+
+const DAL=[];function kur(u,a,l,w,d,t0,r){const b={u,a,l,w,d,t0,yap:[]};const k=DAL.push(b)-1;if(d>=3)for(let i=0;i<5;i++)b.yap.push([.15+i*.2,(i%2?1:-1)*(.6+r()*.5),34+r()*26,r()*6]);if(d<5){const n=d<2?3:2;for(let i=0;i<n;i++)kur([k,d<2?.45+i*.27:.55+i*.45],((i+d)%2?1:-1)*(.35+r()*.4),l*(.62+r()*.14),w*.62,d+1,t0+.9+i*.35,r)}}
+kur([1120,1700],-2.05,330,15,0,-3.5,rs(7));kur([-60,760],.55,240,10,1,-2.5,rs(21));kur([1130,40],2.5,260,10,1,-1,rs(5));
+const kat=[0,1,2].map(()=>{const c=document.createElement('canvas');c.width=540;c.height=960;return c}),doku=document.createElement('canvas');doku.width=doku.height=512;
+{const g=doku.getContext('2d'),m=g.createImageData(512,512),r=rs(3),N=64,v=[...Array(N*N)].map(r),n=(x,y,f)=>{x=x*f/512;y=y*f/512;const i=x|0,j=y|0,a=x-i,b=y-j,q=(i,j)=>v[(j%f)*N+(i%f)];return(q(i,j)*(1-a)+q(i+1,j)*a)*(1-b)+(q(i,j+1)*(1-a)+q(i+1,j+1)*a)*b};for(let y=0;y<512;y++)for(let x=0;x<512;x++){const e=(x,y)=>n(x&511,y&511,16)*.5+n(x&511,y&511,64)*.5;const k=128+(e(x+2,y+2)-e(x,y))*150+(r()-.5)*16,o=(y*512+x)*4;m.data[o]=m.data[o+1]=m.data[o+2]=k;m.data[o+3]=255}g.putImageData(m,0,0)}
+function arka(T,v){const g=ar.getContext('2d');g.setTransform(S,0,0,S,0,0);let z=g.createLinearGradient(0,0,900,1920);z.addColorStop(0,'#f8f4f0');z.addColorStop(.5,'#efe9e4');z.addColorStop(1,'#e3dad4');g.fillStyle=z;g.fillRect(0,0,1080,1920);
+ z=g.createRadialGradient(540,1250,80,540,1250,900);z.addColorStop(0,`rgba(${v},.13)`);z.addColorStop(1,`rgba(${v},0)`);g.fillStyle=z;g.fillRect(0,0,1080,1920);
+ g.globalCompositeOperation='soft-light';g.globalAlpha=.55;g.fillStyle=g.createPattern(doku,'repeat');g.fillRect(0,0,1080,1920);g.globalAlpha=1;
+ /* ışık huzmeleri */g.globalCompositeOperation='screen';for(let i=0;i<5;i++){const x=-260+i*330+Math.sin(T*.25+i*1.7)*36,w=70+((i*53)%90);g.save();g.translate(x,-60);g.rotate(-.42);z=g.createLinearGradient(0,0,w,0);z.addColorStop(0,'#fff0');z.addColorStop(.5,`rgba(255,244,226,${.34+.1*Math.sin(T*.6+i*2)})`);z.addColorStop(1,'#fff0');g.fillStyle=z;g.fillRect(0,0,w,2600);g.restore()}
+ g.globalCompositeOperation='multiply';
+ const kx=kat.map(c=>{const k=c.getContext('2d');k.setTransform(.5,0,0,.5,0,0);k.clearRect(0,0,1080,1920);k.strokeStyle=k.fillStyle='#4a2c33';k.lineCap='round';return k});const P=[];
+ DAL.forEach((b,i)=>{let x,y,a,g0=1;if(b.u.length===2&&i>0&&P[b.u[0]]&&b.d>0&&b.u[1]<=1.01){const p=P[b.u[0]];x=p.x+Math.cos(p.a)*p.l*b.u[1];y=p.y+Math.sin(p.a)*p.l*b.u[1];a=p.a+b.a;g0=kis((p.g-b.u[1]*.8)*6)}else{x=b.u[0];y=b.u[1];a=b.a}a+=Math.sin(T*.9+b.d*.8+i*.37)*.012*(b.d+1);const gr=cik((T-b.t0)/2.6)*g0,l=b.l*gr;P[i]={x,y,a,l,g:gr};if(l<1)return;const k=kx[b.d<2?0:b.d<4?1:2];k.lineWidth=b.w*(.4+.6*gr);k.beginPath();k.moveTo(x,y);k.lineTo(x+Math.cos(a)*l,y+Math.sin(a)*l);k.stroke();
+  for(const[u,da,L,f]of b.yap){const q=cik((gr-u*.7)*2.2)*L;if(q<1)continue;k.save();k.translate(x+Math.cos(a)*l*u,y+Math.sin(a)*l*u);k.rotate(a+da+Math.sin(T*1.3+f)*.07);k.beginPath();k.moveTo(0,0);k.quadraticCurveTo(q*.5,-q*.34,q,0);k.quadraticCurveTo(q*.5,q*.34,0,0);k.fill();k.restore()}});
+ [[.2,2.5],[.15,4.5],[.12,8]].forEach(([o,b],i)=>{g.globalAlpha=o;g.filter=`blur(${b*S}px)`;g.drawImage(kat[i],0,0,1080,1920)});g.filter='none';g.globalAlpha=1;g.globalCompositeOperation='source-over'}
+/* sitedeki yağmur pencerelerin önüne taşar */
+const atlas=new Image;atlas.src='/g/yaprak.webp';const R=rs(77),TN=[...Array(26)].map((_,i)=>[R(),R(),R(),R(),R(),R()]);
+function onyuz(T,tv,yakin){const g=tv.getContext('2d');g.setTransform(S,0,0,S,0,0);if(yakin)g.clearRect(0,0,1080,1920);
+ for(let i=0;i<TN.length;i++){if((i<4)!==!!yakin)continue;const[a,b,c,d,e,f]=TN[i],z=i<4?2.1+a*.7:.35+a*.55,hiz=(i<4?150:62)*(.7+b*.6),H=2200,yy=c*H+(T+20)*hiz,tur=Math.floor(yy/H),y=yy%H-140,dog=(T+20)-(y+140)/hiz-20;let w=0;D.forEach((q,k)=>{if(dog>=q[0]-.2)w=k});const k=D[w][4],ku=k[(i+tur)%k.length];
+  let x=(d*1.1-.05+((tur*.37)%1))%1;x=i<4?(x<.5?x*.22-.02:.84+x*.16):x;x=x*1080+Math.sin(T*(.5+e*.6)+f*6)*(22+20*z);/* küçükler pencerelerin arkasından, bulanık iriler önünden geçer */
+  const s=54*z*(ku===33||ku===34?.55:ku===29?.5:1),don=T*(b-.5)*1.5+f*6,al=i<4?.5:.9;
+  const kx=(ku%5)*360,ky=(ku/5|0)*360;const ciz=(dx,dy,o,bl,gol)=>{g.save();g.globalAlpha=o;g.filter=(bl?`blur(${bl*S}px) `:'')+(gol?'brightness(0)':'');if(!bl&&!gol)g.filter='none';g.translate(x+dx,y+dy);g.rotate(don);g.scale(1,.55+.45*Math.cos(T*(.8+e)+f*5)**2);g.drawImage(atlas,kx,ky,360,360,-s/2,-s/2,s,s);g.restore()};
+  if(i>=4&&ku<33)ciz(16,26,.13,6,1);ciz(0,0,al,i<4?6:0,0)}g.filter='none'}
+window.kur=async()=>{await Promise.all([document.fonts.load('600 80px Jost','ğışA'),document.fonts.load('500 20px Jost','ğışA'),atlas.decode(),...[...document.images].filter(i=>i.src).map(i=>i.decode().catch(()=>{}))])};
+const gec=(el,i,T,L,dy,sonra)=>{const b=L[i][0],n=L[i+1]?L[i+1][0]:1e9,g=cik((T-b-(i?.16:0))/.5),c=yum((T-n)/.22);el.style.opacity=Math.min(g,1-c)+'';el.style.transform=`translateY(${(1-g)*dy-c*dy}px) scale(${1-.12*(1-g)})`};
+window.ciz=async(T,d,m,ds,ms)=>{const pi=$('#pc img'),ti=$('#ek img');pi.src=d;ti.src=m;await Promise.all([pi.decode(),ti.decode()]);
+ let w=0;D.forEach((q,k)=>{if(T>=q[0])w=k});const a=hx(D[Math.max(0,w-1)][1]),b=hx(D[w][1]),u=w?yum((T-D[w][0])/.5):1,v=a.map((x,i)=>Math.round(x+(b[i]-x)*u)).join();document.body.style.setProperty('--v',`rgb(${v})`);
+ arka(T,v);onyuz(T,ar,0);onyuz(T,on,1);
+ [...$('#iko').children].forEach((e,i)=>gec(e,i,T,D,70));[...$('#yuv').children].forEach((e,i)=>gec(e,i,T,D,60));[...$('#kart .o').children].forEach((e,i)=>{gec(e,i,T,D,30)});
+ [...$('#sol').children].forEach((e,i)=>gec(e,i,T,A,90));[...$('#cub2').children].forEach((e,i)=>{const p=Math.max(0,A[i][0]),q=A[i+1]?A[i+1][0]:SON-1.3;e.firstChild.style.width=100*kis((T-p)/(q-p))+'%'});
+ const h=$('#b1').children,z=27.7,g=cik((T-z)/.6),c=yum((T-z+.3)/.4);h[0].style.opacity=1-c;h[0].style.transform=`translateY(${-c*70}px)`;h[1].style.opacity=g;h[1].style.transform=`translateY(${(1-g)*70}px)`;
+ /* kapanışta kart renge döner */const k=$('#kart'),kg=yum((T-28)/.5);k.style.background=kg>0?`rgb(${v.split(',').map(x=>Math.round(255+(x-255)*kg))})`:'#fff';k.style.color=kg>.5?'#fff':'';[...$('#kart .o').children].forEach((e,i)=>e.style.color=kg>.5?'#fff':D[i][1]);k.style.transform=`scale(${1+.05*Math.sin(kis((T-28)/.7)*Math.PI)}) translateY(${Math.sin(T*1.1)*3}px)`;
+ $('#tel').style.transform=`translateY(${Math.sin(T*.8)*3}px)`;
+ for(const[kk,s,W,H]of[['#pc',ds,1032,668],['#ek',ms,410,810]]){const im=$(kk+' .im'),hl=$(kk+' .hl'),x=s.x*W,y=s.y*H,bas=s.tik<0?1+s.tik*1.6:1-.2*(1-cik(s.tik/.35));const bo=kk==='#pc'?.8:1;im.style.cssText=`left:${x}px;top:${y}px;transform:scale(${bas*bo})`;const q=kis(s.tik/.6);hl.style.cssText=`left:${x}px;top:${y}px;opacity:${s.tik>=0&&q<1?(1-q)*.95:0};transform:scale(${bo*(.3+1.1*cik(q))})`;
+  const p=-60+((T*17+20)%260);$(kk+' .parla').style.background=`linear-gradient(112deg,#fff0 ${p-22}%,#ffffff1c ${p}%,#fff0 ${p+9}%)`}
+ $('#cub').style.setProperty('--cub',ms.koyu?'#fff':'#2b1016');$('#alt').style.setProperty('--altr',ms.altkoyu?'#fffc':'#2b1016aa');return 1};
+</script></body></html>
