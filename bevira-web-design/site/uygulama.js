@@ -1,0 +1,60 @@
+(async function(){
+'use strict';
+const $=(s,k=document)=>k.querySelector(s),$$=(s,k=document)=>[...k.querySelectorAll(s)],kok=document.documentElement,{kis,yum,CARP}=Bevira;
+const ara=new URLSearchParams(location.search),film=ara.has('film'),az=matchMedia('(prefers-reduced-motion: reduce)').matches&&!film;if(film)kok.classList.add('film');
+const D=window.SAHNE.map(d=>({...d,r:d.r.map(Bevira.renk)})),N=D.length;
+const dil=()=>kok.dataset.dil==='en'?1:0;
+/* ---- dil, menü, çerez ---- */
+$('#dil').onclick=()=>{const y=dil()?'tr':'en';kok.dataset.dil=y;kok.lang=y;try{localStorage.setItem('dil',y)}catch(e){}cizIste()};
+const ust=$('#ust'),ac=$('#ac');ac.onclick=()=>ac.setAttribute('aria-expanded',ust.classList.toggle('acik'));$('#menu').onclick=()=>{ust.classList.remove('acik');ac.setAttribute('aria-expanded',false)};
+addEventListener('keydown',e=>{if(e.key==='Escape'&&ust.classList.contains('acik')){ac.click();ac.focus()}});
+const cz=$('#cerez');let gordu=1;try{gordu=localStorage.getItem('cerez')}catch(e){}if(!gordu&&!film)setTimeout(()=>cz.hidden=false,9000);$('#tamam').onclick=()=>{cz.hidden=true;try{localStorage.setItem('cerez',1)}catch(e){}};
+/* ---- kategoriler ---- */
+const sec=k=>{let n=0;$$('.katlar button').forEach(b=>b.setAttribute('aria-pressed',b.dataset.kat===k));$$('.izgara li').forEach(l=>{l.hidden=!!k&&l.dataset.kat!==k;n+=!l.hidden});$('.bos').hidden=n>0};
+$$('.katlar button').forEach(b=>b.onclick=()=>sec(b.dataset.kat));$$('footer [data-kat]').forEach(b=>b.addEventListener('click',()=>sec(b.dataset.kat)));
+/* ---- pencere ---- */
+const pen=$('#pencere'),icp=$('.icerik',pen);let donus=null;const E=s=>{const d=document.createElement('i');d.textContent=s;return d.innerHTML},iki=t=>t[0]===t[1]?E(t[0]):`<span lang="tr">${E(t[0])}</span><span lang="en">${E(t[1])}</span>`;
+function goster(h,o){donus=o;icp.innerHTML=h;pen.showModal();pen.scrollTop=0}
+function urun(s,o){const u=VERI[s],f=['g/u/'+u.img+'.webp',...u.foto.map(x=>'g/f/'+x)];
+ goster(`<div class="urunp"><div class="gor r-${s}"><img class="ana" src="${f[0]}" alt="${E(u.ad[dil()])}">${f.length>1?`<div class="kck">${f.map((x,i)=>`<button aria-pressed="${i===0}" aria-label="${i+1}"><img src="${x}" alt=""></button>`).join('')}</div>`:''}</div><div class="bil"><h2>${iki(u.ad)}</h2><p>${iki(u.m)}</p><p class="fiyat"><b>${u.fiyat} TL</b>${u.liste?`<del>${u.liste} TL</del>`:''}</p><div class="is">${u.yok?`<span class="tukendi">${iki(['Tükendi','Sold out'])}</span>`:`<a class="dugme" href="https://bevirabeauty.com/${s}">${iki(['Satın al','Buy'])}</a>`}</div>${u.k?`<div><h3>${iki(['Kullanımı','How to use'])}</h3><p class="kul">${iki(u.k)}</p></div>`:''}${u.h?`<div><h3>${iki(['Hacim','Volume'])}</h3><p>${iki(u.h)}</p></div>`:''}${u.ic?`<details><summary>${iki(['İçindekiler','Ingredients'])}</summary><p>${E(u.ic)}</p></details>`:''}<p class="kunye">${E(u.marka)}, ${E(u.kat)}<br>${iki(['Ürün kodu','Product code'])} ${E(u.kod)}${u.barkod?`<br>${iki(['Barkod','Barcode'])} ${E(u.barkod)}`:''}</p></div></div>`,o);
+ $$('.kck button',icp).forEach((b,i)=>b.onclick=()=>{$('.ana',icp).src=f[i];$$('.kck button',icp).forEach(x=>x.setAttribute('aria-pressed',x===b))})}
+document.addEventListener('click',e=>{const b=e.target.closest('[data-urun],[data-yasal]');if(!b)return;if(b.dataset.urun)urun(b.dataset.urun,b);else goster('<div class="yazi" lang="tr" style="display:grid">'+$('#y-'+b.dataset.yasal).innerHTML+'</div>',b)});
+$('.kapat').onclick=()=>pen.close();pen.addEventListener('click',e=>{if(e.target===pen)pen.close()});pen.addEventListener('close',()=>donus&&donus.focus({preventScroll:true}));
+/* ---- formlar: taslakta e-posta programını açar ---- */
+const posta=(k,m)=>location.href='mailto:commercial@bevirabeauty.com?subject='+encodeURIComponent(k)+'&body='+encodeURIComponent(m);
+$('#mesaj').onsubmit=e=>{e.preventDefault();const f=new FormData(e.target);posta('Web sitesinden mesaj: '+f.get('ad')+' '+f.get('soyad'),f.get('mesaj')+'\n\n'+f.get('ad')+' '+f.get('soyad')+'\n'+f.get('eposta')+'\n'+(f.get('tel')||''));$('.not',e.target).innerHTML=iki(['E-posta programınız açılacak; mesaj oradan gönderilir. Açılmazsa commercial@bevirabeauty.com adresine yazın.','Your email app will open; send the message from there. If it does not, write to commercial@bevirabeauty.com.'])};
+$('#bulten').onsubmit=e=>{e.preventDefault();posta('E-bülten aboneliği',new FormData(e.target).get('eposta')+' adresini e-bültene ekleyin. KVKK metnini okudum, kabul ediyorum.');$('.not',e.target).innerHTML=iki(['E-posta programınız açılacak; kayıt oradan gönderdiğinizde tamamlanır. Açılmazsa commercial@bevirabeauty.com adresine yazın.','Your email app will open; send the message there to complete the sign-up. If it does not, write to commercial@bevirabeauty.com.'])};
+/* ---- imbik çizimi (Hairline) ---- */
+if(window.IMBIK){const k=$('#cizim'),sv=HL.mk('svg',{viewBox:'0 0 400 320','aria-hidden':'true'},k),li=$$('.imb li'),ok={set textContent(v){const i=Math.max(0,['pot','vat','flask'].indexOf(v));li.forEach((l,j)=>l.classList.toggle('sec',i===j))}};IMBIK.mount({stage:k,svg:sv,read:ok},1)}
+/* ---- sahne ---- */
+const bas=$('#bas'),dun=$$('.dunya'),ind=$$('.indeks button'),tel=Math.min(innerWidth,innerHeight)<700;
+const adim=()=>innerHeight*.95;const konum=y=>{const q=kis(y/adim(),0,N-1),i=Math.floor(q);return i+yum((q-i-.30)/.66)};
+let S0=null,Y2=null,g2=null;const tv=$('#sahne'),yt=$('#yaprak');let duz=false;
+try{S0=new Bevira.Sahne(tv,D,{film,telefon:tel,sicrama:film?'g/su4k/s':'g/su/s'})}catch(e){duz=true;console.warn(e);kok.classList.add('duz')}
+let W=0,H=0,o=1;const olc=()=>{W=innerWidth;H=document.documentElement.classList.contains('film')?innerHeight:Math.max(innerHeight,tv.clientHeight||0);o=film?devicePixelRatio:Math.min(devicePixelRatio,tel?1.6:Math.min(1.5,2400/W));o*=kal;if(S0){S0.o=o;S0.boyut(W,H,o)}if(g2){const p=film?devicePixelRatio:Math.min(o,1.35);yt.width=Math.round(W*p);yt.height=Math.round(H*p)}};
+let kal=1,bekle=true;const cizIste=()=>{bekle=true};
+const SICRA=[];
+if(S0){const atlas=await Bevira.resim('g/yaprak.webp');S0.yap=new Bevira.Yaprak(S0.g,atlas,11);g2=yt.getContext('webgl2',{antialias:false,alpha:true,premultipliedAlpha:true,preserveDrawingBuffer:film});Y2=g2?new Bevira.Yaprak(g2,atlas,29):null;
+ await Promise.all([document.fonts.load('800 100px Cinzel','GÜLŞĞİ'),document.fonts.load('400 20px Jost','ğşı')]);
+ const ic=i=>Promise.all([...D[i].img.map(m=>S0.yukle('u/'+m)),...D[i].u.map(u=>S0.yukle('m/'+u[0]))]);await ic(0);
+ if(film||az){await Promise.all(D.map((_,i)=>ic(i)))}else{(async()=>{for(let i=1;i<N;i++){await ic(i);cizIste()}})();for(let f=8;f<38;f+=2)S0.sicHazir(f).catch(()=>{})}}
+const fare=[0,0],fh=[0,0];if(!tel)addEventListener('pointermove',e=>{fh[0]=e.clientX/innerWidth*2-1;fh[1]=e.clientY/innerHeight*2-1},{passive:true});
+let eskiI=-1;
+function arayuz(t,s,y){const gi=az?1:yum((t-CARP-.75)/.8);dun.forEach((el,i)=>{const d=i-s,a=kis(1-(Math.abs(d)-.05)*3.4)*(i===0?gi:1);el.style.visibility=a>.01?'visible':'hidden';el.style.opacity=a;el.style.transform=`translate3d(0,${(d*90+(i===0?(1-gi)*26:0)).toFixed(2)}px,0)`});
+ const ix=Math.round(s);$('.indeks').style.opacity=gi;ust.style.opacity=az?1:yum((t-CARP-.55)/.7);if(ix!==eskiI){ind.forEach((b,i)=>i===ix?b.setAttribute('aria-current','true'):b.removeAttribute('aria-current'));if(eskiI>=0&&tel){const k=$('.indeks');k.scrollLeft=ind[ix].offsetLeft-k.clientWidth/2+30}eskiI=ix}
+ ust.classList.toggle('kagit',y>bas.offsetHeight-90);yt.style.zIndex=y>bas.offsetHeight-innerHeight?6:1;if(S0&&S0.renk)ust.style.setProperty('--ren','rgb('+S0.renk.su.map(v=>Math.round(v*215)).join()+')')}
+function kare(t,y,sh){const s=sh??konum(y),son=bas.offsetHeight;arayuz(t,s,y);if(!S0)return;if(y<son)S0.ciz(t,s,y,dil(),fare);tv.style.visibility=y<son?'visible':'hidden';
+ if(Y2){const w=yt.width,h=yt.height,e=t-CARP;g2.viewport(0,0,w,h);g2.clearColor(0,0,0,0);g2.clear(g2.COLOR_BUFFER_BIT);Y2.bas();const icte=kis((son-y)/H),yog=e<.8&&y<5?0:S0.yog(s,y)*(icte>0?1:.0)*.62+(1-icte)*.5;const kn=y>son-H*.55;Y2.yagmur(w,h,t,y*w/W,yog*yum((e-.8)/2+(y>5?1:0)),1,tel?(kn?10:30):(kn?40:86),kn);Y2.ciz(w,h,S0.renk?S0.renk.par:[1,1,1])}}
+olc();addEventListener('resize',()=>{olc();cizIste()});
+const git=i=>scrollTo({top:i*adim()+1,behavior:az||Math.abs(i-konum(scrollY))>2.5?'auto':'smooth'});ind.forEach((b,i)=>b.onclick=()=>git(i));
+addEventListener('keydown',e=>{if(pen.open||scrollY>bas.offsetHeight-innerHeight||/INPUT|TEXTAREA/.test(e.target.tagName))return;const i=Math.round(konum(scrollY));if(e.key==='ArrowRight')git(Math.min(N-1,i+1));if(e.key==='ArrowLeft')git(Math.max(0,i-1))});
+let sx=null;$('.yapis').addEventListener('pointerdown',e=>{sx=e.target.closest('button,a')?null:[e.clientX,e.clientY]});addEventListener('pointerup',e=>{if(!sx)return;const dx=e.clientX-sx[0],dy=e.clientY-sx[1];sx=null;if(Math.abs(dx)>60&&Math.abs(dx)>Math.abs(dy)*1.4){const i=Math.round(konum(scrollY));git(kis(i+(dx<0?1:-1),0,N-1))}});
+if(film){window.__kare=async(t,y)=>{scrollTo(0,y);const f=S0.sicrama(t);if(f&&y<innerHeight)await S0.sicHazir(f);kare(t,y);S0.g.finish();g2&&g2.finish()};window.__hazir={N,adim:adim(),son:bas.offsetHeight};return}
+if(az){const c=()=>{kare(60,scrollY,Math.round(konum(scrollY)))};addEventListener('scroll',()=>requestAnimationFrame(c),{passive:true});setTimeout(c,50);$('#dil').addEventListener('click',()=>setTimeout(c,0));addEventListener('resize',c);c();kok.classList.add('hazir');return}
+/* canlı döngü: kaydırma yumuşatılır ama ele geçirilmez; yavaş makinede çözünürlük kendisi düşer */
+let t=scrollY>40?CARP+6:0,once=0,ys=scrollY,yavas=0,say=0;
+function dongu(z){requestAnimationFrame(dongu);const dt=once?Math.min(.05,(z-once)/1000):.016;const ham=once?z-once:16;once=z;t+=dt;ys+=(scrollY-ys)*(1-Math.exp(-dt*11));if(Math.abs(scrollY-ys)<.3)ys=scrollY;fare[0]+=(fh[0]-fare[0])*(1-Math.exp(-dt*4));fare[1]+=(fh[1]-fare[1])*(1-Math.exp(-dt*4));
+ if(t>3.5){say++;if(ham>30)yavas++;if(say>50){if(yavas>28&&kal>.45){kal*=.75;olc()}say=yavas=0}}
+ if(pen.open&&!bekle)return;bekle=false;kare(t,ys)}
+requestAnimationFrame(dongu);kok.classList.add('hazir');
+})();

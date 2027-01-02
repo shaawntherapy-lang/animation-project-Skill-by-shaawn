@@ -43,3 +43,11 @@ Araç ve sınır listesi: `IMKANLAR.md`.
 - `marketing-skills` (coreyhaines31/marketingskills, MIT, `47035bb`): 53 pazarlama kılavuzu tek skill içinde.
 - Playwright MCP (microsoft/playwright-mcp, Apache-2.0, 0.0.88) ve Headroom MCP (headroomlabs-ai/headroom, Apache-2.0, 0.47.0): `.mcp.json` içinde. Headroom yalnız çağrılınca metni kısaltır, model trafiğinin arasına girmez.
 - OmniRoute (cheaper-inference/OmniRoute, MIT, 3.8.56): `scripts/setup-omniroute.sh`. Kendiliğinden çalışmaz; abonelik hesabı bağlanmaz (nedeni betikte).
+
+2 Ocak 2027, https://www.instagram.com/reel/Dg7xzIANOxJ/ videosundan (web sitesi tasarımı):
+
+- `hallmark` (Nutlope/hallmark, MIT, `04977e1`): yapay görünmeyen sayfa kuralları ve `sloplint.mjs` denetimi. Ücretli görsel betiği (`imagegen.mjs`) kullanılmaz.
+- `unslop` (heydamir/unslop, CC BY 4.0, Damir Sokolovsky, `86c7e48`): arayüzü sadeleştirme listesi.
+- `hairline-create`, `hairline-adopt` (lucasmarkes/hairline, MIT, `034f4bf`): imlece tepki veren ince çizgi figür.
+- `astryx` (meta/astryx, MIT, `5a6123c`): React bileşen kitaplığı kılavuzu; yalnız yazısı eklendi.
+- 21st.dev (`@21st-dev/cli`, MIT): kullanıcının kendi hesabıyla giriş ister, kurulmadı.

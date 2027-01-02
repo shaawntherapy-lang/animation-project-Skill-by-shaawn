@@ -54,3 +54,13 @@ Yeni oturumda ilk iş bunları kısa bir soruyla netleştir:
 1. Bütün site mi yenilenecek, yalnız ana sayfa mı, yoksa tek ürün için bir tanıtım sayfası mı?
 2. T-Soft'ta mı kalınacak?
 3. Hangi logo?
+
+## Yeni site taslağı (2 Ocak 2027)
+
+- Açmak için: `site/` klasöründe `python3 -m http.server`, sonra `http://localhost:8000`. Dosyaya çift tıklayınca çalışmaz.
+- İçerik `kaynak/icerik.py`, `kaynak/urunler.json` (fiyat, kod, stok; 1 Ocak 2027'de canlı siteden), `kaynak/yasal.json`. Değiştirince `python3 kaynak/yap.py`.
+- `site/sahne.js`: WebGL2 sahnesi. `site/uygulama.js`: kaydırma, dil, pencere, formlar. `site/imbik.js`: Hairline figürü.
+- Açılış: şişe 1,38. saniyede suya çarpar, su kareleri `site/g/su/` (Blender Mantaflow). Kaydırdıkça on dünya açılır, yapraklar yağar.
+- "Satın al", üyelik ve sepet canlı sitedeki sayfalara gider. Formlar taslakta e-posta programını açar.
+- Yayına alma yolu hâlâ belli değil: T-Soft içine mi, ayrı adrese mi. Canlıya almadan kullanıcıdan onay alınır.
+- Canlı siteden farklar: Instagram adresi bevira_organics; ppm miktarları yazılmadı; gül suyunun "Cilt" yazan fotoğrafı konmadı.

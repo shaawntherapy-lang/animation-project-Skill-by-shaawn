@@ -21,6 +21,9 @@ Her işten önce okunur, her işten sonra güncellenir. Yalnız denenmiş veya k
 | Reel'e uygun hazır tarzlar: `minecraft`, `low-poly`, `ps2`, `sims`, `roblox`, `vox`, `anthropic`, `kurzgesagt`, `stick-figure`, `map-route`, `breakdown`, `graph`, `dan-koe`, `minimalistic-graphics`, `zach-3d-films` | aynı adlı skill (ortak motor `.claude/kit/`) |
 | Blender'da farklı görünüş (kil, anime, elle boyanmış, isometrik, 95 kılavuz) | `blender-stiller` |
 | Web sitesi, ürün sayfası, landing page tasarımı | `taste-skill`; görsel dil için `awesome-design`; hesaptaki `impeccable` |
+| Yeni web sayfası yapılırken ve bitince | `hallmark` (denetim: `node .claude/skills/hallmark/scripts/sloplint.mjs <klasör>`), `unslop` |
+| Sayfaya imlece tepki veren çizgi figür | `hairline-create` (denendi: `bevira-web-design/kaynak/imbik.js`) |
+| React ile panel veya uygulama | `astryx` (denenmedi; düz HTML sitede işe yaramaz) |
 | Yapılmış sayfayı kurallara göre denetleme | `web-design-guidelines` |
 | Beğenilen ekran görüntüsünden benzerini yapma | `gorselden-koda` |
 | Siteyi tarayıcıda açma, deneme, ekran görüntüsü | `playwright-cli` |
@@ -65,3 +68,7 @@ Her işten önce okunur, her işten sonra güncellenir. Yalnız denenmiş veya k
 - **Küçük etiket yazısı:** render büyütülünce bozulur. Yalnız ürün bölgesini tam çözünürlükte render edip oturt (`films/marka-blender/urunr.py`).
 - **Fotoğrafa dağ ekleme:** gerçek yükseklik verisinden kesilmiş Erciyes, sahnenin kendi pusuyla karıştırılır; hareketli gök maskesi dağdan uzak tutulur (`films/doga-senfonisi/dag.py`).
 - **Kesintisiz klik sesi:** gerçek fare kayıtlarından iki katman; ekrandaki halkalarla aynı kare listesi (`films/marka-blender/sesyap.py`).
+- Web sitesini film gibi çekme (`bevira-web-design/kaynak/cek.js`): sayfaya sanal saat koy (`?film`), her kareyi tarayıcıda çiz. `Page.captureScreenshot` kendi başına CSS boyutunda verir; 4K için `clip.scale` gerekir, çıkan karenin boyutunu ölç.
+- Blender sıvı benzetimi: şişe çevresinde dışa ve yukarı hız veren girişler sıçrama yapar; yalnız düşen cisim halka yapar. Ağ dosyaları elle içe alınır (`kaynak/su-ciz.py`).
+- Ekran kartı olmadan iki ağır çizimi aynı anda çalıştırma: ikisi de üç kat yavaşlar.
+- Freesound aramasında "license:Creative Commons 0" süzgeci kayıtsız çalışır; art arda 6-7 aramadan sonra 403 verir.
