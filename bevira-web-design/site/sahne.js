@@ -110,6 +110,11 @@ class Sahne{
    for(const l of harfler){if(l.p<=0)continue;const h=l.h.h*l.fs,yc=l.y+.012*H-l.fs*1.08+h/2;this.q(l.x,ry(yc,hy),l.h.w*l.fs,h,{d:l.h.t,tek:1,ters:yan,ren:[...par,1],al:yan?.85:1,kes:yan?[hy,1e5]:[-1e5,hy+.006*H]})}
    if(!yan)this.ucan(-1,s,t,cx,fx,fy);
    if(!yan&&this.yap){this.yap.bas();this.yap.yagmur(W,H,t,S*this.o,this.yog(s,S),0,dik?90:180,0,this.kar_(s),dik?0:s);this.yap.patlama(cx,by-.03*H,H,e,W,false,1-kis(s*1.6));this.yap.ciz(W,H,par);this.hazir()}
+   /* suda yüzen kaplar: [görsel, bilgisayar x, su çizgisi, genişlik (boya göre), telefon x, su çizgisi, genişlik (ene göre)] */
+   for(let i=0;i<N;i++){const d=i-s;if(!D[i].yz||Math.abs(d)>1)continue;D[i].yz.forEach((v,j)=>{const a='m/'+v[0];if(!this.T[a])return;const w=dik?v[6]*W:v[3]*H,h=w/this.oran[a],su_=v[dik?5:2]*H,al=dik?1:1-yum((Math.abs(d)-.75)/.25);
+     const dal=Math.sin(t*.9+j*2.4)*.018*h,dy=dal+h*.05+(!dik?0:d>0?-Math.pow(d,1.25)*(su_+.05*H):Math.pow(-d,1.15)*h*1.2),x=v[dik?4:1]*W+(dik?0:d*W*.5)+fx*.5,y=su_+dy,don=Math.sin(t*.7+j*2)*.012;
+     if(!yan)this.q(x,su_,w*1.15,w*.17,{golge:1,ren:[...su.map(c=>c*.3),.7*al*kis(1-Math.abs(dy)/h)]});
+     this.q(x,ry(y-h/2,su_),w,h,{d:this.T[a],ters:yan,al:al*(yan?.8:1),don:yan?-don:don,kes:yan?[su_,1e5]:[-1e5,su_]})})}
    for(const u of U){let dy=0,bl=0,don=0;if(u.bir){dy=gi.y*u.ol;bl=gi.v/120*1.1/u.h;don=gi.don||0;if(!gi.var)continue}dy+=u.inis;const gom=u.inis>0;const y=u.y+dy;const yc=y-u.h/2+u.h*.006;
      if(!yan){const g2=kis(1+dy/(H*.9))*u.al*(gom?kis(1-dy/u.h*1.4):1);this.q(u.x,u.y,u.w*1.55,u.w*.30,{golge:1,ren:[...su.map(v=>v*.35),.62*g2]})}
      this.q(u.x,ry(yc,u.y),u.w,u.h,{d:this.T['u/'+u.m],ters:yan,kes:gom?(yan?[u.y,1e5]:[-1e5,u.y+u.h*.006]):null,al:u.al*(yan?.80:1),don:yan?-don:don,bul:bl,cam:u.m==='yagli-gul-suyu'?.62:0,ren:[...alt.map((v,i)=>kar(v,ust[i],.4)),u.sis*.42],lod:yan?1:u.sis*1.6})}

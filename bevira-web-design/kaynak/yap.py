@@ -55,7 +55,7 @@ def icindekiler(u):
 V={}
 for s in SRA:
     u=P[s]; x=U[s]; f=[g for g in u['foto']] ; V[s]=dict(ad=x['ad'],m=x['m'],k=x.get('k'),h=x.get('h'),img=x['img'],foto=f,ic=icindekiler(u),kod=u['kod'],barkod=u.get('barkod') or '',marka=u['marka'],kat=u['kat'],fiyat=tl(u['fiyat']),liste=tl(u['liste']) if float(u['liste'])>float(u['fiyat']) else '',yok=yok(s),r=RENK[s][:2])
-SAHNE=[dict(k=d['k'],r=d['r'],img=[U[s]['img'] for s in ([d['s']] if d['s'] else MASKELER)],u=d['u']) for d in D]
+SAHNE=[dict(k=d['k'],r=d['r'],img=[U[s]['img'] for s in ([d['s']] if d['s'] else MASKELER)],u=d['u'],**({'yz':d['yz']} if 'yz' in d else {})) for d in D]
 ld=dict([('@context','https://schema.org'),('@type','Organization'),('name','Bevira Beauty'),('legalName','BEVİRA BEAUTY İÇ VE DIŞ TİCARET LİMİTED ŞİRKETİ'),('url',CANLI),('email','commercial@bevirabeauty.com'),('telephone','+90 545 965 4026')])
 KY=RENK|{MASKELER[0]:D[9]['r']}; open(C+'/renk.css','w').write('/* yap.py üretir: her ürünün sahne renkleri */\n'+':root{'+''.join('--%s-%s:%s;'%(s,k,v) for s,r in KY.items() for k,v in zip('uas',r))+'}\n'+''.join('.r-%s{'%s+''.join('--%s:var(--%s-%s);'%(k,s,k) for k,_ in zip('uas',r))+'}\n' for s,r in KY.items()))
 t=open(K+'/sablon.html').read()

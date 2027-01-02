@@ -36,7 +36,7 @@ let kal=1,bekle=true;const cizIste=()=>{bekle=true};
 const SICRA=[];
 if(S0){const atlas=await Bevira.resim('g/yaprak.webp');S0.yap=new Bevira.Yaprak(S0.g,atlas,11);g2=yt.getContext('webgl2',{antialias:false,alpha:true,premultipliedAlpha:true,preserveDrawingBuffer:film});Y2=g2?new Bevira.Yaprak(g2,atlas,29):null;
  await Promise.all([document.fonts.load('800 100px Cinzel','GÜLŞĞİ'),document.fonts.load('400 20px Jost','ğşı')]);
- const ic=i=>Promise.all([...D[i].img.map(m=>S0.yukle('u/'+m)),...D[i].u.map(u=>S0.yukle('m/'+u[0]))]);await ic(0);
+ const ic=i=>Promise.all([...D[i].img.map(m=>S0.yukle('u/'+m)),...[...D[i].u,...(D[i].yz||[])].map(u=>S0.yukle('m/'+u[0]))]);await ic(0);
  if(film||az){await Promise.all(D.map((_,i)=>ic(i)))}else{(async()=>{for(let i=1;i<N;i++){await ic(i);cizIste()}})();for(let f=8;f<38;f+=2)S0.sicHazir(f).catch(()=>{})}}
 const fare=[0,0],fh=[0,0];if(!tel)addEventListener('pointermove',e=>{fh[0]=e.clientX/innerWidth*2-1;fh[1]=e.clientY/innerHeight*2-1},{passive:true});
 let eskiI=-1;const ser=$('.indeks');
