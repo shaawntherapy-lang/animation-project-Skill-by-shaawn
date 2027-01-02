@@ -9,6 +9,7 @@ Shaawn'ın animasyon projesi. Animasyon işleri burada yapılır. Yanıtlar Tür
 - Bundan sonra **her video 4K dikey (2160x3840) ve 120 kare/sn** teslim edilir. Büyütme değil, baştan 4K çizilir. HEVC (`hvc1`).
 - Yanında 4K'dan küçültülmüş **1080x1920, 60 kare Instagram kopyası** verilir; Instagram 4K ve 120 kareyi korumaz.
 - Kaynak 4K değilse (fotoğraf, Google Flow videosu) gerçek çözünürlüğünü söyle.
+- **Önizleme onayı olmadan 4K 120 kareye geçme (kullanıcı kuralı, 2 Ocak 2027):** önce sesli, bütün filmi gösteren 1080p önizleme gönder ve dur; 4K çekimi ancak kullanıcı onaylayınca başlar. Örnek: `films/sihirli-maske/onizle.sh`.
 - Denemeler 1080p ile yapılır, 4K yalnız son işlemde. Örnek: `films/grafik-vitrin/cek4k.js`, `film4k.sh`, `son4k.sh`.
 - Yönlendiren hareketler (parmak, ok) ürünlerin değişim hızıyla aynı ritimde olur. Çok ürünlü videoda bütün geçişler tek aralık, tek süre ve tek eğriyle yapılır (0,8 sn iyi), her ürün en az iki kez gösterilir.
 
