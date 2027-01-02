@@ -64,3 +64,5 @@ Yeni oturumda ilk iş bunları kısa bir soruyla netleştir:
 - "Satın al", üyelik ve sepet canlı sitedeki sayfalara gider. Formlar taslakta e-posta programını açar.
 - Yayına alma yolu hâlâ belli değil: T-Soft içine mi, ayrı adrese mi. Canlıya almadan kullanıcıdan onay alınır.
 - Canlı siteden farklar: Instagram adresi bevira_organics; ppm miktarları yazılmadı; gül suyunun "Cilt" yazan fotoğrafı konmadı.
+- **Ürünler arası hareket (kullanıcı isteği):** bilgisayarda ürünler, harfler ve malzemeler yan yana kayar; telefonda yeni ürün gökten iner, eskisi suya gömülür. Altta ürün fotoğrafları (`site/g/k/`) durur, basınca o ürüne gider.
+- **Yağmur ürüne göre değişir** (`sahne.js` içinde `YAG`): gül suyu ve gül yağı gül yaprağı, un buğday tanesi, yeşil çay çay yaprağı, toner centella ve papatya, hiyalüronik su damlası, C vitamini altın ışık ve limon, seramid kar, peptit yaprak ve ışık, maske aloe ve centella. Görselleri `kaynak/yagmur-atlas.py` üretir.

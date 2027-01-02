@@ -22,7 +22,7 @@ for i,d in enumerate(D):
     if s: sag=f'{fiyat(s)}<div class="is">{al(s)}{ic(s)}</div>'
     else: sag='<div class="dortlu">'+''.join(f'<button data-urun="{m}">{iki(a)}</button>' for m,a in zip(MASKELER,(('Aloe','Aloe'),('Cica','Cica'),('Kolajen','Collagen'),('Hiyalüronik asit','Hyaluronic acid'))))+f'</div>{fiyat(MASKELER[0])}'
     W+=f'<article class="dunya" data-i="{i}"><div class="sol"><{h}>{iki(ad)}</{h}><p>{iki(d["t"])}</p></div><ul class="icinde">'+''.join(f'<li>{iki(z)}</li>' for z in zip(*d['z']))+f'</ul><div class="sag">{sag}</div></article>'
-    ix+=f'<button data-git="{i}">{iki((d["k"][0][0]+d["k"][0][1:].replace("İ","i").replace("I","ı").lower(),d["k"][1].capitalize()))}</button>'
+    kf=U[s or MASKELER[0]]['img']; ix+=f'<button data-git="{i}"><img src="g/k/{kf}.webp" alt="" width="64" height="64"><span>{iki((d["k"][0][0]+d["k"][0][1:].replace("İ","i").replace("I","ı").lower(),d["k"][1].capitalize()))}</span></button>'
 # --- bakım sırası
 SR=''.join(f'<li class="r-{s}"><button data-urun="{s}">{res(s)}<span class="ad"><b>{iki(a)}</b><small>{iki((U[s].get("kisa") or U[s]["ad"]))}</small></span><span class="nasil">{iki(tuple(x.split(chr(10))[0].replace("1. ","") for x in U[s]["k"]))}</span></button></li>' for s,a,r in SIRA)
 # --- ürün ızgarası
