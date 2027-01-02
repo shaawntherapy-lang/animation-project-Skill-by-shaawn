@@ -72,3 +72,6 @@ Her işten önce okunur, her işten sonra güncellenir. Yalnız denenmiş veya k
 - Blender sıvı benzetimi: şişe çevresinde dışa ve yukarı hız veren girişler sıçrama yapar; yalnız düşen cisim halka yapar. Ağ dosyaları elle içe alınır (`kaynak/su-ciz.py`).
 - Ekran kartı olmadan iki ağır çizimi aynı anda çalıştırma: ikisi de üç kat yavaşlar.
 - Freesound aramasında "license:Creative Commons 0" süzgeci kayıtsız çalışır; art arda 6-7 aramadan sonra 403 verir.
+- **Fotoğraftan canlı yüz (`films/sihirli-maske/film.cpp`):** aynı karenin "açık göz" ve "kapalı göz" hâlini ChatGPT ile yaptır, ECC ile hizala. Kapağı düz silme ile değil, kapalı gözün kirpik çizgisini açık göz kapağının eğrisinden aşağı kaydırarak indir; yoksa çizgi gibi görünür.
+- **Maske gibi örtü:** yukarıdan kenar sıyırma plastik şerit gibi durdu; dalgalanıp yaklaşan, gölgesi keskinleşen kumaş gerçekçi oldu.
+- 4 çekirdekte 4 tek çekirdekli parça, 60 karelik bölümlerle: 2160x3840'ta dakikada yaklaşık 100 kare.
