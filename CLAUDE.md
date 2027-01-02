@@ -2,6 +2,8 @@
 
 Shaawn'ın animasyon projesi. Animasyon işleri burada yapılır. Yanıtlar Türkçe.
 
+**Bevira web sitesi işleri:** `bevira-web-design/` klasörü. Oradaki `CLAUDE.md` ve `BILGI.md` okunur; aşağıdaki video kuralları web sayfasına uygulanmaz.
+
 ## Çıktı kalitesi (kural, bütün videolar)
 
 - Bundan sonra **her video 4K dikey (2160x3840) ve 120 kare/sn** teslim edilir. Büyütme değil, baştan 4K çizilir. HEVC (`hvc1`).
